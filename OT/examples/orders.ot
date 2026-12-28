@@ -1,0 +1,8 @@
+ot(left:u2,right:u2,ship:bool)
+let total = wide(left,right)
+let tail = add(left,right)
+out load = mux(ship,total,lit(u3,0))
+out ready = and(ship,not(lt(total,lit(u3,4))))
+out full = bit(total,2)
+out loose = tail
+keep total as combined -> load effect old(left,right) is wide(left,right) expect mux(ship,$,lit(u3,0))

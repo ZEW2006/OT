@@ -1,0 +1,4 @@
+ot(a:bool,b:bool)
+let p = and(a,b)
+out answer = not(p)
+keep p as key -> answer response old(a,b) is and(a,b) expect unknown

@@ -1,0 +1,4 @@
+ot(a:bool,b:bool)
+let p = and(a,b)
+out answer = or(p,and(a,not(a)))
+keep p as key -> answer barrier old(a,b) is and(a,b) expect $

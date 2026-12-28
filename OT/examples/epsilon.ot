@@ -1,0 +1,4 @@
+ot(a:bool,b:bool)
+let p = xor(a,b)
+out answer = mux(false,p,a)
+keep p as key -> answer effect old(a,b) is xor(a,b)

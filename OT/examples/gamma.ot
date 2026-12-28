@@ -1,0 +1,5 @@
+ot(a:bool,b:bool)
+let p = and(a,b)
+let repeat = and(b,a)
+out answer = or(p,repeat)
+keep p as key -> answer response old(a,b) is and(a,b) expect $

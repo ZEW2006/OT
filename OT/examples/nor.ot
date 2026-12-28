@@ -1,0 +1,7 @@
+ot(a:bool,b:bool,c:bool)
+let busy = or(b,c)
+let idle = not(busy)
+out answer = not(or(idle,a))
+keep busy as busy -> answer barrier old(b,c) is or(b,c) expect not(or(not($),a))
+keep idle as idle -> answer barrier old(b,c) is not(or(b,c)) expect not(or($,a))
+joint(busy,idle) -> answer expect not(or($idle,a))

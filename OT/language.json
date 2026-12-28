@@ -1,0 +1,16 @@
+{
+  "name": "OT",
+  "long_name": "Only towards",
+  "previous_names": [
+    "唯向",
+    "Weixiang"
+  ],
+  "entry": "ot.py",
+  "source": ".ot",
+  "compatible_sources": [
+    ".wx3"
+  ],
+  "ir": "WX3",
+  "plan": "WX3.1",
+  "effective_date": "2026-12-29"
+}

@@ -1,0 +1,7 @@
+ot(a:bool)
+let p = a
+let q = p
+out answer = not(q)
+keep p as p -> answer barrier old(a) is a expect not($)
+keep q as q -> answer barrier old(a) is a expect not($)
+joint(p,q) -> answer expect not($q)
