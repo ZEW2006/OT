@@ -1,0 +1,285 @@
+{
+  "official_cli_observed": {
+    "BX03": {
+      "first_seen": "2026-12-28T12:34:47.074+00:00",
+      "samples": 790,
+      "last_seen": "2026-12-28T12:35:35.846+00:00"
+    },
+    "BX02": {
+      "first_seen": "2026-12-28T12:34:47.074+00:00",
+      "samples": 540,
+      "last_seen": "2026-12-28T12:35:20.408+00:00"
+    },
+    "BX01": {
+      "first_seen": "2026-12-28T12:34:47.074+00:00",
+      "samples": 482,
+      "last_seen": "2026-12-28T12:35:16.816+00:00"
+    },
+    "BX04": {
+      "first_seen": "2026-12-28T12:34:47.261+00:00",
+      "samples": 423,
+      "last_seen": "2026-12-28T12:35:13.352+00:00"
+    }
+  },
+  "all_child_intervals": {
+    "BX03": [
+      {
+        "first_seen": "2026-12-28T12:34:46.819+00:00",
+        "samples": 2,
+        "last_seen": "2026-12-28T12:34:46.881+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:46.943+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:46.943+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.010+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:47.010+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.074+00:00",
+        "samples": 790,
+        "last_seen": "2026-12-28T12:35:35.846+00:00"
+      }
+    ],
+    "BX02": [
+      {
+        "first_seen": "2026-12-28T12:34:46.819+00:00",
+        "samples": 2,
+        "last_seen": "2026-12-28T12:34:46.881+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:46.943+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:46.943+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.010+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:47.010+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.074+00:00",
+        "samples": 540,
+        "last_seen": "2026-12-28T12:35:20.408+00:00"
+      }
+    ],
+    "BX01": [
+      {
+        "first_seen": "2026-12-28T12:34:46.881+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:46.881+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:46.943+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:46.943+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.010+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:47.010+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.074+00:00",
+        "samples": 482,
+        "last_seen": "2026-12-28T12:35:16.816+00:00"
+      }
+    ],
+    "BX04": [
+      {
+        "first_seen": "2026-12-28T12:34:47.137+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:47.137+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.199+00:00",
+        "samples": 1,
+        "last_seen": "2026-12-28T12:34:47.199+00:00"
+      },
+      {
+        "first_seen": "2026-12-28T12:34:47.261+00:00",
+        "samples": 423,
+        "last_seen": "2026-12-28T12:35:13.352+00:00"
+      }
+    ]
+  },
+  "peak_parallel": 4,
+  "simultaneous": [
+    "BX03",
+    "BX02",
+    "BX01",
+    "BX04"
+  ],
+  "overlap_utc": [
+    "2026-12-28T12:34:47.261+00:00",
+    "2026-12-28T12:35:13.352+00:00"
+  ],
+  "launcher_count": 4,
+  "completed": 4,
+  "failed": [],
+  "reports": {
+    "BX04": {
+      "id": "BX04",
+      "goal": "类型与功能身份的错收错拒",
+      "start": "2026-12-28T12:34:45.602+00:00",
+      "prompt_sha256": "dbc4b50d61be62295987d3672b9d8187c10bf98bd070c504fccb1f41092ee632",
+      "model": null,
+      "token_count": null,
+      "method": "check_c_network.py --public-stdin",
+      "finish": "2026-12-28T12:35:13.426+00:00",
+      "returncode": 0,
+      "diagnostics": [
+        {
+          "utc": "2026-12-28T12:34:45.886644+00:00",
+          "tls_ok": true,
+          "version": "TLSv1.3",
+          "seconds": 0.939,
+          "mode": "public"
+        },
+        {
+          "utc": "2026-12-28T12:34:47.056510+00:00",
+          "mode": "public",
+          "ok": true,
+          "version": "codex-cli 0.180.0-alpha.5.1",
+          "rc": 0,
+          "diagnostics": [],
+          "events": [
+            "thread.started",
+            "turn.started",
+            "agent_message",
+            "turn.completed"
+          ],
+          "temp_removed": true,
+          "original_cache_metadata_unchanged": true,
+          "seconds": 26.352
+        }
+      ],
+      "answer_sha256": "9621a3dcb439fff700c8c45a2d8df7fb75838a918e2f3ef8ce503d37de1e2fb6",
+      "answer_bytes": 2016,
+      "ok": true
+    },
+    "BX01": {
+      "id": "BX01",
+      "goal": "多切点联合响应的可推断界限",
+      "start": "2026-12-28T12:34:45.602+00:00",
+      "prompt_sha256": "e6626b8149fd0560c5d47fa76fd71e1856afd6daeebed671f9c2c9ba6140a8e4",
+      "model": null,
+      "token_count": null,
+      "method": "check_c_network.py --public-stdin",
+      "finish": "2026-12-28T12:35:16.925+00:00",
+      "returncode": 0,
+      "diagnostics": [
+        {
+          "utc": "2026-12-28T12:34:45.902854+00:00",
+          "tls_ok": true,
+          "version": "TLSv1.3",
+          "seconds": 0.601,
+          "mode": "public"
+        },
+        {
+          "utc": "2026-12-28T12:34:46.831341+00:00",
+          "mode": "public",
+          "ok": true,
+          "version": "codex-cli 0.180.0-alpha.5.1",
+          "rc": 0,
+          "diagnostics": [],
+          "events": [
+            "thread.started",
+            "turn.started",
+            "agent_message",
+            "turn.completed"
+          ],
+          "temp_removed": true,
+          "original_cache_metadata_unchanged": true,
+          "seconds": 30.076
+        }
+      ],
+      "answer_sha256": "612ab554af48350f29a719d83de1457ab0d6a9a229d2f9ef4d3c7a49ec693aaf",
+      "answer_bytes": 2122,
+      "ok": true
+    },
+    "BX02": {
+      "id": "BX02",
+      "goal": "四语言有限整数的差分测试",
+      "start": "2026-12-28T12:34:45.603+00:00",
+      "prompt_sha256": "ad50f8c4cad492678ba40f70971729a9e84da5d45954e7616536e9e8a9c383d8",
+      "model": null,
+      "token_count": null,
+      "method": "check_c_network.py --public-stdin",
+      "finish": "2026-12-28T12:35:20.470+00:00",
+      "returncode": 0,
+      "diagnostics": [
+        {
+          "utc": "2026-12-28T12:34:45.898154+00:00",
+          "tls_ok": true,
+          "version": "TLSv1.3",
+          "seconds": 0.554,
+          "mode": "public"
+        },
+        {
+          "utc": "2026-12-28T12:34:46.798641+00:00",
+          "mode": "public",
+          "ok": true,
+          "version": "codex-cli 0.180.0-alpha.5.1",
+          "rc": 0,
+          "diagnostics": [],
+          "events": [
+            "thread.started",
+            "turn.started",
+            "agent_message",
+            "turn.completed"
+          ],
+          "temp_removed": true,
+          "original_cache_metadata_unchanged": true,
+          "seconds": 33.652
+        }
+      ],
+      "answer_sha256": "83fca9742061f8515599b15b556cbf89f22cf0d21f33614d601ca7e40d733901",
+      "answer_bytes": 1959,
+      "ok": true
+    },
+    "BX03": {
+      "id": "BX03",
+      "goal": "共享多输出NAND的独立构造与成本",
+      "start": "2026-12-28T12:34:45.603+00:00",
+      "prompt_sha256": "98d8a7f0f1e690a984552aa849a6bf0bbdf3a7bae0b3c73906a23b1a60d9571e",
+      "model": null,
+      "token_count": null,
+      "method": "check_c_network.py --public-stdin",
+      "finish": "2026-12-28T12:35:35.952+00:00",
+      "returncode": 0,
+      "diagnostics": [
+        {
+          "utc": "2026-12-28T12:34:45.864846+00:00",
+          "tls_ok": true,
+          "version": "TLSv1.3",
+          "seconds": 0.585,
+          "mode": "public"
+        },
+        {
+          "utc": "2026-12-28T12:34:46.752964+00:00",
+          "mode": "public",
+          "ok": true,
+          "version": "codex-cli 0.180.0-alpha.5.1",
+          "rc": 0,
+          "diagnostics": [],
+          "events": [
+            "thread.started",
+            "turn.started",
+            "agent_message",
+            "turn.completed"
+          ],
+          "temp_removed": true,
+          "original_cache_metadata_unchanged": true,
+          "seconds": 49.185
+        }
+      ],
+      "answer_sha256": "97d99456881bf765a516760ebf086d9c41688d2efcf772a6777abba8b171a7f3",
+      "answer_bytes": 1875,
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+﻿序号,作者或来源,题名,核验入口,范围与定位
+1,Hellerman · 1963,A Catalog of Three-Variable Or-Invert and And-Invert Logical Circuits,https://ntrs.nasa.gov/api/citations/19650021535/downloads/19650021535.pdf#page=104,"IEEE Trans. Electronic Computers, EC-12, 198–223。核对 DBLP 书目与 NASA 收录摘要。先最小化逻辑块，再最小化连接数。未据此推定门扇入与唯向相同。"
+2,Haaswijk 等 · 2017,Classifying Functions with Exact Synthesis,https://msoeken.github.io/papers/2017_ismvl.pdf,第 1 页摘要及引言。分类枚举与最短布尔链已有先例。
+3,Haaswijk 等 · 2018,SAT Based Exact Synthesis using DAG Topology Families,https://msoeken.github.io/papers/2018_dac_2.pdf,第 2 节。多输出共用有向无环图。其链长与本项目累计祖先数的定义不同。
+4,Gottlob · 2012,On Minimal Constraint Networks,https://www.cs.ox.ac.uk/files/4802/GottlobMinimalAIJ.pdf#page=14,第 4.2 节命题 4.2。原关系可由 k 元约束表示的等价判据。DOI 10.1016/j.artint.2012.07.006。
+5,Scholl 与 Molitor · 1995,Communication Based FPGA Synthesis for Multi-Output Boolean Functions,https://www.cecs.uci.edu/~papers/compendium94-03/papers/1995/aspdac95/pdffiles/5b_1.pdf,第 1–2 页。最大化多个输出的公共分解函数数目。与 P02 的研究问题最接近。
+6,Wurth 等 · 1999,Functional Multiple-Output Decomposition with Application to Technology Mapping for Lookup Table-Based FPGAs,https://people.eecs.berkeley.edu/~alanmi/publications/other/todaes99_wurth.pdf,"ACM TODAES 4(3), 313–350。抽取可共享子函数并考虑映射代价。"
+7,Mishchenko · 2001,An Experimental Evaluation of Algorithms for Computation of Internal Don’t-Cares in Boolean Networks,https://people.eecs.berkeley.edu/~alanmi/publications/2001/tech01_dcs.pdf,第 1–2 页 Comp 方法。以额外变量替换节点输出并求布尔差分。
+8,Mishchenko、Chatterjee 与 Brayton,Improvements to Technology Mapping for LUT-Based FPGAs,https://people.eecs.berkeley.edu/~alanmi/publications/2006/tcad06_map.pdf,预备定义及第 3.1 节。割要求每条从输入到根的路径至少经过一片割叶。
+9,Debnath 与 Sasao · 2004,Fast Boolean Matching under Permutation by Efficient Computation of Canonical Form,https://globals.ieice.org/en_transactions/fundamentals/10.1587/e87-a_12_3134/_p,"IEICE E87-A, 3134–3140。核对出版方摘要，P 代表元用于变量换名匹配。"
+10,Lee 等 · 2019,Enumeration of Minimum Fanout-Free Circuit Structures,https://people.eecs.berkeley.edu/~alanmi/publications/2019/iwls19_funenum.pdf#page=3,第 3.4 节。组合子电路时处理输入置换和取反。其等价约定比单纯换名更宽。
+11,Anderson 与 Dawar · 2014 会议版,On Symmetric Circuits and Fixed-Point Logics,https://cs.union.edu/~andersm2/research/papers/ad14.pdf#page=7,第 7 页定义 11、引理 12。唯一最粗支撑划分。期刊版 DOI 10.1007/s00224-016-9692-2。
+12,Dawar 与 Wilsenach · 2018,Symmetric Circuits for Rank Logic,https://drops.dagstuhl.de/storage/00lipics/lipics-vol119-csl2018/LIPIcs.CSL.2018.20/LIPIcs.CSL.2018.20.pdf#page=9,第 20:9–10 页定义 13、14 及其后。最大分块的补集给出一组支撑。
+13,Dafni、Filmus、Lifshitz、Lindzey 与 Vinyals · 2020 预印本,Complexity Measures on the Symmetric Group and Beyond,https://arxiv.org/pdf/2010.07405#page=5,arXiv 2010.07405，第 5 页。置换及逆置换查询，另列只查正向的约定。
+14,OEIS · A003180,Number of equivalence classes of Boolean functions of n variables under action of symmetric group,https://oeis.org/A003180,"序列检索摘录。四输入换名类数 3,984 已知。本次从真值重建，不依赖该网页取数。"
+15,储著飞等,基于布尔可满足性的精确逻辑综合综述,https://files.sciengine.com/pdfs/1009-5896/85C08371BFFE4EE0B729B4206E677995.pdf,第 2.1 节。布尔链、多输出电路和综合目标的中文术语对照。
+16,张菊玲等,正规式布尔函数 NPN 等价匹配算法,https://www.juestc.uestc.edu.cn/article/doi/10.12178/1001-0548.2022064,出版页与摘要。检索 NPN 等价和 P 等价时需要区分允许取反的范围。

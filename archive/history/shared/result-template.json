@@ -1,0 +1,29 @@
+{
+  "track": "",
+  "round": 26,
+  "case_id": "",
+  "question_ids": [],
+  "version": "",
+  "input_order": [
+    "x",
+    "y",
+    "z"
+  ],
+  "truth_bit_order": "x first, low bit",
+  "observables": [],
+  "assumptions": [],
+  "allowed_changes": [],
+  "precommitted_metrics": [],
+  "baseline": "",
+  "result": "",
+  "witness_or_counterexample": [],
+  "unresolved": [],
+  "status_change_proposed": [],
+  "costs": {},
+  "command": [],
+  "evidence_files": [],
+  "sha256": {},
+  "independent_review": "",
+  "public_for_other_tracks": [],
+  "next_decision": ""
+}

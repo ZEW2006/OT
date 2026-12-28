@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唯一定向性实验 · 16 个位置</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#162d3c;font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif}main{width:min(1180px,94%);margin:30px auto 48px}h1,h2,p{margin:0}header,.bar,.meta,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.bar{justify-content:space-between}header{border-bottom:2px solid;padding-bottom:17px}h1{font-size:clamp(23px,4vw,36px);letter-spacing:.02em}h2{font-size:18px}.kicker,small,footer{color:#526775;font-size:13px}.kicker{font:600 12px monospace;letter-spacing:.17em;color:#117363}button,select{font:inherit;color:inherit;background:white;border:1px solid #c7d0cf;border-radius:8px;cursor:pointer;padding:7px 15px}button:hover,button:focus-visible,select:focus-visible{outline:2px solid #158878;outline-offset:1px}button[aria-pressed=true]{background:#163649;color:white;border-color:#163649}.tabs{gap:6px}.intro{padding:14px 0 20px;max-width:860px}.layout{display:grid;grid-template-columns:304px minmax(0,1fr);gap:16px}section{padding:20px;border-radius:14px;background:#fff;border:1px solid #dcded7;min-width:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}.grid button{padding:7px 1px;line-height:1.4;font-size:14px}.grid span{display:block;font:12px/1.5 monospace;opacity:.74}.grid button[aria-pressed=true]{background:#a33e0d;border-color:#a33e0d}.grid .partial:not([aria-pressed=true]){border-style:dashed;background:#fff3e8}.meta{justify-content:space-between;margin-top:12px;padding:14px;background:#edf5f2;border-radius:9px}.meta strong{display:block;font-size:25px;line-height:1.1;color:#096b5a}.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}.legend b{font-weight:500;color:#096b5a}.plot{border-radius:10px;background:#fafbf9;background-image:radial-gradient(#9dabb740 1px,transparent 1px);background-size:16px 16px;overflow-x:auto;margin:12px 0}svg{display:block;width:100%;min-width:590px}svg text{font:14px system-ui,"Microsoft Yahei",sans-serif;text-anchor:middle}svg .layer{font-size:12px;fill:#536b75}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf0f0;padding:10px 12px;border-radius:7px;font:14px/1.5 Consolas,monospace;margin:6px 0 0}.row{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}.try{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:10px 0}select{padding:5px}#verdict{font-weight:600;color:#9e3b10}#verdict.ok{color:#096b5a}footer{margin-top:14px}strong{font-weight:650}.help{margin-top:8px}@media(max-width:880px){.layout,.row{grid-template-columns:1fr}.grid{grid-template-columns:repeat(8,1fr)}main{margin:18px auto}section{padding:14px}}@media(max-width:580px){.grid{grid-template-columns:repeat(4,1fr)}}
+</style>
+<main><header><div><div class="kicker">CAPABILITY LAB　/　04　·　V0.3</div><h1>16 个位置，各有一种写法</h1></div><div><small>每个位置最多有几个搭档？</small><nav class="tabs" id="tabs" aria-label="搭档上限"></nav></div></header>
+<p class="intro">只给两个输入 x、y 和一个与非门 N。选一个位置，查看它怎样生成。再切换搭档数，看同一个结果的生成路线会怎样变化。</p>
+<div class="layout">
+<section><h2>选择目标函数</h2><div id="slots" class="grid"></div><small>虚线框标出禁止路径汇合后无法生成的函数。编号由真值表决定。</small>
+<div class="meta" id="stats"></div><p id="partners" class="help"></p><small>搭档指一起进入同一个门的另一个操作数。自己和自己搭配也占一个名额。</small></section>
+<section><div class="bar"><h2 id="title"></h2><small id="bits"></small></div>
+<div class="plot"><svg viewBox="0 0 800 290" role="img" aria-label="由左向右分层的生成图" id="graph"></svg></div>
+<div id="explain"></div><small>每个方框是一个位置。两条线进入同一个框表示与非运算。只有一条线进入的派生框将同一输入使用两次。</small>
+<pre id="formula"></pre></section></div>
+<div class="row">
+<section><h2>试接一次</h2><div class="try">N（<select aria-label="左操作数" id="left"></select>，<select aria-label="右操作数" id="right"></select>）<button type="button" id="swap">交换顺序</button></div><div id="verdict" aria-live="polite"></div><small>为保证唯一写法，编号小的放在前面。每套规则只允许 256 种有序输入中的 14 种。</small></section>
+<section><h2>唯一定义和唯一路径有什么区别？</h2><p class="help">异或只有一个定义，但 x 和 y 都可以沿两条路径影响它。如果连这种汇合都禁止，就只剩 12 个函数。异或、同或、恒假、恒真都无法生成。</p><small>这里只考察二元布尔函数，初始位置只有 x、y。</small></section>
+</div><footer>离线演示　·　数据取自 rules.csv 与 strict.csv。每个上限展示一套达到最小深度的规则，可能还有其他同样浅的方案。</footer>
+</main>
+<script>
+'use strict';
+const data={"2":[{"d":5,"x":2,"y":2,"expr":"N(N(N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y))),N(N(y,x),N(y,x))),N(N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y))),N(N(y,x),N(y,x))))","ab":[15,15]},{"d":3,"x":1,"y":1,"expr":"N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y)))","ab":[14,14]},{"d":6,"x":3,"y":2,"expr":"N(N(N(x,x),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))),N(N(x,x),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))))","ab":[13,13]},{"d":1,"x":1,"y":0,"expr":"N(x,x)","ab":[12,12]},{"d":6,"x":2,"y":3,"expr":"N(N(N(y,y),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))),N(N(y,y),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))))","ab":[11,11]},{"d":1,"x":0,"y":1,"expr":"N(y,y)","ab":[10,10]},{"d":4,"x":2,"y":2,"expr":"N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))","ab":[9,9]},{"d":1,"x":1,"y":1,"expr":"N(y,x)","ab":[10,12]},{"d":2,"x":1,"y":1,"expr":"N(N(y,x),N(y,x))","ab":[7,7]},{"d":3,"x":2,"y":2,"expr":"N(N(y,x),N(N(x,x),N(y,y)))","ab":[7,14]},{"d":0,"x":0,"y":1,"expr":"y"},{"d":5,"x":2,"y":3,"expr":"N(N(y,y),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y)))))","ab":[5,6]},{"d":0,"x":1,"y":0,"expr":"x"},{"d":5,"x":3,"y":2,"expr":"N(N(x,x),N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y)))))","ab":[3,6]},{"d":2,"x":1,"y":1,"expr":"N(N(x,x),N(y,y))","ab":[3,5]},{"d":4,"x":2,"y":2,"expr":"N(N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y))),N(N(y,x),N(y,x)))","ab":[1,8]}],"3":[{"d":3,"x":2,"y":0,"expr":"N(N(N(x,x),x),N(N(x,x),x))","ab":[15,15]},{"d":3,"x":1,"y":1,"expr":"N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y)))","ab":[14,14]},{"d":3,"x":1,"y":1,"expr":"N(N(N(x,x),y),N(N(x,x),y))","ab":[13,13]},{"d":1,"x":1,"y":0,"expr":"N(x,x)","ab":[12,12]},{"d":4,"x":1,"y":2,"expr":"N(N(N(y,y),N(N(x,x),N(y,y))),N(N(y,y),N(N(x,x),N(y,y))))","ab":[11,11]},{"d":1,"x":0,"y":1,"expr":"N(y,y)","ab":[10,10]},{"d":4,"x":2,"y":2,"expr":"N(N(N(y,x),N(N(x,x),N(y,y))),N(N(y,x),N(N(x,x),N(y,y))))","ab":[9,9]},{"d":1,"x":1,"y":1,"expr":"N(y,x)","ab":[10,12]},{"d":2,"x":1,"y":1,"expr":"N(N(y,x),N(y,x))","ab":[7,7]},{"d":3,"x":2,"y":2,"expr":"N(N(y,x),N(N(x,x),N(y,y)))","ab":[7,14]},{"d":0,"x":0,"y":1,"expr":"y"},{"d":3,"x":1,"y":2,"expr":"N(N(y,y),N(N(x,x),N(y,y)))","ab":[5,14]},{"d":0,"x":1,"y":0,"expr":"x"},{"d":2,"x":1,"y":1,"expr":"N(N(x,x),y)","ab":[3,10]},{"d":2,"x":1,"y":1,"expr":"N(N(x,x),N(y,y))","ab":[3,5]},{"d":2,"x":2,"y":0,"expr":"N(N(x,x),x)","ab":[3,12]}],"4":[{"d":3,"x":2,"y":0,"expr":"N(N(N(x,x),x),N(N(x,x),x))","ab":[15,15]},{"d":3,"x":1,"y":1,"expr":"N(N(N(x,x),N(y,y)),N(N(x,x),N(y,y)))","ab":[14,14]},{"d":3,"x":1,"y":1,"expr":"N(N(N(x,x),y),N(N(x,x),y))","ab":[13,13]},{"d":1,"x":1,"y":0,"expr":"N(x,x)","ab":[12,12]},{"d":3,"x":1,"y":1,"expr":"N(N(N(y,y),x),N(N(y,y),x))","ab":[11,11]},{"d":1,"x":0,"y":1,"expr":"N(y,y)","ab":[10,10]},{"d":3,"x":2,"y":2,"expr":"N(N(N(y,y),x),N(N(x,x),y))","ab":[11,13]},{"d":1,"x":1,"y":1,"expr":"N(y,x)","ab":[10,12]},{"d":2,"x":1,"y":1,"expr":"N(N(y,x),N(y,x))","ab":[7,7]},{"d":3,"x":2,"y":2,"expr":"N(N(y,x),N(N(x,x),N(y,y)))","ab":[7,14]},{"d":0,"x":0,"y":1,"expr":"y"},{"d":2,"x":1,"y":1,"expr":"N(N(y,y),x)","ab":[5,12]},{"d":0,"x":1,"y":0,"expr":"x"},{"d":2,"x":1,"y":1,"expr":"N(N(x,x),y)","ab":[3,10]},{"d":2,"x":1,"y":1,"expr":"N(N(x,x),N(y,y))","ab":[3,5]},{"d":2,"x":2,"y":0,"expr":"N(N(x,x),x)","ab":[3,12]}]};
+const by=id=>document.getElementById(id);
+const names=['恒假','或非','¬x∧y','¬x','x∧¬y','¬y','异或','与非','与','同或','y','x⇒y','x','y⇒x','或','恒真'];
+let k=2, target=6;
+function button(parent,label,click){
+ const b=document.createElement('button');b.type='button';b.innerHTML=label;b.onclick=click;by(parent).append(b);return b;
+}
+const tabs=[2,3,4].map(n=>button('tabs',n+' 个',()=>{k=n;draw()}));
+const slots=names.map((name,i)=>button('slots','<span>'+String(i).padStart(2,'0')+'</span>'+name,()=>{target=i;draw()}));
+[0,6,9,15].forEach(i=>slots[i].className='partial');
+for(const id of ['left','right']){
+ names.forEach((n,i)=>by(id).add(new Option(i+' · '+n,i)));
+ by(id).onchange=trial;
+}
+by('left').value=10;by('right').value=12;
+by('swap').onclick=()=>{const t=by('left').value;by('left').value=by('right').value;by('right').value=t;trial()};
+function trial(){
+ const a=+by('left').value,b=+by('right').value,v=by('verdict');
+ const c=15^(a&b), r=data[k][c].ab, ok=r&&r[0]===a&&r[1]===b;
+ v.className=ok?'ok':'';
+ v.textContent=ok?'允许　→　'+c+' · '+names[c]:'拒绝　·　'+names[c]+(r?' 的唯一入口是 N('+r.join(', ')+')':' 是原始输入');
+}
+function draw(){
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i+2===k)));
+ slots.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===target)));
+ const rows=data[k], t=rows[target], d=t.d;
+ const max=Math.max(...rows.map(r=>r.d)), partners=[];
+ rows.forEach(r=>{if(r.ab&&r.ab.includes(target))partners.push(r.ab.find(i=>i!==target)??target)});
+ by('partners').textContent='可搭配　'+(partners.map(i=>i+' · '+names[i]).join('，')||'没有后续搭档');
+ by('stats').innerHTML='<div><strong>16 / 16</strong>全部位置</div><div><strong>'+max+' 层</strong>全表最小深度</div>';
+ by('title').textContent=target+' · '+names[target]+'　生成深度 '+d;
+ by('bits').textContent='00, 01, 10, 11　→　'+[0,1,2,3].map(i=>target>>i&1).join('  ');
+ by('formula').textContent=t.expr;
+ by('explain').textContent=d?'从 x 出发有 '+t.x+' 条路径，从 y 出发有 '+t.y+' 条路径。':'这是原始输入，生成它不需要门。';
+ const ids=new Set(),loc={};
+ function walk(i){if(ids.has(i))return;ids.add(i);(rows[i].ab||[]).forEach(walk)}
+ walk(target);
+ let svg='<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#579189"/></marker></defs>',nodes='';
+ for(let j=0;j<=d;j++){
+  const layer=[...ids].filter(i=>rows[i].d===j),x=d?55+j*690/d:400;
+  svg+='<text class="layer" x="'+x+'" y="25">'+(j?'第 '+j+' 层':'输入')+'</text>';
+  layer.forEach((i,p)=>{
+   const y=43+(p+1)*235/(layer.length+1);loc[i]=[x,y];
+   const color=i===target?'#a33e0d':j?'#163649':'#096b5a';
+   nodes+='<g transform="translate('+x+' '+y+')"><rect x="-40" y="-20" width="80" height="40" rx="8" fill="'+color+'"/><text y="5" fill="white">'+i+' · '+names[i]+'</text></g>';
+  });
+ }
+ for(const i of ids)for(const a of new Set(rows[i].ab||[])){
+  const [x,y]=loc[a],[z,w]=loc[i],long=rows[i].d-rows[a].d>1;
+  let path='M'+(x+40)+' '+y+' C'+(x+60)+' '+y+' '+(z-60)+' '+w+' '+(z-43)+' '+w;
+  if(long){const h=y>=155?268:48;path='M'+x+' '+(y+(h>y?20:-20))+' Q'+x+' '+h+' '+(x+32)+' '+h+' H'+(z-32)+' Q'+z+' '+h+' '+z+' '+(w+(h>w?24:-24))}
+  svg+='<path d="'+path+'" fill="none" stroke="#579189" stroke-width="2" marker-end="url(#arrow)"/>';
+ }
+ by('graph').innerHTML=svg+nodes;trial();
+}
+draw();
+</script></html>

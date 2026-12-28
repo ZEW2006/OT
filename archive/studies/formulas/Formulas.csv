@@ -1,0 +1,83 @@
+﻿编号,专题,分类,公式及适用范围,代表出处,附近行
+1,基础与坐标,通用或基础,"与非及反相 N(a,b)=¬(a∧b), N(a,a)=¬a",research/chronicle/04-language/Weixiang-Math.md,45
+2,基础与坐标,通用或基础,真值表编号 id(f)=Σᵢ2ⁱf(i)，功能总数 2^(2^n),research/chronicle/04-language/Weixiang-Math.md,56
+3,基础与坐标,通用或基础,对偶 f*(x)=¬f(¬x),research/chronicle/06-later/Weixiang-Agenda-R22.md,265
+4,基础与坐标,通用或基础,规范形 s≡t ⇔ nf(s)=nf(t)，nf²=nf,research/chronicle/01-origins/unique_orientation_language_research.md,149
+5,基础与坐标,通用或基础,有限有向图无环 ⇔ 存在沿边严格上升的势函数,research/chronicle/01-origins/second_research_report.md,74
+6,基础与坐标,通用或基础,"唯一路径限制 paths(u,v)≤1",research/chronicle/01-origins/unique_orientation_language_research.md,160
+7,基础与坐标,通用或基础,等级串联 s≤b≤c≤t,research/chronicle/02-lab/Lab-v0.2-README.md,73
+8,基础与坐标,通用或基础,"固定一个父点 N(a,b)=N(a,c) ⇔ a∧(b⊕c)=0",research/chronicle/03-growth/Capability-Growth03.md,54
+9,基础与坐标,定义与指标,"Q(t)={(a,b):a≤b,N(a,b)=t,1+max(d(a),d(b))=d(t)}",research/chronicle/04-language/Weixiang-Math.md,200
+10,基础与坐标,定义与指标,"P(c)={q:d(N(c,q))=1+max(d(c),d(q))}",research/chronicle/04-language/Weixiang-Math.md,59
+11,基础与坐标,定义与指标,X=|P|，Y=|不同生成目标|，Z=|每个最浅父对都含该点的目标|,research/chronicle/04-language/Weixiang-Math.md,62
+12,基础与坐标,定义与指标,"B(t)=|Q(t)|，K(t)=Σ_(a,b)∈Q(t)|P(a)∩P(b)|，新坐标 (X,B,K)",research/chronicle/04-language/Weixiang-Overlap.md,61
+13,基础与坐标,通用或基础,0≤Z≤Y≤X，Y≤2^w，每目标至多 2^(2^n−w) 个搭档，w 为真行数,research/chronicle/03-growth/Cube07-README.md,30
+14,基础与坐标,通用或基础,"Σ_{a<b}|P(a)∩P(b)|=Σ_q C(X(q),2)，同输出再按目标分桶",research/chronicle/03-growth/Overlap10-README.md,78
+15,基础与坐标,特定实例或数值,五元单真行 m 的 K(m)=|P(¬m)|+|P(¬m)∩P(恒真)|,research/chronicle/04-language/Weixiang-Rescan.md,132
+16,基础与坐标,特定实例或数值,P(15839)=(P(15831)∩P(15838))∪P(11743)，仅一例,research/chronicle/03-growth/Period08-README.md,20
+17,深度与结构,项目推导候选,"单模式 k≥1 位固定、w 位要求真，D₊=min(2⌈log₂(2k−w)⌉,1+2⌈log₂ k⌉)",research/chronicle/04-language/Weixiang-Math.md,12
+18,深度与结构,项目推导候选,反向 D₋=D₊−1 (k≥2)，k=1 时 D₋=w,research/chronicle/04-language/Weixiang-Math.md,15
+19,深度与结构,项目推导候选,真行敏感位 p 真 z 假，d≤2m ⇒ p+2z≤2^m,research/chronicle/04-language/Weixiang-Math.md,33
+20,深度与结构,项目推导候选,同上 d≤2m+1 ⇒ p+z≤2^m,research/chronicle/04-language/Weixiang-Math.md,34
+21,深度与结构,项目推导候选,"末门绕行，d≥4、d(s)≤d−3，q=AB∨CD，按见证行选 A,C 后 s′=s(A∨C)，N(s′,q)=N(s,q)",research/chronicle/03-growth/Capability-Growth03.md,109
+22,深度与结构,项目推导候选,"非常量点 s 深 j≥1，本质变量 m，必经数 F_s(n)=Σ_{k=0}^{2^(j+1)}aₖC(n−m,k)+ε_s(n)，ε 单列 ¬s",research/chronicle/03-growth/Capability-Growth04.md,120
+23,深度与结构,项目推导候选,"全体四输入或最浅实现所需不同二输入或最少 C(n,2)−n，n≥4",research/chronicle/03-growth/Capability-Growth04.md,192
+24,深度与结构,特定实例或数值,"四位至多两真 T=N(ab∨cd,ac∨bd)",research/chronicle/03-growth/Capability-Growth04.md,70
+25,深度与结构,项目推导候选,对称评分、n≥2，带名最优表数≥n,research/Weixiang-Parallel-Audit.md,71
+26,深度与结构,项目推导候选,n≥3 最浅全表稳定子平凡，每轨道 n! 张,research/Proofs.md,
+27,增长与扩展,项目推导候选,"X₃(P)=B(4,17,26,15,3)",research/chronicle/03-growth/Split09-README.md,42
+28,增长与扩展,项目推导候选,"Y₃(P)=B(4,15,25,15,3)",research/chronicle/03-growth/Split09-README.md,43
+29,增长与扩展,项目推导候选,"Z₃(P)=B(2,13,23,15,3)，亦为全深度 P 必经数",research/chronicle/03-growth/Split09-README.md,44
+30,增长与扩展,项目推导候选,"X₃(E)=Y₃(E)=B(4,15,24,15,3)",research/chronicle/03-growth/Split09-README.md,45
+31,增长与扩展,项目推导候选,Z₃(E)=1,research/chronicle/03-growth/Split09-README.md,45
+32,增长与扩展,直接推论,X₃(P)−X₃(E)=(n−1)(n−2),research/chronicle/03-growth/Split09-README.md,42
+33,增长与扩展,直接推论,"Y₃(P)−Y₃(E)=C(n−2,2)",research/chronicle/03-growth/Split09-README.md,43
+34,增长与扩展,直接推论,"X₃(P)−Y₃(P)=C(n,2)−1，亦为完整模型差值下界",research/chronicle/03-growth/Split09-README.md,44
+35,增长与扩展,项目推导候选,"n 个旧输入加一，前三层 P 最少新增 G=B(13,23,15,3)",research/chronicle/03-growth/Capability-Growth01.md,60
+36,增长与扩展,直接推论,同条件，身份固定的新增数 G−h,research/chronicle/03-growth/Capability-Growth01.md,60
+37,增长与扩展,项目推导候选,"三元一次加 k 个输入，前三层 M=483k+622C(k,2)+369C(k,3)+81C(k,4)",research/chronicle/03-growth/Capability-Growth01.md,68
+38,增长与扩展,项目推导候选,k≥2 固定表 F 和 49 表共用清单追加量分别为 M−17、M−12,research/chronicle/03-growth/Capability-Growth01.md,68
+39,增长与扩展,项目推导候选,"三升四旧定义冻结、870 条可重选，最低追加以上预算 Δ 对应峰值 max(52,55−⌊Δ/3⌋)",research/chronicle/03-growth/Capability-Growth03.md,72
+40,增长与扩展,项目推导候选,"P 浅层旧点压力 B(1,1,1)",research/chronicle/03-growth/Capability-Growth03.md,72
+41,增长与扩展,项目推导候选,"R 第三层必经 B(2,6,8,6,3)",research/chronicle/03-growth/Capability-Growth03.md,72
+42,增长与扩展,项目推导候选,"R 第四层必经 B(0,1,28,204,944,3415,4680,2205,315)",research/chronicle/03-growth/Capability-Growth03.md,72
+43,增长与扩展,项目推导候选,"R 第四层必经且多选 B(0,0,0,1,18,15)",research/chronicle/03-growth/Capability-Growth03.md,72
+44,增长与扩展,直接推论,"P,R 共同固定搭档 B(1,5,8,6,3)=F_R,3−h−1",research/chronicle/03-growth/Capability-Growth03.md,72
+45,增长与扩展,直接推论,"前三层必经差 P−R=7h+15C(h,2)+9C(h,3)",research/chronicle/03-growth/Capability-Growth03.md,72
+46,增长与扩展,项目推导候选,"P 必经中搭档二选一 C(h,2)，旧点压力中 h 个",research/chronicle/03-growth/Capability-Growth03.md,72
+47,增长与扩展,直接推论,两类一并保留时固定身份数 F_P+1,research/chronicle/03-growth/Capability-Growth03.md,72
+48,增长与扩展,项目推导候选,"U=ij∨(¬k∧¬l) 为真集的该族唯一配对数 C(n,2)²，两对内部各不重复",research/chronicle/03-growth/Capability-Growth03.md,121
+49,替身与交集,定义与指标,M_c=∨_{q∈P(c)}q，h_c=min d(q)，P(c) 非空,research/chronicle/04-language/Weixiang-Math.md,64
+50,替身与交集,项目推导候选,"完整接手 ⇔ ((a⊕c)∧M_c)=0 且 d(a)≤max(d(c),h_c)",research/chronicle/04-language/Weixiang-Math.md,68
+51,替身与交集,项目推导候选,"a,b 均接手 c，I=P(a)∩P(b)，U=(a⊕c)∨(b⊕c)，T_x 同深取0否则 max(d(x),d(c))，P(c)={q∈I:q∧U=0 且 d(q)≥max(T_a,T_b)}",research/chronicle/04-language/Weixiang-Math.md,77
+52,替身与交集,特定实例或数值,五元五零行已核样本 I=P(c) ⇔ a∨b=c 且 (三者同深或 min_{q∈I}d(q)≥d(c))，不得外推,research/chronicle/04-language/Weixiang-Math.md,166
+53,替身与交集,项目推导候选,187 族合法改法 L(z)=1+8z+28z²+54z³+59z⁴+32z⁵+5z⁶，合并容斥式,research/chronicle/04-language/Weixiang-Math.md,94
+54,替身与交集,项目推导候选,行集权重 w(S)=136+(1−δC)(2−δA−δB+δAδB)(68−2δE−2δH+δEδH),research/chronicle/04-language/Weixiang-Math.md,107
+55,替身与交集,项目推导候选,该族搭档数 X(g)=Σ_{S⊆g}w(S),research/chronicle/04-language/Weixiang-Math.md,115
+56,替身与交集,项目推导候选,P(c_g)∩P(c_k)=P(c_{g∩k})，多重交按结合律合并,research/chronicle/04-language/Weixiang-Math.md,132
+57,替身与交集,直接推论,还原原名单 ⇔ g∩k=∅ ⇔ c_g∨c_k=c，仅此族,research/chronicle/04-language/Weixiang-Math.md,133
+58,替身与交集,通用或基础,"r(S) 为包含 S 的非空合法改法数，t 元还原数 Σ_S(−1)^|S| C(r(S),t)，标准容斥",research/Growth.md,
+59,最优表与共享,定义与指标,"祖先 A(t)={a,b}∪A(a)∪A(b)，C(R)=Σ_t|A(t)|",research/chronicle/04-language/Weixiang-Global.md,22
+60,最优表与共享,定义与指标,"E=Σ_t|{a_t,b_t}|，仅派生点，自配算一次",research/chronicle/04-language/Weixiang-Relations.md,32
+61,最优表与共享,直接推论,m 个派生点，E_min=2m−#{非输入 t:d(¬t)+1=d(t)},research/chronicle/04-language/Weixiang-Relations.md,32
+62,最优表与共享,定义与指标,预算函数 F₃(b)=min_{E(R)≤b} C(R),research/chronicle/04-language/Weixiang-Global.md,29
+63,最优表与共享,项目推导候选,三元整数预算 b<423 不可行；423…426 为 1880−3(b−423)，426…432 为 1871−2(b−426)，432…435 为 1859−(b−432)，之后 1856,research/chronicle/04-language/Weixiang-Global.md,32
+64,最优表与共享,项目推导候选,固定论文切片，79、115、188 三开关 C=1856+c(a+b−2ab)，E=435,research/chronicle/04-language/Weixiang-Handoff.md,72
+65,最优表与共享,通用或基础,仅布尔一二元约束的解及其投影对逐位多数封闭,research/Proofs.md,
+66,最优表与共享,定义与指标,免费输入 D=∅，派生点 D_R(t)={t}∪D_R(a)∪D_R(b),research/chronicle/04-language/Weixiang-Theory.md,31
+67,最优表与共享,定义与指标,共享门数 C_R(S)=|∪_{t∈S}D_R(t)|,research/chronicle/04-language/Weixiang-Theory.md,37
+68,最优表与共享,项目推导候选,同源同功能域，任意 S 均不增门 ⇔ 每个 t 均有 D新(t)⊆D旧(t),research/chronicle/04-language/Weixiang-Theory.md,45
+69,最优表与共享,定义与指标,V_t=(D旧(t)∖{t})∪I，I 免费输入，合格父对 Q(t)∩V_t²,research/chronicle/04-language/Weixiang-Theory.md,61
+70,最优表与共享,项目推导候选,"L(t)={t}∪⋂合格(a,b)(L(a)∪L(b))，输入为空，任一合格表 L(t)⊆D(t)",research/chronicle/04-language/Weixiang-Theory.md,75
+71,最优表与共享,直接推论,各点均能选到 {t}∪L(a)∪L(b)=L(t) 时可同时取等,research/chronicle/04-language/Weixiang-Theory.md,79
+72,最优表与共享,通用或基础,配额割 Σ_c min_{e∈P(c)}|e∩U|≤Σ_{v∈U}Q(v)，此处 P 是候选父对域,research/evidence/R2-decisions.md,52
+73,最优表与共享,特定实例或数值,子族 2¹²·3²·4⁹·6²=347892350976，构造下界,research/chronicle/04-language/Weixiang-Global.md,110
+74,最优表与共享,特定实例或数值,达标带名表 12435566174516456471248733705601024，换名类数除以 6,research/Proofs.md,
+75,最优表与共享,特定实例或数值,三元 300 链，逐链、逐目标、共表上限 171、145、140；相对原版全组不增门上限 65,research/R26-A/REPORT.md,
+76,最优表与共享,特定实例或数值,共表得分分布 3⁵=243，非表数,research/R26-A/REPORT.md,
+77,最优表与共享,特定实例或数值,f=xy，H=f∨z，要求经过 f 时单目标最小深度 4，其他点全最浅另论,Weixiang-Math-Atlas.html,
+78,最优表与共享,通用或基础,"库存路径前缀极值 L,H、净变动 D，−Lq≤s≤C−Hq，成功后 s′=s+Dq",research/chronicle/06-later/R24-registry-README.md,46
+79,可区分性与补充结构,通用或基础,上下文能逐行区分全部函数且只能读取定长摘要，位数 b≥log₂(2^(2^n))=2^n,research/Lab.md,
+80,可区分性与补充结构,定义与指标,掩码对传播 E(D)(p)=∪ₘ{A:m∈A 且 A∈D(Tₘ(p))},research/chronicle/02-lab/Capability-Lab-v0.3.md,146
+81,可区分性与补充结构,项目推导候选,NAND 掩码链末查奇偶，完全区分所需掩码最少 n，恰用 n 个时最小最大深度 n,research/chronicle/02-lab/Capability-Lab-v0.3.md,70
+82,可区分性与补充结构,项目推导候选,"每个变量仅出现一次的 NAND 树，叶深∈{d−1,d} 且最深为 d ⇒ |Q(根)|=1",research/chronicle/03-growth/Capability-Growth04.md,120

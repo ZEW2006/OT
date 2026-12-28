@@ -1,0 +1,255 @@
+Integrity: 29 hashes matched. f0c5ac8d151ea73ecd298b85d89a555c9ae588f0b080a1704f1eef1e2992e29e
+3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)] Windows-11-10.0.26300-SP0
+1 [2] Counter({0: 1, 1: 1, 2: 1, 3: 1}) 3
+small 1 (6, 4) 1 {}
+2 [10, 12] Counter({3: 6, 2: 5, 1: 3, 0: 2}) 20
+small 64 (46, 21) 2 {15: {(3, 12), (5, 10)}}
+3 [170, 204, 240] Counter({3: 99, 4: 72, 5: 54, 2: 22, 1: 6, 0: 3}) 3269
+base (1856, 435) {79: (187, 240), 115: (175, 204), 188: (115, 207)}
+000 (1856, 435) [] [63, 95, 115, 170, 175, 204, 207, 240]
+001 (1856, 435) [] [79, 95, 115, 170, 175, 179, 204, 240]
+010 (1856, 435) [] [63, 115, 119, 143, 170, 204, 207, 240]
+011 (1857, 435) [188] [79, 95, 115, 119, 143, 170, 179, 204, 240]
+100 (1856, 435) [] [63, 95, 115, 170, 175, 204, 207, 240]
+101 (1857, 435) [188] [79, 95, 115, 119, 170, 175, 187, 204, 240]
+110 (1856, 435) [] [63, 115, 119, 143, 170, 204, 207, 240]
+111 (1856, 435) [] [79, 115, 119, 143, 170, 187, 204, 240]
+000 (1856, 435) [] [59, 95, 119, 170, 204, 221, 240, 245]
+001 (1856, 435) [] [59, 93, 95, 170, 179, 204, 240, 245]
+010 (1856, 435) [] [59, 95, 119, 170, 204, 221, 240, 245]
+011 (1857, 435) [230] [59, 63, 93, 95, 170, 204, 240, 243, 245]
+100 (1856, 435) [] [59, 63, 119, 170, 204, 213, 221, 240]
+101 (1857, 435) [230] [59, 63, 93, 95, 170, 179, 204, 213, 240]
+110 (1856, 435) [] [59, 63, 119, 170, 204, 213, 221, 240]
+111 (1856, 435) [] [59, 63, 93, 170, 204, 213, 240, 243]
+Counter({(79, 115, 188): 18, (59, 93, 230): 1})
+(0, 1, 2) [(79, (179, 240), (187, 240)), (115, (175, 204), (143, 204)), (188, (115, 207), (79, 115))]
+(0, 2, 1) [(115, (143, 204), (175, 204)), (79, (187, 240), (179, 240)), (188, (79, 243), (79, 115))]
+(1, 0, 2) [(47, (213, 240), (221, 240)), (117, (170, 207), (143, 170)), (218, (117, 175), (47, 117))]
+(1, 2, 0) [(117, (143, 170), (170, 207)), (47, (221, 240), (213, 240)), (218, (47, 245), (47, 117))]
+(2, 0, 1) [(59, (204, 213), (204, 245)), (93, (170, 243), (170, 179)), (230, (93, 187), (59, 93))]
+(2, 1, 0) [(93, (170, 179), (170, 243)), (59, (204, 245), (204, 213)), (230, (59, 221), (59, 93))]
+symmetries 156 604
+all match
+direct consumers in 100 79 []
+direct consumers in 100 115 [188]
+direct consumers in 100 188 []
+witness cone orbits 2 entire labelled base orbits 19
+constant orbits [(15, 240), (51, 204), (85, 170)] possible self-pairs 83
+allow simultaneous a,b reversal too: 1
+encoded frequencies Counter({'[[79, [179, 240], [187, 240]], [115, [175, 204], [143, 204]], [188, [115, 207], [79, 115]]]': 5, '[[79, [187, 240], [179, 240]], [115, [143, 204], [175, 204]], [188, [115, 207], [79, 115]]]': 5, '[[79, [179, 240], [187, 240]], [115, [175, 204], [143, 204]], [188, [79, 243], [79, 115]]]': 4, '[[79, [187, 240], [179, 240]], [115, [143, 204], [175, 204]], [188, [79, 243], [79, 115]]]': 4, '[[59, [204, 245], [204, 213]], [93, [170, 179], [170, 243]], [230, [59, 221], [59, 93]]]': 1})
+011 (0, 1) ['010']
+011 (0, 2) ['001']
+011 (1, 2) ['111']
+101 (0, 1) ['100']
+101 (0, 2) ['111']
+101 (1, 2) ['001']
+PASS: three positive rows are necessary & sufficient per excluded code. Hidden variable test OK.
+depth 5 158 10 182 0.02
+depth 5 182 10 182 0.02
+depth 5 214 10 182 0.02
+depth 5 154 9 430 0.02
+depth 5 156 9 430 0.03
+depth 5 166 9 430 0.03
+depth 5 180 9 430 0.03
+depth 5 198 9 430 0.03
+depth 5 210 9 430 0.04
+depth 5 233 11 255 0.04
+depth 5 30 10 426 0.04
+depth 5 54 10 426 0.05
+depth 5 86 10 426 0.05
+depth 5 150 13 1473 0.06
+depth 5 169 10 266 0.06
+depth 5 201 10 266 0.06
+depth 5 225 10 266 0.06
+depth 5 26 9 581 0.07
+depth 5 28 9 581 0.07
+depth 5 38 9 581 0.08
+depth 5 52 9 581 0.08
+depth 5 70 9 581 0.08
+depth 5 82 9 581 0.09
+depth 5 134 10 253 0.09
+depth 5 137 10 402 0.09
+depth 5 146 10 253 0.09
+depth 5 148 10 253 0.1
+depth 5 152 9 739 0.1
+depth 5 161 10 402 0.1
+depth 5 164 9 739 0.1
+depth 5 193 10 402 0.1
+depth 5 194 9 739 0.11
+depth 5 105 14 627 0.11
+depth 5 22 12 2358 0.15
+depth 5 41 12 313 0.15
+depth 5 73 12 313 0.15
+depth 5 97 12 313 0.15
+depth 5 6 9 211 0.16
+depth 5 9 10 156 0.16
+depth 5 18 9 211 0.17
+depth 5 20 9 211 0.18
+depth 5 24 9 224 0.18
+depth 5 33 10 156 0.18
+depth 5 36 9 224 0.18
+depth 5 65 10 156 0.18
+depth 5 66 9 224 0.19
+depth 5 129 10 321 0.19
+depth 5 130 9 687 0.19
+depth 5 132 9 687 0.19
+depth 5 144 9 687 0.19
+depth 5 1 9 360 0.19
+depth 5 2 8 426 0.2
+depth 5 4 8 426 0.2
+depth 5 16 8 426 0.2
+total minima 1825 distributions [((1, 0), 6), ((2, 0), 30), ((3, 0), 186), ((3, 1), 99), ((3, 2), 120), ((4, 0), 522), ((4, 1), 954), ((4, 2), 2265), ((5, 0), 909), ((5, 1), 4179), ((5, 2), 19227)] all 28497
+Checking with Pure
+verified step 1 learned 0 core 2 elapsed 0.61
+verified step 2 learned 0 core 2 elapsed 0.61
+verified step 3 learned 0 core 2 elapsed 0.61
+verified step 4 learned 0 core 2 elapsed 0.61
+verified step 5 learned 0 core 2 elapsed 0.61
+verified step 6 learned 0 core 2 elapsed 0.61
+verified step 7 learned 0 core 2 elapsed 0.61
+verified step 8 learned 0 core 2 elapsed 0.61
+verified step 9 learned 0 core 2 elapsed 0.61
+verified step 10 learned 1 core 5 elapsed 0.61
+verified step 11 learned 2 core 2 elapsed 0.61
+verified step 12 learned 1 core 2 elapsed 0.61
+verified step 13 learned 0 core 2 elapsed 0.61
+verified step 14 learned 0 core 2 elapsed 0.61
+verified step 15 learned 0 core 2 elapsed 0.61
+verified step 16 learned 1 core 2 elapsed 0.62
+verified step 17 learned 11 core 6 elapsed 0.62
+verified step 18 learned 5 core 3 elapsed 0.63
+verified step 19 learned 18 core 7 elapsed 0.64
+verified step 20 learned 74 core 2 elapsed 0.72
+verified step 21 learned 29 core 2 elapsed 0.75
+verified step 22 learned 75 core 9 elapsed 0.83
+verified step 23 learned 28 core 2 elapsed 0.86
+verified step 24 learned 170 core 8 elapsed 1.29
+verified step 25 learned 260 core 7 elapsed 2.0
+verified step 26 learned 1410 core 6 elapsed 5.3
+verified step 27 learned 9 core 3 elapsed 5.3
+verified step 28 learned 13 core 2 elapsed 5.33
+verified step 29 learned 22 core 2 elapsed 5.36
+verified step 30 learned 25 core 4 elapsed 5.38
+verified step 31 learned 17 core 5 elapsed 5.39
+C >= 1856
+verified step 32 learned 1188 core 3 elapsed 5.73
+verified step 33 learned 1 core 1 elapsed 5.73
+verified step 34 learned 1 core 1 elapsed 5.73
+verified step 35 learned 1 core 1 elapsed 5.73
+verified step 36 learned 1 core 1 elapsed 5.73
+verified step 37 learned 1 core 2 elapsed 5.73
+verified step 38 learned 1 core 2 elapsed 5.73
+verified step 39 learned 1 core 2 elapsed 5.73
+verified step 40 learned 1 core 2 elapsed 5.73
+verified step 41 learned 1 core 2 elapsed 5.73
+verified step 42 learned 1 core 2 elapsed 5.73
+verified step 43 learned 0 core 3 elapsed 5.73
+At C=1856: E >= 435
+verified step 44 learned 7932 core 0 elapsed 99.3
+PASS: exact support 604; RUP lemmas 11301 + 43 cores + final contradiction
+Integrity: 29 hashes matched. f0c5ac8d151ea73ecd298b85d89a555c9ae588f0b080a1704f1eef1e2992e29e
+3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)] Windows-11-10.0.26300-SP0
+1 [2] Counter({0: 1, 1: 1, 2: 1, 3: 1}) 3
+small 1 (6, 4) 1 {}
+2 [10, 12] Counter({3: 6, 2: 5, 1: 3, 0: 2}) 20
+small 64 (46, 21) 2 {15: {(3, 12), (5, 10)}}
+3 [170, 204, 240] Counter({3: 99, 4: 72, 5: 54, 2: 22, 1: 6, 0: 3}) 3269
+base (1856, 435) {79: (187, 240), 115: (175, 204), 188: (115, 207)}
+000 (1856, 435) [] [63, 95, 115, 170, 175, 204, 207, 240]
+001 (1856, 435) [] [79, 95, 115, 170, 175, 179, 204, 240]
+010 (1856, 435) [] [63, 115, 119, 143, 170, 204, 207, 240]
+011 (1857, 435) [188] [79, 95, 115, 119, 143, 170, 179, 204, 240]
+100 (1856, 435) [] [63, 95, 115, 170, 175, 204, 207, 240]
+101 (1857, 435) [188] [79, 95, 115, 119, 170, 175, 187, 204, 240]
+110 (1856, 435) [] [63, 115, 119, 143, 170, 204, 207, 240]
+111 (1856, 435) [] [79, 115, 119, 143, 170, 187, 204, 240]
+000 (1856, 435) [] [59, 95, 119, 170, 204, 221, 240, 245]
+001 (1856, 435) [] [59, 93, 95, 170, 179, 204, 240, 245]
+010 (1856, 435) [] [59, 95, 119, 170, 204, 221, 240, 245]
+011 (1857, 435) [230] [59, 63, 93, 95, 170, 204, 240, 243, 245]
+100 (1856, 435) [] [59, 63, 119, 170, 204, 213, 221, 240]
+101 (1857, 435) [230] [59, 63, 93, 95, 170, 179, 204, 213, 240]
+110 (1856, 435) [] [59, 63, 119, 170, 204, 213, 221, 240]
+111 (1856, 435) [] [59, 63, 93, 170, 204, 213, 240, 243]
+Counter({(79, 115, 188): 18, (59, 93, 230): 1})
+(0, 1, 2) [(79, (179, 240), (187, 240)), (115, (175, 204), (143, 204)), (188, (115, 207), (79, 115))]
+(0, 2, 1) [(115, (143, 204), (175, 204)), (79, (187, 240), (179, 240)), (188, (79, 243), (79, 115))]
+(1, 0, 2) [(47, (213, 240), (221, 240)), (117, (170, 207), (143, 170)), (218, (117, 175), (47, 117))]
+(1, 2, 0) [(117, (143, 170), (170, 207)), (47, (221, 240), (213, 240)), (218, (47, 245), (47, 117))]
+(2, 0, 1) [(59, (204, 213), (204, 245)), (93, (170, 243), (170, 179)), (230, (93, 187), (59, 93))]
+(2, 1, 0) [(93, (170, 179), (170, 243)), (59, (204, 245), (204, 213)), (230, (59, 221), (59, 93))]
+symmetries 156 604
+all match
+direct consumers in 100 79 []
+direct consumers in 100 115 [188]
+direct consumers in 100 188 []
+witness cone orbits 2 entire labelled base orbits 19
+constant orbits [(15, 240), (51, 204), (85, 170)] possible self-pairs 83
+allow simultaneous a,b reversal too: 1
+encoded frequencies Counter({'[[79, [179, 240], [187, 240]], [115, [175, 204], [143, 204]], [188, [115, 207], [79, 115]]]': 5, '[[79, [187, 240], [179, 240]], [115, [143, 204], [175, 204]], [188, [115, 207], [79, 115]]]': 5, '[[79, [179, 240], [187, 240]], [115, [175, 204], [143, 204]], [188, [79, 243], [79, 115]]]': 4, '[[79, [187, 240], [179, 240]], [115, [143, 204], [175, 204]], [188, [79, 243], [79, 115]]]': 4, '[[59, [204, 245], [204, 213]], [93, [170, 179], [170, 243]], [230, [59, 221], [59, 93]]]': 1})
+011 (0, 1) ['010']
+011 (0, 2) ['001']
+011 (1, 2) ['111']
+101 (0, 1) ['100']
+101 (0, 2) ['111']
+101 (1, 2) ['001']
+PASS: three positive rows are necessary & sufficient per excluded code. Hidden variable test OK.
+depth 5 158 10 182 0.02
+depth 5 182 10 182 0.02
+depth 5 214 10 182 0.02
+depth 5 154 9 430 0.02
+depth 5 156 9 430 0.02
+depth 5 166 9 430 0.03
+depth 5 180 9 430 0.03
+depth 5 198 9 430 0.03
+depth 5 210 9 430 0.03
+depth 5 233 11 255 0.04
+depth 5 30 10 426 0.04
+depth 5 54 10 426 0.05
+depth 5 86 10 426 0.05
+depth 5 150 13 1473 0.06
+depth 5 169 10 266 0.06
+depth 5 201 10 266 0.06
+depth 5 225 10 266 0.06
+depth 5 26 9 581 0.07
+depth 5 28 9 581 0.07
+depth 5 38 9 581 0.07
+depth 5 52 9 581 0.08
+depth 5 70 9 581 0.08
+depth 5 82 9 581 0.09
+depth 5 134 10 253 0.09
+depth 5 137 10 402 0.09
+depth 5 146 10 253 0.09
+depth 5 148 10 253 0.09
+depth 5 152 9 739 0.1
+depth 5 161 10 402 0.1
+depth 5 164 9 739 0.1
+depth 5 193 10 402 0.1
+depth 5 194 9 739 0.1
+depth 5 105 14 627 0.11
+depth 5 22 12 2358 0.15
+depth 5 41 12 313 0.15
+depth 5 73 12 313 0.15
+depth 5 97 12 313 0.15
+depth 5 6 9 211 0.16
+depth 5 9 10 156 0.16
+depth 5 18 9 211 0.17
+depth 5 20 9 211 0.18
+depth 5 24 9 224 0.18
+depth 5 33 10 156 0.18
+depth 5 36 9 224 0.18
+depth 5 65 10 156 0.18
+depth 5 66 9 224 0.18
+depth 5 129 10 321 0.18
+depth 5 130 9 687 0.19
+depth 5 132 9 687 0.19
+depth 5 144 9 687 0.19
+depth 5 1 9 360 0.19
+depth 5 2 8 426 0.19
+depth 5 4 8 426 0.19
+depth 5 16 8 426 0.19
+total minima 1825 distributions [((1, 0), 6), ((2, 0), 30), ((3, 0), 186), ((3, 1), 99), ((3, 2), 120), ((4, 0), 522), ((4, 1), 954), ((4, 2), 2265), ((5, 0), 909), ((5, 1), 4179), ((5, 2), 19227)] all 28497
+Pure rejects a forged contradiction ('invalid deduction', 1, 0, 1, [])
+Pure rejects out-of-pool debit
+PASS: watched literals vs full clause scanning 16500 propagation tests

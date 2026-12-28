@@ -1,0 +1,1 @@
+public static class Program {public static object Run(bool a){var char=(!a); return new {answer=char};}}

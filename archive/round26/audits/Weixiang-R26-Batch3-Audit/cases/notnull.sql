@@ -1,0 +1,1 @@
+WITH p AS (SELECT :a AS a), q AS (SELECT *, (NOT a) AS notnull FROM p) SELECT notnull AS answer FROM q;

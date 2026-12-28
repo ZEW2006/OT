@@ -1,0 +1,44 @@
+{
+  "3": {
+    "neither": 182,
+    "impossible": 129,
+    "depth_obstruction": 57,
+    "other_choice": 106,
+    "inverse_only": 53,
+    "preserved": 65,
+    "present": 65,
+    "chains": 300,
+    "distinct_final": 114,
+    "inputs_checked": 2400
+  },
+  "4": {
+    "neither": 6410,
+    "inverse_only": 1056,
+    "preserved": 1254,
+    "chains": 8720,
+    "distinct_final": 3922,
+    "inputs_checked": 139520
+  },
+  "example": {
+    "F_lifted": 136,
+    "H": 248,
+    "original": "inputs x y z\nlet g1 = nand(z, z)\nlet g2 = nand(x, y)\nlet g3 = nand(g1, g2)\nemit g3\n",
+    "two_module_gates": 5,
+    "flat_gates": 3,
+    "two_module_depth": 4,
+    "flat_depth": 2,
+    "alternative_path_for_xor": [
+      [
+        150,
+        107,
+        249
+      ],
+      [
+        249,
+        7,
+        102
+      ]
+    ]
+  },
+  "minimal_parent_choices": 3269
+}

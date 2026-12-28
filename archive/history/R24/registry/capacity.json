@@ -1,0 +1,145 @@
+[
+  {
+    "capacity": 3,
+    "classes": 310,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 0,
+    "different_programs": 0,
+    "different_rows": 0,
+    "total_rows": 157440,
+    "first": null
+  },
+  {
+    "capacity": 4,
+    "classes": 464,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 15,
+    "different_programs": 2548,
+    "different_rows": 2825,
+    "total_rows": 246000,
+    "first": {
+      "program": "11112",
+      "old_normal": "1222",
+      "s": 4,
+      "q": 1,
+      "expected": [
+        4,
+        false
+      ],
+      "got": [
+        0,
+        true
+      ]
+    }
+  },
+  {
+    "capacity": 5,
+    "classes": 572,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 15,
+    "different_programs": 3936,
+    "different_rows": 7777,
+    "total_rows": 354240,
+    "first": {
+      "program": "11112",
+      "old_normal": "1222",
+      "s": 4,
+      "q": 1,
+      "expected": [
+        4,
+        false
+      ],
+      "got": [
+        0,
+        true
+      ]
+    }
+  },
+  {
+    "capacity": 6,
+    "classes": 628,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 17,
+    "different_programs": 4828,
+    "different_rows": 13904,
+    "total_rows": 482160,
+    "first": {
+      "program": "11112",
+      "old_normal": "1222",
+      "s": 4,
+      "q": 1,
+      "expected": [
+        4,
+        false
+      ],
+      "got": [
+        0,
+        true
+      ]
+    }
+  },
+  {
+    "capacity": 7,
+    "classes": 651,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 17,
+    "different_programs": 5138,
+    "different_rows": 19504,
+    "total_rows": 629760,
+    "first": {
+      "program": "11112",
+      "old_normal": "1222",
+      "s": 4,
+      "q": 1,
+      "expected": [
+        4,
+        false
+      ],
+      "got": [
+        0,
+        true
+      ]
+    }
+  },
+  {
+    "capacity": 8,
+    "classes": 651,
+    "portable_classes": 651,
+    "portable_errors": 0,
+    "extra_steps_over_capacity3": 8483,
+    "programs_with_extra_steps": 4680,
+    "split_old_classes": 17,
+    "different_programs": 5138,
+    "different_rows": 27419,
+    "total_rows": 797040,
+    "first": {
+      "program": "11112",
+      "old_normal": "1222",
+      "s": 4,
+      "q": 1,
+      "expected": [
+        4,
+        false
+      ],
+      "got": [
+        0,
+        true
+      ]
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "n": 3,
+  "total": 130,
+  "old_required": 0,
+  "predicted": 0,
+  "anchor": 13,
+  "fixed": 13,
+  "predicted_anchor": 13
+ },
+ {
+  "n": 4,
+  "total": 1001,
+  "old_required": 483,
+  "predicted": 483,
+  "anchor": 36,
+  "fixed": 35,
+  "predicted_anchor": 36
+ },
+ {
+  "n": 5,
+  "total": 5742,
+  "old_required": 1588,
+  "predicted": 1588,
+  "anchor": 74,
+  "fixed": 72,
+  "predicted_anchor": 74
+ },
+ {
+  "n": 6,
+  "total": 24624,
+  "old_required": 3684,
+  "predicted": 3684,
+  "anchor": 130,
+  "fixed": 127,
+  "predicted_anchor": 130
+ },
+ {
+  "n": 7,
+  "total": 84156,
+  "old_required": 7221,
+  "predicted": 7221,
+  "anchor": 207,
+  "fixed": 203,
+  "predicted_anchor": 207
+ }
+]

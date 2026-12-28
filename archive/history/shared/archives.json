@@ -1,0 +1,37 @@
+{
+  "R22": {
+    "name": "Weixiang-Research22.zip",
+    "sha256": "c6ce2680f88be782ad1b78c526c3b8d44507a74e90f05115bd24482cc251a03d",
+    "members": 300
+  },
+  "R23": {
+    "name": "Weixiang-Research23.zip",
+    "sha256": "65b973ad1714d1242bbbe458fd223fac090ba19f773a65b0bc7664fc8f7e3ada",
+    "members": 87
+  },
+  "R24": {
+    "name": "Weixiang-Research24.zip",
+    "sha256": "93764204c54d807280bb7c4d001f2f7ee2cbd0da0dff8fba8088b30c82342ab3",
+    "members": 73
+  },
+  "R25": {
+    "name": "Weixiang-Research25.zip",
+    "sha256": "c684382be52b925d4ef0b01ae25ca50fd36fb267df6332c5f8afcb60e258ed61",
+    "members": 129
+  },
+  "Review": {
+    "name": "Weixiang-Agenda-R22-Evidence.zip",
+    "sha256": "8dfa15d06b0c661c80bf236980192e79ab15338d893cb83e5b86b8a062e61ffe",
+    "members": 56
+  },
+  "Recheck": {
+    "name": "Weixiang-0.1-Recheck.zip",
+    "sha256": "651faa05b2f81109a42933522db77970e6b362d7d543256cc913278437f535fc",
+    "members": 4
+  },
+  "R22/original": {
+    "name": "Weixiang-Handoff(1).zip",
+    "sha256": "875d28e4f6d566787706659653aac635a93be73ea0c0e7a55df6af0fad60114b",
+    "members": 193
+  }
+}

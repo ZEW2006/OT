@@ -1,0 +1,103 @@
+﻿group,public_query_or_reference
+P01,Boolean circuits generating all Boolean functions simultaneously universal multi-output circuit all functions Shannon complexity
+P01,k-decomposability relations join projections constraint networks minimal networks pairwise consistency Gottlob
+P01,simultaneously computing all Boolean functions universal circuit multiple outputs all functions gate complexity synthesis
+P01,"NAND gates ""all 256"" three input Boolean functions minimum circuits depth shared gates"
+P01,Knuth Boolean chains exact synthesis libraries all functions NAND enumeration three variables minimum depth
+P02,logic synthesis exact synthesis shared circuits all Boolean functions minimum depth NAND universal circuit multiple outputs
+P02,logic synthesis exact synthesis shared circuits all Boolean functions minimum depth NAND universal circuit multiple outputs ...
+P02,"""Boolean difference"" node observability complete don’t cares fanouts Mishchenko logic synthesis pdf"
+P02,"""all 256"" ""NAND"" three input Boolean functions minimum depth circuits simultaneous synthesis shared subcircuits"
+P02,"""Boolean decomposition"" multiple output shared subfunctions common decomposition logic synthesis maximum sharing disjoint support"
+P02,"Hellerman ""three-variable"" minimal NAND networks depth catalog logic circuits 256 functions pdf"
+P03,permutation decision trees symmetric group nonadaptive queries juntas Boolean functions certificates
+P03,"""non-adaptive"" ""permutation"" query complexity distinguishing functions hitting set certificate complexity vertex cover"
+P03,Boolean functions NAND composition permutation equivalence classes input permutations switching functions enumeration
+P03,nominal sets least support transpositions finite atoms support symmetric group interchangeability twins determining sets
+P03,Boolean functions symmetric group juntas transposition influences invariant coordinates slice Filmus
+P03,"Anderson Dawar ""supporting partition"" smallest support symmetric circuits transpositions"
+P03,'equivalence' in https://arxiv.org/pdf/1801.06338
+P03,'largest' in https://drops.dagstuhl.de/storage/00lipics/lipics-vol119-csl2018/LIPIcs.CSL.2018.20/LIPIcs.CSL.2018.20.pdf
+P03,'inverse' in https://www.cs.toronto.edu/~yuvalf/measures.pdf
+P03,'supporting partition' in https://cs.union.edu/~andersm2/research/papers/ad14.pdf
+P03,'canonical'
+P03b,Boolean function matching merging variable alignment permutations double cosets Boolean networks NAND composition
+P03b,Boolean function exact synthesis minimum depth NAND canonical representatives input permutations symmetry breaking
+P03b,Boolean matching permutation groups symmetry Boolean functions P equivalence input matching
+P03b,https://arxiv.org/pdf/1611.00971
+P03b,https://arxiv.org/pdf/1309.5084
+P03b,https://www.lsi-cad.com/sasao/Papers/files/ieice2004_debnath.pdf
+P03b,https://agosta.faculty.polimi.it/lib/exe/agosta09tcaddraft2cb7.pdf_%3B?cache=cache&id=gpa%3Acv&media=gpa%3Aagosta09tcaddraft.pdf
+P03b,symmetric circuits Boolean functions equivariant gates supports stabilizers rigid circuits
+P03b,permutation group minimum base size determining images adaptive decision tree identification cosets
+P03b,equivariant choice functions fixed point stabilizer anonymous neutral resolute selection impossibility
+P03b,https://link.springer.com/article/10.1007/s00224-016-9692-2
+P03b,https://web.eecs.umich.edu/~imarkov/pubs/conf/date10-match.pdf#page=2
+P03b,https://people.eecs.berkeley.edu/~alanmi/publications/2019/iwls19_funenum.pdf#page=1
+P03b,https://si2.epfl.ch/demichel/publications/archive/2017/07965003.pdf#page=2
+P03b,https://link.springer.com/article/10.1007/s10203-020-00294-8
+P03b,https://drops.dagstuhl.de/storage/00lipics/lipics-vol152-csl2020/LIPIcs.CSL.2020.2/LIPIcs.CSL.2020.2.pdf#page=4
+P03b,https://drops.dagstuhl.de/storage/00lipics/lipics-vol168-icalp2020/LIPIcs.ICALP.2020.36/LIPIcs.ICALP.2020.36.pdf#page=6
+coordinator / system2_search_query,"""A Catalog of Three-Variable"" 10.1109 1963 Three variable And invert ""Hellerman"" page doi"
+coordinator / system2_search_query,"3 variable networks catalog nand minimal ""two-input"" circuits Knuth ""Hellerman"" levels inputs simultaneous minimal circuits optimal representations truth functions"
+coordinator / system2_search_query,decision tree complexity functions on permutations Filmus Lindzey Meir S_n symmetric group coordinate queries certificate transpositions
+coordinator / system2_search_query,minimal support juntas over permutations on the symmetric group query indices images permutation nonadaptive decision tree complexity junta degree one symmetric group
+coordinator / system2_search_query,"""all Boolean functions"" ""simultaneously"" gates combinational circuits Shannon synthesis all functions same circuit universal truth tables number gates"
+coordinator / system2_search_query,"optimal circuits synthesis ""all 3-input"" functions exact enumeration circuit minimum library databases Haaswijk Knuth logic circuits Boolean chains DAG cost depth multiple output DAG"
+coordinator / system2_search_query,"""cut"" FPGA ""all paths"" priority cuts cut enumeration feasible cut DAG-aware rewriting balance FPGA Mishchenko ABC"
+coordinator / system2_search_query,functional decomposition boolean matching logic network multi output shared bound set disjoint support decomposition compatible functional cuts mapping
+coordinator / system2_search_query,Gottlob minimal constraint networks 2012 k decomposability Dechter Pearl binary network relations projection 2 join representation
+coordinator / system2_search_query,k representable relations decomposability join dependencies Dechter Pearl binary networks structure relational databases lossless join constraint decomposability
+coordinator / system2_search_query,"""permutation"" pair alignment Boolean matching disjoint-support decomposition matching permutations ""P-equivalence"" functions Boolean operations matching input correspondence boolean function composition"
+coordinator / system2_search_query,"""synthesis"" gate ""minimum depth"" NAND optimal networks all three variable functions NAND library minimum delay optimal synthesis 3-input NAND gates database NAND all 3-input Boolean functions"
+coordinator / system2_search_query,"logic synthesis exact synthesis shared DAG all functions ""multi-output"" SAT optimum size exact DAG synthesis library all Boolean functions ASIC"
+coordinator / system2_search_query,"""support"" symmetric circuits transpositions coarsest partition supporting nominal set finite symmetric groups Anderson Dawar supports vertices circuit theorem"
+coordinator / system2_search_query,"""permutation"" ""symmetric"" query complexity adaptive non-adaptive image preimage permutation S_n query decision tree functions certificates matching junta conjecture"
+coordinator / system2_search_query,"AND/OR DAG minimum cost shared subexpressions Boolean logic synthesis multi-level common subcircuits exact ""DAG"" cone of influence cut enumeration size transitive fanin objective function"
+coordinator / system2_search_query,“transitive fanin” total size minimize transitive fanin logic synthesis circuit minimizing size input cone logic network optimization Boolean
+coordinator / system2_search_query,"site:people.eecs.berkeley.edu cut node every path priority cuts feasible cut root ""cut"" technology LUT FPGA Mishchenko pdf"
+coordinator / system2_search_query,site:people.eecs.berkeley.edu Boolean network don’t cares replacing node function Boolean difference observability substitution cut G(x) complete SAT logic don’t care sets resubstitution Craig interpolation observability window
+coordinator / system2_search_query,"""coarsest supporting partition"" ""largest"" ""support"" Dawar minimum support symmetric group transpositions subgroup partitions minimum size"
+coordinator / system2_search_query,"""smallest support"" ""largest part"" supports symmetric circuits symmetric group support partitions transpositions nominal sets least supports"
+coordinator / system2_search_query,"""all 256"" ""NAND"" 3 inputs circuits generation all boolean functions table minimum cost gate count Boolean circuits DAG 256 functions generate all truth tables single circuit"
+coordinator / system2_search_query,"""all Boolean functions"" simultaneously circuit producing minimum size gates produces all possible functions of n variables three input all gates truth tables NAND ""simultaneously"" simultaneous computation"
+coordinator / system2_search_query,arxiv complexity measures on symmetric group and beyond decision trees input output indices Filmus Lindzey Meir query
+coordinator / system2_search_query,"""nonadaptive"" query complexity permutations sigma(i) decision tree permutation support function on symmetric group input transpositions adaptive questions"
+coordinator / system2_search_query,布尔函数 逻辑综合 最优 与非门 全部 三变量 布尔函数 精确综合 最小深度 多输出 共享节点 分解 约束
+coordinator / system2_search_query,布尔函数 布尔匹配 变量置换 对称群 变量排列 逻辑综合 匹配 引脚 端口 分解 电路 可观测性 输出替换
+coordinator / system2_search_query,"""multiple-output"" disjoint support decomposition common subfunctions decomposition Ashenhurst common decompositions simultaneous FPGA NAND mapping optimal preservation shared decompositions maximal factoring"
+coordinator / system2_search_query,"""all functions"" ""multi-output"" universal circuit ""NAND"" optimal library ""all"" ""three variables"" shared logic DAG total number ancestors optimum implementations 3-input functions"
+coordinator / system2_search_query,"circuit selection preserving node ""observability"" replacement ""Boolean difference"" stuck-at faults testability maximal number testable faults multi-level circuit synthesis maximum testability redundancy sharing functions"
+coordinator / system2_search_query,Hellerman catalogue logic NOR NAND gates 256 functions 3 input logic minimal networks early Nand table logic synthesis archive catalog 1963 Shimony minimum NAND two input
+coordinator / system2_search_query,"""gate"" ""minimum"" elementary uniform networks all functions of three variables two input nand 256 Hellerman optimal switching logic NAG library 3 variables"
+coordinator / system2_search_query,"""shared"" ""DAG"" optimal Boolean circuits multi-output library exact synthesis Boolean chains DAG topology synthesis multiple simultaneous outputs size depth 2025 2026 minimal circuits all small functions"
+coordinator / system2_search_query,"""common decomposition functions"" multiple output decomposition functions max shared cuts nand ""maximum"" Scholl related work"
+coordinator / system2_search_query,"""P-equivalence classes"" Boolean functions ""3,984"" 4 variables 3984 OEIS number equivalence Boolean variable permutation Harrison permutation groups"
+coordinator / system2_search_query,"Boolean functions ""3984"" input permutation ""NAND"" permutation classes 4 variable classification function classes equivalence symmetry 4-input switching functions"
+coordinator / system2_search_query,"site:oeis.org ""3984"" boolean functions permuting variables permutation equivalence 80 12"
+coordinator / system2_search_query,Hellerman 1963 catalog three variable or-invert logic circuits optimal universal H. Hellerman A Catalog of Three-Variable Or-Invert and And-Invert Logical Circuits DOI
+coordinator / literature_search_query,SAT Based Exact Synthesis using DAG topology multiple output logic synthesis NAND depth boolean network all functions
+coordinator / system2_search_query,"""equivariant maps"" transitive G sets H-fixed points X^H proposition G/H maps fixed points groups lemma lecture notes equivariant section orbit stabilizer"
+coordinator / system2_search_query,symmetric boolean logic circuits symmetry breaking n−1 labeled input NAND synthesis choice optimal depth invariant selectors min depth named variables canonical true function swapping symmetry
+coordinator / literature_search_query,decision tree complexity on permutations nonadaptive symmetric group only forward queries multislice transpositions junta
+coordinator / literature_search_query,Boolean functions symmetric groups input variable permutation equivalence orbit alignment logic synthesis classification Boolean matching
+coordinator / system2_search_query,"""nonadaptive"" permutations query complexities forward inverse queries symmetric group boolean functions decision tree complexity adaptive queries permutation oracle on S_n query nonadaptive function deterministic"
+coordinator / system2_search_query,"Boolean matching ""double cosets"" input permutations NPN operation fanout-free merging libraries representatives permutation synthesis boolean function 4-variables NAND classification"
+coordinator / system2_search_query,"""common decomposition functions"" maximizing multi output ""number"" decomposition functions Scholl partial functions table sharing 1995 exact multiple output maximization shared decomposition feasible cut DAG boolean network"
+coordinator / system2_search_query,"""NAND"" preservation intermediate functional decomposition node replacement forced fanout perturbation test logic synthesis Boolean differences propagation multiple outputs under cuts sensitivity"
+coordinator / literature_search_query,boolean network synthesis resubstitution observability don’t cares Boolean differences cut simultaneous multi output functional decomposition
+coordinator / literature_search_query,NAND circuit minimum three input synthesis exact circuits minimizing logic depth fanout cones gates Boolean decomposition shared multi-output functions
+coordinator / system2_search_query,"""symmetric"" ""NAND"" canonical circuits gate stabilizer group logic depth circuits symmetric unlabelled inputs equivariant synthesis Boolean circuits rigid gate support fixed point gates symmetric groups"
+coordinator / system2_search_query,equivariant selections choice of canonical label invariant under automorphisms orbit representatives fixed maps H-equivariant fixed points sets theorem G-set finite groups
+coordinator / system2_search_query,"""NAND"" optimal three input logic ""minimal"" ""minimum"" networks sharing subcircuits exhaustive database 256 two-input NAND depth sharing table circuit catalogue NPN NAND DAG exact database nand circuits synthesis three inputs hobbyist"
+coordinator / system2_search_query,2025 2026 exact synthesis arbitrary all Boolean functions small NAND optimal circuits database enumerating minimum depth DAG Boolean chains branch-and-bound three variables multiple output minimal fanin cones
+coordinator / system2_search_query,"""multiple-output"" ""simultaneously"" NPN exact synthesis Boolean chains depths circuits total sum fanin cone global topology optimum rules functional sharing Boolean ancestors cost"
+coordinator / system2_search_query,"""optimal"" ""common decomposition"" simultaneous maximum common decomposition functions disjoint support decomposition shared decomposition logic common subfunctions multi-output 2025 2026 logic mapping partitions common functions exact synthesis arbitrary multi-output"
+coordinator / system2_search_query,"logic synthesis DAG preserving intermediate signal replacement function global node observability ""Boolean difference"" compatible multilevel network simultanous node restructuring technology mapping 2025 2026"
+coordinator / system2_search_query,"""non-adaptive"" ""decision tree"" ""permutation"" Boolean function on permutations inverse queries adaptivity gap oracle image symmetric group query problem forward only 2025 2026"
+coordinator / system2_search_query,"""variable permutation"" ""Boolean"" functions input alignment NPN representative merge NAND double coset oracle queries matching truth tables symmetry boolean circuit 2025 2026"
+coordinator / literature_search_query,functions on the symmetric group Boolean decision tree queries permutation multislice forward queries adaptive transposition inverse permutation complexity combinatorics
+coordinator / system2_search_query,"""inverse queries"" ""permutation"" ""adaptive"" decision tree symmetric group Boolean functions mixed directions classical ""forward queries"" bijections separation queries image preimage multislice query directed"
+coordinator / system2_search_query,"""permutation"" ""decision tree"" forward and inverse cost multislice symmetric groups adaptivity query complexity image and preimage separation classification orbits input permutation 2026"
+coordinator / system2_search_query,boolean matching alignment decision tree complexity Boolean functions under permutations using input pattern matching queries P-equivalence variable correspondence multiple logic gates unknown pin permutation NPN classes operations permutations composition
+coordinator / system2_search_query,"""permutation"" ""forward and inverse"" ""decision trees"" group functions on S_n adaptive nonadaptive ""permutations"" query Boolean functions decision tree certificate complexity multislice"

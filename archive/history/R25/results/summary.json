@@ -1,0 +1,57 @@
+{
+  "cases": 16,
+  "total_programs": 1088,
+  "rows": 8968,
+  "generated_distinct": 256,
+  "rejected": 50,
+  "permutations": 150,
+  "commands": 12,
+  "cli": {
+    "positive": 32,
+    "negative": 8,
+    "behavior": 32,
+    "correct_id": 32,
+    "raw_compiled": 4,
+    "raw_strict": 4,
+    "sorted_compiled": 12,
+    "sorted_strict": 4,
+    "sorted_reasons": {
+      "通过": 12,
+      "同深但父对未选中": 17,
+      "绕路": 3
+    },
+    "raw_distinct_source": 16,
+    "canonical_distinct_source": 8,
+    "canonical_from_id": 32,
+    "rows": 376
+  },
+  "reversed": {
+    "same": false,
+    "order": [
+      "sel",
+      "leftbit",
+      "rightbit"
+    ],
+    "targets": [
+      216,
+      228
+    ],
+    "rows": 8,
+    "differences": 4,
+    "first": {
+      "inputs": {
+        "sel": 0,
+        "leftbit": 1,
+        "rightbit": 0
+      },
+      "word": "010",
+      "left": 0,
+      "right": 1
+    }
+  },
+  "reordered_example": {
+    "source": "function pick(rightbit, leftbit, sel) { return sel ? leftbit : rightbit; }",
+    "before": 202,
+    "after": 216
+  }
+}

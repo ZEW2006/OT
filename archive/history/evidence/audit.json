@@ -1,0 +1,371 @@
+{
+  "119_single_parent_targets": [
+    136,
+    138,
+    139,
+    140,
+    141,
+    143,
+    153,
+    155,
+    157,
+    159,
+    168,
+    184,
+    200,
+    216,
+    248
+  ],
+  "MANIFEST.sha256": 129,
+  "SHA256SUMS.txt": 242,
+  "T0": {
+    "feasible": 2633,
+    "forced": 88,
+    "newly_unique": [
+      135,
+      147,
+      149,
+      175,
+      187,
+      207,
+      221,
+      243,
+      245
+    ],
+    "options_127": [
+      [
+        136,
+        160
+      ],
+      [
+        136,
+        192
+      ],
+      [
+        136,
+        224
+      ],
+      [
+        136,
+        240
+      ],
+      [
+        160,
+        192
+      ],
+      [
+        160,
+        200
+      ],
+      [
+        160,
+        204
+      ],
+      [
+        168,
+        192
+      ],
+      [
+        170,
+        192
+      ]
+    ],
+    "price": 168,
+    "tables": 2156
+  },
+  "T0_pairwise_only_counterexample": [
+    [
+      224,
+      240,
+      31
+    ],
+    [
+      200,
+      204,
+      55
+    ],
+    [
+      168,
+      170,
+      87
+    ]
+  ],
+  "T14": {
+    "feasible": 2594,
+    "forced": 92,
+    "newly_unique": [
+      3,
+      12,
+      48,
+      135,
+      147,
+      149,
+      175,
+      187,
+      207,
+      221,
+      243,
+      245,
+      255
+    ],
+    "options_127": [
+      [
+        136,
+        160
+      ],
+      [
+        136,
+        192
+      ],
+      [
+        136,
+        224
+      ],
+      [
+        160,
+        192
+      ],
+      [
+        160,
+        200
+      ],
+      [
+        160,
+        204
+      ],
+      [
+        168,
+        192
+      ],
+      [
+        170,
+        192
+      ]
+    ],
+    "price": 262,
+    "tables": 2140
+  },
+  "complete_of_42": {
+    "count": 0,
+    "direct": 42,
+    "fixed": 42,
+    "greedy": 0,
+    "menu": 42,
+    "oracle": 17,
+    "specific": 0
+  },
+  "different_definitions_between_teams": {
+    "T0": 104,
+    "T14": 109
+  },
+  "distinct_parent_maps": {
+    "count": 0,
+    "direct": 41,
+    "fixed": 1,
+    "greedy": 0,
+    "menu": 41,
+    "oracle": 17,
+    "specific": 0
+  },
+  "fixed_address_stats": {
+    "addresses_127": [
+      30,
+      249,
+      35
+    ],
+    "variable_addresses": 239
+  },
+  "frozen_delta": {
+    "forced_now": [
+      3,
+      12,
+      48,
+      255
+    ],
+    "new_targets_forced": [],
+    "removed": 39
+  },
+  "future": {
+    "A": {
+      "goal": 46,
+      "minimum_usage": {
+        "(179, 213)": 16,
+        "(179, 221)": 15,
+        "(187, 213)": 16
+      },
+      "only_for_110": [
+        179,
+        221
+      ],
+      "required_pair": [
+        213,
+        243
+      ],
+      "set": [
+        213,
+        245
+      ],
+      "total": 15
+    },
+    "B": {
+      "goal": 79,
+      "minimum_usage": {
+        "(179, 213)": 16,
+        "(179, 221)": 16,
+        "(187, 213)": 15
+      },
+      "only_for_110": [
+        187,
+        213
+      ],
+      "required_pair": [
+        179,
+        240
+      ],
+      "set": [
+        179,
+        243
+      ],
+      "total": 15
+    }
+  },
+  "joint_checks": 12,
+  "menu": {
+    "above_q": 135,
+    "alternatives_127": [
+      [
+        136,
+        160
+      ],
+      [
+        136,
+        192
+      ],
+      [
+        136,
+        224
+      ],
+      [
+        160,
+        192
+      ]
+    ],
+    "combinations": 207105691530758757554922944781504821755373420544000000000000000,
+    "edges": 979,
+    "flexible": 96,
+    "max_mates": 32,
+    "point_3": [
+      32,
+      [
+        253,
+        254
+      ],
+      4
+    ]
+  },
+  "pins": {
+    "minimal_differences": [
+      [
+        23,
+        27
+      ],
+      [
+        27,
+        29,
+        151
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        46,
+        110
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        58,
+        122
+      ],
+      [
+        116,
+        117
+      ],
+      [
+        116,
+        124
+      ]
+    ],
+    "optimal_extra": [
+      [
+        27,
+        46,
+        58,
+        116
+      ]
+    ],
+    "residual_tables": 1125,
+    "single": 142,
+    "total": 146
+  },
+  "strict_control": {
+    "above_q": 0,
+    "alternatives_127": [
+      [
+        136,
+        160
+      ],
+      [
+        136,
+        192
+      ],
+      [
+        136,
+        224
+      ],
+      [
+        160,
+        192
+      ]
+    ],
+    "combinations": 297429005952177138792698275472930242560,
+    "edges": 426,
+    "flexible": 94,
+    "local": {
+      "addresses_127": [
+        30,
+        246,
+        36
+      ],
+      "distinct_maps": 40,
+      "max_added": 14,
+      "orders_passed": 42,
+      "variable_addresses": 239
+    },
+    "locked": {
+      "addresses_127": [
+        31,
+        249,
+        35
+      ],
+      "distinct_maps": 1,
+      "logical_id_127": 88,
+      "max_added": 14,
+      "orders_passed": 42,
+      "variable_addresses": 239
+    },
+    "max_mates": 15,
+    "point_3": [
+      4,
+      [
+        253,
+        254
+      ],
+      4
+    ]
+  },
+  "trials": 588
+}

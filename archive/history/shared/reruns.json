@@ -1,0 +1,44 @@
+[
+  {
+    "folder": "R22",
+    "args": [
+      "verify.py"
+    ],
+    "last": "PASS research 22 standard",
+    "rc": 0
+  },
+  {
+    "folder": "R23",
+    "args": [
+      "verify.py"
+    ],
+    "last": "PASS research 23",
+    "rc": 0
+  },
+  {
+    "folder": "R24",
+    "args": [
+      "verify.py"
+    ],
+    "last": "PASS research 24",
+    "rc": 0
+  },
+  {
+    "folder": "R25",
+    "args": [
+      "verify.py",
+      "--native"
+    ],
+    "last": "PASS research 25",
+    "rc": 0
+  },
+  {
+    "folder": "Review",
+    "args": [
+      "audit/verify.py",
+      "audit/submission.zip"
+    ],
+    "last": "PASS: exact support 604; RUP lemmas 11301 + 43 cores + final contradiction",
+    "rc": 0
+  }
+]

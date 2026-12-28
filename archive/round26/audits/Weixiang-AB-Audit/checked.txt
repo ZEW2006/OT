@@ -1,0 +1,33 @@
+original manifest R26-A 773
+original manifest R26-B 773
+result digests phase2 88
+result digests second 31
+B frozen 363 B second manifest (excluding itself) 147
+B 3 inputs 300 chains 2400 rows {'absent': 182, 'both': 12, 'inverse_only': 53, 'original': 65}
+B 4 inputs 8720 chains 139520 rows {'absent': 6410, 'both': 198, 'inverse_only': 1056, 'original': 1254}
+A/B matched chains 300
+valid pairs 3269
+forced 248 users [167, 199]
+upper = 145 - 5 = 140
+original edits 34 new depths {} structural / effective / distinct H / exact / exact & no bypass 65 65 59 52 39
+recommended edits 0 new depths {} structural / effective / distinct H / exact / exact & no bypass 140 140 90 56 45
+blindopt edits 140 new depths {} structural / effective / distinct H / exact / exact & no bypass 140 140 90 21 21
+blindbound edits 97 new depths {} structural / effective / distinct H / exact / exact & no bypass 140 140 90 42 42
+preserve edits 13 new depths {248: 4, 167: 4, 199: 4} structural / effective / distinct H / exact / exact & no bypass 139 139 89 56 45
+maximize edits 14 new depths {248: 4, 167: 4, 199: 4} structural / effective / distinct H / exact / exact & no bypass 140 140 89 56 45
+preserve previous hits retained 138
+maximize previous hits retained 134
+exact without bypass lost from original [(119, 127), (119, 128), (119, 135)]
+exact without bypass newly gained 9
+recommended: exact but bypassed (case, f, H, one path)
+(32, 60, 20, [20, 255, 240])
+(41, 63, 64, [64, 255, 240])
+(42, 63, 21, [21, 255, 240])
+(52, 192, 64, [64, 255, 240])
+(62, 195, 65, [65, 255, 240])
+(66, 195, 130, [130, 255, 240])
+(141, 95, 32, [32, 255, 240])
+(142, 95, 19, [19, 255, 240])
+(152, 160, 32, [32, 255, 240])
+(162, 165, 33, [33, 255, 240])
+(166, 165, 132, [132, 255, 240])

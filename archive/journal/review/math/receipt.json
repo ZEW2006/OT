@@ -1,0 +1,16 @@
+{
+  "task": "math",
+  "started": "2026-12-28T15:47:04.508259+00:00",
+  "prompt_sha256": "f9f60904726a3c377194f22e73fcb3d655376c46c26ecb52a52272708f8df180",
+  "ended": "2026-12-28T15:47:33.500446+00:00",
+  "rc": 0,
+  "receipt": {
+    "mode": "public",
+    "ok": true,
+    "blind_author_certified": false,
+    "version": "codex-cli 0.180.0-alpha.5.1",
+    "rc": 0,
+    "seconds": 28.828
+  },
+  "reply_sha256": "a2827e66307ce8539e21b20d93075e5d355670de23ad7049b8b9684ea916c250"
+}

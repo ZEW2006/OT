@@ -1,0 +1,8 @@
+inputs x y z
+let a = nand(y, z)
+let b = nand(x, z)
+let c = nand(a, b)
+let d = nand(c, z)
+let e = nand(x, y)
+let f = nand(d, e)
+emit f

@@ -1,0 +1,214 @@
+{
+  "standards": {
+    "one": {
+      "sequences": 480,
+      "DENIED": 240,
+      "hits": 0,
+      "misses": 128,
+      "BUDGET": 112,
+      "OK": 80,
+      "SHORT": 48,
+      "sha256": "e8f8234eceaa758ffb6d1c44748c6055f7e738060e10bc33cdcc99f9c11be193"
+    },
+    "two": {
+      "sequences": 28800,
+      "DENIED": 28800,
+      "hits": 400,
+      "misses": 14960,
+      "BUDGET": 13440,
+      "OK": 9200,
+      "SHORT": 6160,
+      "sha256": "8ad3a35f3ddb2d77af75000423be718e8f07fd44f87a322d8d257d357e6cce9f"
+    },
+    "long": {
+      "sequences": 80,
+      "OK": 384,
+      "DENIED": 560,
+      "BUDGET": 304,
+      "hits": 363,
+      "misses": 245,
+      "SHORT": 224,
+      "sha256": "a5e280067d2f6cb514b05b61b83abfc180f52e57f14407f6328c081dad23906c"
+    }
+  },
+  "negative": {
+    "charge_budget_first": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "viewer",
+          "qty": 0,
+          "budget": 0
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[0].status",
+        "expected": "DENIED",
+        "actual": "BUDGET"
+      }
+    },
+    "premature_visit": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "viewer",
+          "qty": 0,
+          "budget": 0
+        }
+      ],
+      "scope": "debug_only",
+      "first": {
+        "path": ".misses",
+        "expected": 0,
+        "actual": 1
+      }
+    },
+    "refund_short": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 1,
+          "budget": 2
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[0].remaining",
+        "expected": 0,
+        "actual": 2
+      }
+    },
+    "legacy_role": {
+      "version": "v2",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 0
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[0].status",
+        "expected": "DENIED",
+        "actual": "BUDGET"
+      }
+    },
+    "skip_role_on_hit": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        },
+        {
+          "role": "viewer",
+          "qty": 0,
+          "budget": 0
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[1].status",
+        "expected": "DENIED",
+        "actual": "BUDGET"
+      }
+    },
+    "skip_budget_on_hit": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        },
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 0
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[1].status",
+        "expected": "BUDGET",
+        "actual": "OK"
+      }
+    },
+    "free_hit": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        },
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[1].remaining",
+        "expected": 0,
+        "actual": 2
+      }
+    },
+    "drop_event_on_hit": {
+      "version": "v1",
+      "stock": 0,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        },
+        {
+          "role": "clerk",
+          "qty": 0,
+          "budget": 2
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events.length",
+        "expected": 2,
+        "actual": 1
+      }
+    },
+    "omit_stock": {
+      "version": "v1",
+      "stock": 1,
+      "requests": [
+        {
+          "role": "clerk",
+          "qty": 1,
+          "budget": 2
+        },
+        {
+          "role": "clerk",
+          "qty": 1,
+          "budget": 2
+        }
+      ],
+      "scope": "visible",
+      "first": {
+        "path": ".events[1].status",
+        "expected": "SHORT",
+        "actual": "OK"
+      }
+    }
+  }
+}

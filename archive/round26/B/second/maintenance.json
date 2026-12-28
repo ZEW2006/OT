@@ -1,0 +1,1266 @@
+{
+  "summary": {
+    "existing": {
+      "totals": {
+        "output": {
+          "legal_accept": 3,
+          "miss": 2,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 8
+        },
+        "staged_explicit": {
+          "legal_accept": 3,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 8
+        },
+        "staged_all": {
+          "legal_accept": 2,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 1,
+          "reference_lines": 6,
+          "initial_lines": 8
+        },
+        "strict_explicit": {
+          "legal_accept": 0,
+          "miss": 0,
+          "legal_refused": 3,
+          "unsupported": 0,
+          "reference_lines": 7,
+          "initial_lines": 8
+        },
+        "strict_all": {
+          "legal_accept": 0,
+          "miss": 0,
+          "legal_refused": 3,
+          "unsupported": 0,
+          "reference_lines": 7,
+          "initial_lines": 8
+        },
+        "host_all_control": {
+          "legal_accept": 3,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 8
+        }
+      },
+      "targets": [
+        84,
+        84,
+        84,
+        169,
+        84,
+        84
+      ]
+    },
+    "lamp": {
+      "totals": {
+        "output": {
+          "legal_accept": 3,
+          "miss": 2,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 10
+        },
+        "staged_explicit": {
+          "legal_accept": 3,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 10
+        },
+        "staged_all": {
+          "legal_accept": 2,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 1,
+          "reference_lines": 7,
+          "initial_lines": 10
+        },
+        "strict_explicit": {
+          "legal_accept": 0,
+          "miss": 0,
+          "legal_refused": 3,
+          "unsupported": 0,
+          "reference_lines": 9,
+          "initial_lines": 10
+        },
+        "strict_all": {
+          "legal_accept": 0,
+          "miss": 0,
+          "legal_refused": 3,
+          "unsupported": 0,
+          "reference_lines": 9,
+          "initial_lines": 10
+        },
+        "host_all_control": {
+          "legal_accept": 3,
+          "miss": 0,
+          "legal_refused": 0,
+          "unsupported": 0,
+          "reference_lines": 4,
+          "initial_lines": 10
+        }
+      },
+      "targets": [
+        84,
+        84,
+        84,
+        254,
+        84,
+        84
+      ]
+    }
+  },
+  "existing": [
+    {
+      "label": "base",
+      "legal": true,
+      "source": "def f(a,b,c):\n both=not (b or c)\n return not (both or a)",
+      "changed_lines": 0,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      }
+    },
+    {
+      "label": "equivalent",
+      "legal": true,
+      "source": "def f(a,b,c):\n both=(not b) and (not c)\n return not (both or a)",
+      "changed_lines": 1,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 1
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 1
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      }
+    },
+    {
+      "label": "split",
+      "legal": true,
+      "source": "def f(a,b,c):\n temp=b or c\n both=not temp\n return not (both or a)",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "unsupported",
+          "reason": "unsupported_cut",
+          "reference_edits": 2
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 3,
+            "reason": "absent"
+          },
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 3,
+            "reason": "absent"
+          },
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 9,
+        "depth": 6,
+        "bits": 2,
+        "trace": [
+          [
+            "000",
+            0,
+            1,
+            0
+          ],
+          [
+            "100",
+            0,
+            1,
+            0
+          ],
+          [
+            "010",
+            1,
+            0,
+            1
+          ],
+          [
+            "110",
+            1,
+            0,
+            0
+          ],
+          [
+            "001",
+            1,
+            0,
+            1
+          ],
+          [
+            "101",
+            1,
+            0,
+            0
+          ],
+          [
+            "011",
+            1,
+            0,
+            1
+          ],
+          [
+            "111",
+            1,
+            0,
+            0
+          ]
+        ],
+        "normal": [
+          "inputs x y\nlet g1 = nand(y, y)\nlet g2 = nand(x, x)\nlet g3 = nand(g1, g2)\nemit g3\n",
+          "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+          "inputs x y\nlet g1 = nand(y, y)\nlet g2 = nand(x, x)\nlet g3 = nand(g1, g2)\nlet g4 = nand(g1, y)\nlet g5 = nand(g3, g4)\nemit g5\n"
+        ]
+      }
+    },
+    {
+      "label": "outer_change",
+      "legal": true,
+      "source": "def f(a,b,c):\n both=not (b or c)\n return both ^ a",
+      "changed_lines": 1,
+      "target": 169,
+      "flat": {
+        "gates": 9,
+        "depth": 5,
+        "bits": 0
+      },
+      "intended": "10010101",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "both",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 1
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 1
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      }
+    },
+    {
+      "label": "lost_binding",
+      "legal": false,
+      "source": "def f(a,b,c):\n return (b or c) and (not a)",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 2
+        },
+        "staged_explicit": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "staged_all": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        }
+      }
+    },
+    {
+      "label": "compensating_flip",
+      "legal": false,
+      "source": "def f(a,b,c):\n both=b or c\n return both and (not a)",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 2
+        },
+        "staged_explicit": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "staged_all": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        }
+      }
+    }
+  ],
+  "lamp": [
+    {
+      "label": "base",
+      "legal": true,
+      "source": "def task(a, b, c):\n    idle = not (b or c)\n    return not (idle or a)\n",
+      "changed_lines": 0,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      }
+    },
+    {
+      "label": "equivalent",
+      "legal": true,
+      "source": "def task(a, b, c):\n    idle = (not b) and (not c)\n    return (not idle) and (not a)\n",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      }
+    },
+    {
+      "label": "split",
+      "legal": true,
+      "source": "def task(a, b, c):\n    busy = c or b\n    idle = not busy\n    return not (a or idle)\n",
+      "changed_lines": 3,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "unsupported",
+          "reason": "unsupported_cut",
+          "reference_edits": 3
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 3,
+            "reason": "absent"
+          },
+          "reference_edits": 3
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 3,
+            "reason": "absent"
+          },
+          "reference_edits": 3
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 10,
+        "depth": 6,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 0
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 0
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 9,
+        "depth": 6,
+        "bits": 2,
+        "trace": [
+          [
+            "000",
+            0,
+            1,
+            0
+          ],
+          [
+            "100",
+            0,
+            1,
+            0
+          ],
+          [
+            "010",
+            1,
+            0,
+            1
+          ],
+          [
+            "110",
+            1,
+            0,
+            0
+          ],
+          [
+            "001",
+            1,
+            0,
+            1
+          ],
+          [
+            "101",
+            1,
+            0,
+            0
+          ],
+          [
+            "011",
+            1,
+            0,
+            1
+          ],
+          [
+            "111",
+            1,
+            0,
+            0
+          ]
+        ],
+        "normal": [
+          "inputs x y\nlet g1 = nand(y, y)\nlet g2 = nand(x, x)\nlet g3 = nand(g1, g2)\nemit g3\n",
+          "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+          "inputs x y\nlet g1 = nand(y, y)\nlet g2 = nand(x, x)\nlet g3 = nand(g1, g2)\nlet g4 = nand(g1, y)\nlet g5 = nand(g3, g4)\nemit g5\n"
+        ]
+      }
+    },
+    {
+      "label": "outer_change",
+      "legal": true,
+      "source": "def task(a, b, c):\n    idle = not (b or c)\n    return a or (not idle)\n",
+      "changed_lines": 1,
+      "target": 254,
+      "flat": {
+        "gates": 7,
+        "depth": 4,
+        "bits": 0
+      },
+      "intended": "01111111",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_explicit": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "staged_all": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": {
+            "name": "idle",
+            "line": 2,
+            "reason": "absent"
+          },
+          "reference_edits": 0
+        },
+        "host_all_control": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 0
+        }
+      },
+      "explicit_cost": {
+        "gates": 7,
+        "depth": 4,
+        "bits": 1
+      },
+      "trace": [
+        {
+          "word": "000",
+          "boundary": 1,
+          "out": 0
+        },
+        {
+          "word": "100",
+          "boundary": 1,
+          "out": 1
+        },
+        {
+          "word": "010",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "110",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "001",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "101",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "011",
+          "boundary": 0,
+          "out": 1
+        },
+        {
+          "word": "111",
+          "boundary": 0,
+          "out": 1
+        }
+      ],
+      "extra_14_in_first": true,
+      "all_control_cost": {
+        "gates": 7,
+        "depth": 4,
+        "bits": 1
+      }
+    },
+    {
+      "label": "lost_binding",
+      "legal": false,
+      "source": "def task(a, b, c):\n    quiet = not (b or c)\n    return not (quiet or a)\n",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 2
+        },
+        "staged_explicit": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "staged_all": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "rejected",
+          "reason": "missing_binding",
+          "reference_edits": 2
+        }
+      }
+    },
+    {
+      "label": "compensating_flip",
+      "legal": false,
+      "source": "def task(a, b, c):\n    idle = b or c\n    return idle and (not a)\n",
+      "changed_lines": 2,
+      "target": 84,
+      "flat": {
+        "gates": 4,
+        "depth": 3,
+        "bits": 0
+      },
+      "intended": "00101010",
+      "decisions": {
+        "output": {
+          "status": "accepted",
+          "reason": "",
+          "reference_edits": 2
+        },
+        "staged_explicit": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "staged_all": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "strict_explicit": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "strict_all": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        },
+        "host_all_control": {
+          "status": "rejected",
+          "reason": "meaning_mismatch",
+          "reference_edits": 2
+        }
+      }
+    }
+  ]
+}

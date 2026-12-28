@@ -1,0 +1,1644 @@
+{
+  "utc": "2026-12-28T12:26:18.465922+00:00",
+  "data": {
+    "files": {
+      "PLAN.md": "7b86f9dd81433f0c64d7ca08b3e04632e76c361d098c14c19bdd18a65682c5c0",
+      "run.py": "90a0c86189665310e7550db7acd0a1d91455ba9b06724e12085e8b739a4d9cd4",
+      "history.py": "366025857843c450245f51da9e80a7fde2e88976b841d715fda73c5e2e964edf",
+      "setup.json": "1c4139e2828b6f5019c5d611a0cb95a6291dc274ffeb54710ca86481f360e308",
+      "batches.csv": "d053e7ca2ac0a6493e3335c067266a4008fcbbe79881a13b08c3e3835e24efaa",
+      "inputs.bin": "3cf6263343cf4a5b26b73da8eb627a0001b160806f5f2173025fde1d2b081d08"
+    },
+    "checks": 2016,
+    "mutants": [
+      {
+        "engine": "loop",
+        "version": "0.1",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "0.1",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "0.1",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "0.1",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "R15",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "R15",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "R15",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "R15",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "112",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "112",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "112",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "loop",
+        "version": "112",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "0.1",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "0.1",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "0.1",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "0.1",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "R15",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "R15",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "R15",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "R15",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "112",
+        "fault": "swap",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "112",
+        "fault": "stale",
+        "errors": 11,
+        "first": {
+          "index": 1,
+          "expected": [
+            1,
+            0
+          ],
+          "got": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "112",
+        "fault": "carry",
+        "errors": 16,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "got": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "engine": "local",
+        "version": "112",
+        "fault": "eq",
+        "errors": 10,
+        "first": {
+          "index": 0,
+          "expected": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "got": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "inputs": {
+      "large": {
+        "requests": 131072,
+        "token": "691feb08791d2072fef6b8db8451058dd79ad02328cbda37089ec1b8ce1f3921",
+        "counts": [
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192
+        ],
+        "cache_hits": 8008,
+        "last": 13
+      },
+      "medium": {
+        "requests": 65536,
+        "token": "732b57319cf9fca70726d7100548957df173fb5429d123c94a1b789e5ebdb38f",
+        "counts": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "cache_hits": 4004,
+        "last": 13
+      },
+      "random": {
+        "requests": 8192,
+        "token": "8c916719cc259a29772882a4c739167f9a0c90276f10c5757ef55507e3a53f5d",
+        "counts": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cache_hits": 541,
+        "last": 6
+      },
+      "runs": {
+        "requests": 8192,
+        "token": "8fbd171857c3a1c0b3675360fae695d9fda32c1c835134c62fc9b394c8eab552",
+        "counts": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cache_hits": 8176,
+        "last": 15
+      },
+      "hot": {
+        "requests": 8192,
+        "token": "383da60c5fe21ddb5655f43a7fff3174924c09109aa74700b5f1fc911374023a",
+        "counts": [
+          7712,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "cache_hits": 7264,
+        "last": 0
+      }
+    },
+    "structures": {
+      "0.1/AB/A": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 11
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 11,
+        "expanded": 11,
+        "max_derived_load": 1
+      },
+      "0.1/AB/B": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "0.1/AB/separate": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 11
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 16,
+        "expanded": 16,
+        "max_derived_load": 1
+      },
+      "0.1/AB/joint": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 16
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 11,
+        "expanded": 16,
+        "max_derived_load": 2
+      },
+      "0.1/AB/unfold": {
+        "blocks": [
+          {
+            "gates": 16,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 16
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 16,
+        "expanded": 16,
+        "max_derived_load": 1
+      },
+      "0.1/cmp/lt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "0.1/cmp/eq": {
+        "blocks": [
+          {
+            "gates": 13,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 14
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 13,
+        "expanded": 14,
+        "max_derived_load": 2
+      },
+      "0.1/cmp/gt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "0.1/cmp/leftZero": {
+        "blocks": [
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 6,
+        "expanded": 6,
+        "max_derived_load": 1
+      },
+      "0.1/cmp/rightZero": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 6,
+        "max_derived_load": 2
+      },
+      "0.1/cmp/separate": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 13,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 14
+          },
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 40,
+        "expanded": 44,
+        "max_derived_load": 2
+      },
+      "0.1/cmp/joint": {
+        "blocks": [
+          {
+            "gates": 29,
+            "max_derived_load": 5,
+            "gate_reuses": 13,
+            "expanded": 44
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 29,
+        "expanded": 44,
+        "max_derived_load": 5
+      },
+      "0.1/cmp/unfold": {
+        "blocks": [
+          {
+            "gates": 44,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 44
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 44,
+        "expanded": 44,
+        "max_derived_load": 1
+      },
+      "0.1/cmp/segment": {
+        "blocks": [
+          {
+            "gates": 23,
+            "max_derived_load": 4,
+            "gate_reuses": 10,
+            "expanded": 35
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 2,
+        "gates": 28,
+        "expanded": 41,
+        "max_derived_load": 4
+      },
+      "0.1/add/lo": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "0.1/add/hi": {
+        "blocks": [
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 15,
+        "expanded": 17,
+        "max_derived_load": 3
+      },
+      "0.1/add/carry": {
+        "blocks": [
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 6,
+        "expanded": 6,
+        "max_derived_load": 1
+      },
+      "0.1/add/separate": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          },
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          },
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 26,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "0.1/add/joint": {
+        "blocks": [
+          {
+            "gates": 24,
+            "max_derived_load": 3,
+            "gate_reuses": 4,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "0.1/add/unfold": {
+        "blocks": [
+          {
+            "gates": 28,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 28,
+        "expanded": 28,
+        "max_derived_load": 1
+      },
+      "0.1/add/segment": {
+        "blocks": [
+          {
+            "gates": 7,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 8
+          },
+          {
+            "gates": 17,
+            "max_derived_load": 3,
+            "gate_reuses": 3,
+            "expanded": 20
+          }
+        ],
+        "passed_bits": 1,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "R15/AB/A": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 11
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 11,
+        "expanded": 11,
+        "max_derived_load": 1
+      },
+      "R15/AB/B": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "R15/AB/separate": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 11
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 16,
+        "expanded": 16,
+        "max_derived_load": 1
+      },
+      "R15/AB/joint": {
+        "blocks": [
+          {
+            "gates": 11,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 16
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 11,
+        "expanded": 16,
+        "max_derived_load": 2
+      },
+      "R15/AB/unfold": {
+        "blocks": [
+          {
+            "gates": 16,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 16
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 16,
+        "expanded": 16,
+        "max_derived_load": 1
+      },
+      "R15/cmp/lt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "R15/cmp/eq": {
+        "blocks": [
+          {
+            "gates": 12,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 23
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 12,
+        "expanded": 23,
+        "max_derived_load": 2
+      },
+      "R15/cmp/gt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "R15/cmp/leftZero": {
+        "blocks": [
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 4,
+        "expanded": 7,
+        "max_derived_load": 2
+      },
+      "R15/cmp/rightZero": {
+        "blocks": [
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 4,
+        "expanded": 7,
+        "max_derived_load": 2
+      },
+      "R15/cmp/separate": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 12,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 23
+          },
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          },
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 36,
+        "expanded": 55,
+        "max_derived_load": 2
+      },
+      "R15/cmp/joint": {
+        "blocks": [
+          {
+            "gates": 28,
+            "max_derived_load": 4,
+            "gate_reuses": 13,
+            "expanded": 55
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 28,
+        "expanded": 55,
+        "max_derived_load": 4
+      },
+      "R15/cmp/unfold": {
+        "blocks": [
+          {
+            "gates": 55,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 55
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 55,
+        "expanded": 55,
+        "max_derived_load": 1
+      },
+      "R15/cmp/segment": {
+        "blocks": [
+          {
+            "gates": 22,
+            "max_derived_load": 4,
+            "gate_reuses": 10,
+            "expanded": 46
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 2,
+        "gates": 27,
+        "expanded": 52,
+        "max_derived_load": 4
+      },
+      "R15/add/lo": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "R15/add/hi": {
+        "blocks": [
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 15,
+        "expanded": 17,
+        "max_derived_load": 3
+      },
+      "R15/add/carry": {
+        "blocks": [
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 6,
+        "expanded": 6,
+        "max_derived_load": 1
+      },
+      "R15/add/separate": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          },
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          },
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 26,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "R15/add/joint": {
+        "blocks": [
+          {
+            "gates": 24,
+            "max_derived_load": 3,
+            "gate_reuses": 4,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "R15/add/unfold": {
+        "blocks": [
+          {
+            "gates": 28,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 28,
+        "expanded": 28,
+        "max_derived_load": 1
+      },
+      "R15/add/segment": {
+        "blocks": [
+          {
+            "gates": 7,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 8
+          },
+          {
+            "gates": 17,
+            "max_derived_load": 3,
+            "gate_reuses": 3,
+            "expanded": 20
+          }
+        ],
+        "passed_bits": 1,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "112/AB/A": {
+        "blocks": [
+          {
+            "gates": 10,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 13
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 10,
+        "expanded": 13,
+        "max_derived_load": 2
+      },
+      "112/AB/B": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "112/AB/separate": {
+        "blocks": [
+          {
+            "gates": 10,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 13
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 15,
+        "expanded": 18,
+        "max_derived_load": 2
+      },
+      "112/AB/joint": {
+        "blocks": [
+          {
+            "gates": 12,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 18
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 12,
+        "expanded": 18,
+        "max_derived_load": 3
+      },
+      "112/AB/unfold": {
+        "blocks": [
+          {
+            "gates": 18,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 18
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 18,
+        "expanded": 18,
+        "max_derived_load": 1
+      },
+      "112/cmp/lt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "112/cmp/eq": {
+        "blocks": [
+          {
+            "gates": 13,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 14
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 13,
+        "expanded": 14,
+        "max_derived_load": 2
+      },
+      "112/cmp/gt": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 8,
+        "expanded": 9,
+        "max_derived_load": 2
+      },
+      "112/cmp/leftZero": {
+        "blocks": [
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 4,
+        "expanded": 7,
+        "max_derived_load": 2
+      },
+      "112/cmp/rightZero": {
+        "blocks": [
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 4,
+        "expanded": 7,
+        "max_derived_load": 2
+      },
+      "112/cmp/separate": {
+        "blocks": [
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 13,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 14
+          },
+          {
+            "gates": 8,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 9
+          },
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          },
+          {
+            "gates": 4,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 7
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 37,
+        "expanded": 46,
+        "max_derived_load": 2
+      },
+      "112/cmp/joint": {
+        "blocks": [
+          {
+            "gates": 29,
+            "max_derived_load": 5,
+            "gate_reuses": 13,
+            "expanded": 46
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 29,
+        "expanded": 46,
+        "max_derived_load": 5
+      },
+      "112/cmp/unfold": {
+        "blocks": [
+          {
+            "gates": 46,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 46
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 46,
+        "expanded": 46,
+        "max_derived_load": 1
+      },
+      "112/cmp/segment": {
+        "blocks": [
+          {
+            "gates": 23,
+            "max_derived_load": 4,
+            "gate_reuses": 10,
+            "expanded": 37
+          },
+          {
+            "gates": 5,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 2,
+        "gates": 28,
+        "expanded": 43,
+        "max_derived_load": 4
+      },
+      "112/add/lo": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 5,
+        "expanded": 5,
+        "max_derived_load": 1
+      },
+      "112/add/hi": {
+        "blocks": [
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 15,
+        "expanded": 17,
+        "max_derived_load": 3
+      },
+      "112/add/carry": {
+        "blocks": [
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 6,
+        "expanded": 6,
+        "max_derived_load": 1
+      },
+      "112/add/separate": {
+        "blocks": [
+          {
+            "gates": 5,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 5
+          },
+          {
+            "gates": 15,
+            "max_derived_load": 3,
+            "gate_reuses": 2,
+            "expanded": 17
+          },
+          {
+            "gates": 6,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 6
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 26,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "112/add/joint": {
+        "blocks": [
+          {
+            "gates": 24,
+            "max_derived_load": 3,
+            "gate_reuses": 4,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      },
+      "112/add/unfold": {
+        "blocks": [
+          {
+            "gates": 28,
+            "max_derived_load": 1,
+            "gate_reuses": 0,
+            "expanded": 28
+          }
+        ],
+        "passed_bits": 0,
+        "gates": 28,
+        "expanded": 28,
+        "max_derived_load": 1
+      },
+      "112/add/segment": {
+        "blocks": [
+          {
+            "gates": 7,
+            "max_derived_load": 2,
+            "gate_reuses": 1,
+            "expanded": 8
+          },
+          {
+            "gates": 17,
+            "max_derived_load": 3,
+            "gate_reuses": 3,
+            "expanded": 20
+          }
+        ],
+        "passed_bits": 1,
+        "gates": 24,
+        "expanded": 28,
+        "max_derived_load": 3
+      }
+    },
+    "schedule": {
+      "1": "3fdf2a54ac68953bb5f2ecf356950b4e76b94a484581330e309ad03a2f37fc50",
+      "2": "3ab814a0f5be79dc171ad488a8067c680d0121b055966dbe59d08d4cbf4f7f2b"
+    }
+  }
+}

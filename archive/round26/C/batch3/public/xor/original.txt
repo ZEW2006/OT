@@ -1,0 +1,1 @@
+{"F":"inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(g1, y)\nlet g4 = nand(g3, g2)\nemit g4\n"}

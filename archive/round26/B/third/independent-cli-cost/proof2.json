@@ -1,0 +1,2573 @@
+{
+  "inner": {
+    "prefix": [],
+    "counts": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        27,
+        0
+      ],
+      [
+        56,
+        0
+      ],
+      [
+        98,
+        6
+      ]
+    ],
+    "winners": [
+      [
+        3,
+        5,
+        7,
+        9,
+        10,
+        12,
+        14
+      ],
+      [
+        3,
+        5,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        3,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      [
+        3,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      [
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    ],
+    "gates": 7
+  },
+  "outer": {
+    "gates": 6,
+    "counts": [
+      [
+        1,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        23,
+        0
+      ],
+      [
+        98,
+        0
+      ],
+      [
+        391,
+        0
+      ],
+      [
+        1422,
+        0
+      ],
+      [
+        4661,
+        6
+      ]
+    ],
+    "winners": [
+      [
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        [
+          5,
+          10,
+          14
+        ]
+      ],
+      [
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        [
+          10,
+          13,
+          14
+        ]
+      ],
+      [
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          7,
+          10,
+          11
+        ],
+        [
+          5,
+          10,
+          14
+        ]
+      ],
+      [
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          7,
+          10,
+          11
+        ],
+        [
+          10,
+          13,
+          14
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        [
+          5,
+          10,
+          11,
+          14
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          4,
+          7,
+          10,
+          11
+        ],
+        [
+          5,
+          10,
+          11,
+          14
+        ]
+      ]
+    ]
+  },
+  "independent_counts": {
+    "plain": [
+      [
+        3,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            27,
+            2
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            27,
+            3
+          ]
+        ]
+      ]
+    ],
+    "free_c": [
+      [
+        3,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            18,
+            2
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  "depth_layers": {
+    "r": [
+      [
+        10,
+        12
+      ],
+      [
+        3,
+        5,
+        7,
+        10,
+        12
+      ],
+      [
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "s": [
+      [
+        10,
+        12
+      ],
+      [
+        3,
+        5,
+        7,
+        10,
+        12
+      ],
+      [
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "y": [
+      [
+        0,
+        3,
+        10,
+        12,
+        15
+      ],
+      [
+        0,
+        3,
+        5,
+        7,
+        10,
+        12,
+        13,
+        15
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "z": [
+      [
+        0,
+        3,
+        10,
+        12,
+        15
+      ],
+      [
+        0,
+        3,
+        5,
+        7,
+        10,
+        12,
+        13,
+        15
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ]
+  },
+  "graph": {
+    "gates": 13,
+    "rows": [
+      [
+        "u",
+        "a",
+        "a",
+        1
+      ],
+      [
+        "v",
+        "b",
+        "b",
+        1
+      ],
+      [
+        "t",
+        "u",
+        "v",
+        2
+      ],
+      [
+        "r",
+        "t",
+        "t",
+        3
+      ],
+      [
+        "l",
+        "u",
+        "b",
+        2
+      ],
+      [
+        "h",
+        "a",
+        "v",
+        2
+      ],
+      [
+        "s",
+        "l",
+        "h",
+        3
+      ],
+      [
+        "j",
+        "r",
+        "c",
+        4
+      ],
+      [
+        "k",
+        "j",
+        "c",
+        5
+      ],
+      [
+        "y",
+        "k",
+        "k",
+        6
+      ],
+      [
+        "w",
+        "s",
+        "s",
+        4
+      ],
+      [
+        "d",
+        "c",
+        "c",
+        1
+      ],
+      [
+        "z",
+        "w",
+        "d",
+        5
+      ]
+    ],
+    "depth": 6,
+    "output_depths": [
+      6,
+      5
+    ],
+    "uncut_inputs": {
+      "y": [
+        "c"
+      ],
+      "z": [
+        "c"
+      ]
+    },
+    "strict": true,
+    "shared": [
+      "u",
+      "v"
+    ],
+    "shared_inner": [
+      "u",
+      "v"
+    ]
+  },
+  "probes": [
+    {
+      "row": 0,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 0,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 1,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 2,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "row": 3,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 4,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 5,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 6,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        null,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        null,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        null,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        false,
+        null
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        true,
+        null
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "row": 7,
+      "force": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "prefix": {
+    "before": {
+      "prefix": [
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "winners": [
+        [
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          14
+        ]
+      ],
+      "gates": 7
+    },
+    "good": {
+      "prefix": [
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "winners": [
+        [
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          14
+        ]
+      ],
+      "gates": 7
+    },
+    "bad": {
+      "prefix": [
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          7
+        ]
+      ],
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "winners": [
+        [
+          3,
+          5,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14
+        ],
+        [
+          3,
+          5,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "gates": 8
+    },
+    "within_budget": {
+      "gates": 13,
+      "rows": [
+        [
+          "u",
+          "a",
+          "a",
+          1
+        ],
+        [
+          "v",
+          "b",
+          "b",
+          1
+        ],
+        [
+          "p",
+          "a",
+          "b",
+          1
+        ],
+        [
+          "t",
+          "u",
+          "v",
+          2
+        ],
+        [
+          "q",
+          "p",
+          "t",
+          3
+        ],
+        [
+          "r",
+          "t",
+          "t",
+          3
+        ],
+        [
+          "s",
+          "q",
+          "q",
+          4
+        ],
+        [
+          "j",
+          "r",
+          "c",
+          4
+        ],
+        [
+          "k",
+          "j",
+          "c",
+          5
+        ],
+        [
+          "y",
+          "k",
+          "k",
+          6
+        ],
+        [
+          "w",
+          "s",
+          "s",
+          5
+        ],
+        [
+          "d",
+          "c",
+          "c",
+          1
+        ],
+        [
+          "z",
+          "w",
+          "d",
+          6
+        ]
+      ],
+      "depth": 6,
+      "output_depths": [
+        6,
+        6
+      ],
+      "uncut_inputs": {
+        "y": [
+          "c"
+        ],
+        "z": [
+          "c"
+        ]
+      },
+      "strict": true,
+      "shared": [
+        "t"
+      ],
+      "shared_inner": [
+        "t",
+        "u",
+        "v"
+      ]
+    },
+    "extra_gate": {
+      "gates": 14,
+      "rows": [
+        [
+          "u",
+          "a",
+          "a",
+          1
+        ],
+        [
+          "v",
+          "b",
+          "b",
+          1
+        ],
+        [
+          "p",
+          "a",
+          "b",
+          1
+        ],
+        [
+          "h",
+          "a",
+          "p",
+          2
+        ],
+        [
+          "l",
+          "b",
+          "p",
+          2
+        ],
+        [
+          "s",
+          "h",
+          "l",
+          3
+        ],
+        [
+          "t",
+          "u",
+          "v",
+          2
+        ],
+        [
+          "r",
+          "t",
+          "t",
+          3
+        ],
+        [
+          "j",
+          "r",
+          "c",
+          4
+        ],
+        [
+          "k",
+          "j",
+          "c",
+          5
+        ],
+        [
+          "y",
+          "k",
+          "k",
+          6
+        ],
+        [
+          "w",
+          "s",
+          "s",
+          4
+        ],
+        [
+          "d",
+          "c",
+          "c",
+          1
+        ],
+        [
+          "z",
+          "w",
+          "d",
+          5
+        ]
+      ],
+      "depth": 6,
+      "output_depths": [
+        6,
+        5
+      ],
+      "uncut_inputs": {
+        "y": [
+          "c"
+        ],
+        "z": [
+          "c"
+        ]
+      },
+      "strict": true,
+      "shared": [
+        "p"
+      ],
+      "shared_inner": []
+    }
+  },
+  "negatives": {
+    "unforced": {
+      "graph": {
+        "gates": 13,
+        "rows": [
+          [
+            "u",
+            "a",
+            "a",
+            1
+          ],
+          [
+            "v",
+            "b",
+            "b",
+            1
+          ],
+          [
+            "t",
+            "u",
+            "v",
+            2
+          ],
+          [
+            "r",
+            "t",
+            "t",
+            3
+          ],
+          [
+            "l",
+            "u",
+            "b",
+            2
+          ],
+          [
+            "h",
+            "a",
+            "v",
+            2
+          ],
+          [
+            "s",
+            "l",
+            "h",
+            3
+          ],
+          [
+            "j",
+            "r",
+            "t",
+            4
+          ],
+          [
+            "k",
+            "t",
+            "c",
+            3
+          ],
+          [
+            "y",
+            "j",
+            "k",
+            5
+          ],
+          [
+            "w",
+            "s",
+            "s",
+            4
+          ],
+          [
+            "d",
+            "c",
+            "c",
+            1
+          ],
+          [
+            "z",
+            "w",
+            "d",
+            5
+          ]
+        ],
+        "depth": 5,
+        "output_depths": [
+          5,
+          5
+        ],
+        "uncut_inputs": {
+          "y": [
+            "a",
+            "b",
+            "c"
+          ],
+          "z": [
+            "c"
+          ]
+        },
+        "strict": false,
+        "shared": [
+          "t",
+          "u",
+          "v"
+        ],
+        "shared_inner": [
+          "u",
+          "v"
+        ]
+      },
+      "mistakes": 21,
+      "first_error": {
+        "row": 1,
+        "force": [
+          true,
+          null
+        ],
+        "expected": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "actual": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "constant": {
+      "graph": {
+        "gates": 16,
+        "rows": [
+          [
+            "u",
+            "a",
+            "a",
+            1
+          ],
+          [
+            "v",
+            "b",
+            "b",
+            1
+          ],
+          [
+            "t",
+            "u",
+            "v",
+            2
+          ],
+          [
+            "r",
+            "t",
+            "t",
+            3
+          ],
+          [
+            "l",
+            "u",
+            "b",
+            2
+          ],
+          [
+            "h",
+            "a",
+            "v",
+            2
+          ],
+          [
+            "s",
+            "l",
+            "h",
+            3
+          ],
+          [
+            "j",
+            "r",
+            "c",
+            4
+          ],
+          [
+            "k",
+            "j",
+            "c",
+            5
+          ],
+          [
+            "yy",
+            "k",
+            "k",
+            6
+          ],
+          [
+            "one",
+            "a",
+            "u",
+            2
+          ],
+          [
+            "iv",
+            "yy",
+            "one",
+            7
+          ],
+          [
+            "y",
+            "iv",
+            "iv",
+            8
+          ],
+          [
+            "w",
+            "s",
+            "s",
+            4
+          ],
+          [
+            "d",
+            "c",
+            "c",
+            1
+          ],
+          [
+            "z",
+            "w",
+            "d",
+            5
+          ]
+        ],
+        "depth": 8,
+        "output_depths": [
+          8,
+          5
+        ],
+        "uncut_inputs": {
+          "y": [
+            "a",
+            "c"
+          ],
+          "z": [
+            "c"
+          ]
+        },
+        "strict": false,
+        "shared": [
+          "u",
+          "v"
+        ],
+        "shared_inner": [
+          "u",
+          "v"
+        ]
+      },
+      "mistakes": 0,
+      "first_error": null
+    }
+  }
+}

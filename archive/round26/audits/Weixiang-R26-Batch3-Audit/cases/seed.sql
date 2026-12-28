@@ -1,0 +1,1 @@
+WITH p AS (SELECT :a AS a), q AS (SELECT *, (NOT a) AS seed FROM p) SELECT seed AS answer FROM q;

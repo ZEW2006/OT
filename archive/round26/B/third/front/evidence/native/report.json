@@ -1,0 +1,187 @@
+{
+  "versions": {
+    "python": "3.13.17",
+    "node": "v24.15.0",
+    "csc": "Microsoft (R) Visual C# Compiler version 14.8.10001.0",
+    "sqlite": "3.50.4"
+  },
+  "version_processes": [
+    {
+      "command": "node.EXE",
+      "exit_code": 0
+    },
+    {
+      "command": "csc.exe",
+      "exit_code": 0
+    }
+  ],
+  "programs": [
+    {
+      "case": "n3",
+      "lang": "py",
+      "source": "02c6b40a8fe2d4f7ea7d8b7d48990447fc893a5a22cc63e2d19eae131619fd7e",
+      "processes": [
+        {
+          "command": "python.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n3",
+      "lang": "js",
+      "source": "dd297cfe453ff39e80e374764aa65e96f8e7d1a0f17529181d77e365c205a4fa",
+      "processes": [
+        {
+          "command": "node.EXE",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n3",
+      "lang": "cs",
+      "source": "1d3d1f4fc1e9e8f57fb83e6c0fedbeaf6560c2c465556b843139458f39952beb",
+      "processes": [
+        {
+          "command": "csc.exe",
+          "exit_code": 0
+        },
+        {
+          "command": "program.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n3",
+      "lang": "sql",
+      "source": "9907da5ebf51a28e9a289ea6a319cfd56bcf107800684a64a54ac56bf8230a92",
+      "processes": [],
+      "sqlite_completed": 8,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n4",
+      "lang": "py",
+      "source": "a11bc4cbb54506ef1b3577cc5f60cfe5bc9257739713670fd5ea8dceac54d978",
+      "processes": [
+        {
+          "command": "python.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n4",
+      "lang": "js",
+      "source": "4539fc56bc2e8793f479137e94c4d1f468bd31529a282f99b3c5f2252ff03dd0",
+      "processes": [
+        {
+          "command": "node.EXE",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n4",
+      "lang": "cs",
+      "source": "229942f0019318f1f2b665a7353623f36af7099bf40665c33664b35126e1e467",
+      "processes": [
+        {
+          "command": "csc.exe",
+          "exit_code": 0
+        },
+        {
+          "command": "program.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "n4",
+      "lang": "sql",
+      "source": "380b362902ba8b31f3351f8348db6ad9726daefe98c4fb04d4579b43373e34c8",
+      "processes": [],
+      "sqlite_completed": 8,
+      "rows": 8,
+      "values": 16
+    },
+    {
+      "case": "stock",
+      "lang": "py",
+      "source": "7ab881017680e22183fc12915187e93f9aa0076c4f08062d71bf221d5de99590",
+      "processes": [
+        {
+          "command": "python.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 32,
+      "values": 128
+    },
+    {
+      "case": "stock",
+      "lang": "js",
+      "source": "598d4b0f100a49b0268d3bea4fa546602bd0509483821e2834fa4fbb642d7b70",
+      "processes": [
+        {
+          "command": "node.EXE",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 32,
+      "values": 128
+    },
+    {
+      "case": "stock",
+      "lang": "cs",
+      "source": "0eaa0fb4e0bfc4d553d45ff9b755208215fb16b7bb5c4263f64f249ce58eaa5d",
+      "processes": [
+        {
+          "command": "csc.exe",
+          "exit_code": 0
+        },
+        {
+          "command": "program.exe",
+          "exit_code": 0
+        }
+      ],
+      "sqlite_completed": null,
+      "rows": 32,
+      "values": 128
+    },
+    {
+      "case": "stock",
+      "lang": "sql",
+      "source": "3e73f956fdc72ebb4f7384311330fe22e6d5f9768118bf5df611d16d978b184e",
+      "processes": [],
+      "sqlite_completed": 32,
+      "rows": 32,
+      "values": 128
+    }
+  ],
+  "rows": 192,
+  "output_values": 640
+}

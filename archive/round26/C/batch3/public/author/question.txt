@@ -1,0 +1,1 @@
+独立设计一组公开练习，不是盲测。纯文字，不调用工具，不读文件。请独立拟三种公开的两模块布尔维护场景，输入 a,b,c。内部 p 仅使用 a,b；外部输出仅用 p,c，二者均须对各自两输入都敏感。每组均有一个只改内部含义的新需求和一个只改外部含义的新需求。只交简短中文业务题意及操作符代号，不给代码或真值表，不查询任何已有材料。仅输出合法 JSON 数组，恰三项。每项对象键 title、intent、inner、outer、new_inner、new_outer。前两项为场景名称和文字需求，后四项为两输入逻辑算子的英文代号，从 AND,OR,NAND,NOR,XOR,XNOR,LEFT_ONLY,RIGHT_ONLY,IMPLIES,REVERSE_IMPLIES 选，顺序内 a,b，外 p,c。更新须与旧算子不同。

@@ -1,0 +1,1 @@
+在 B 根运行 `python -B -X utf8 R26-B/q04/tests.py`，仅向标准输出写 JSON。用 `registration.proposal('reserve')`、`registration.proposal('reserve_then_v1')` 顺序交给 `registration.install`，catalog 取全新的 R24 `rt.Catalog()`，只经受信宿主装入。数据端口按 stock0,stock1,qty0,qty1 低位先，表行 4s+q，图位 s+4q。详见 submission.md。禁止 -O。

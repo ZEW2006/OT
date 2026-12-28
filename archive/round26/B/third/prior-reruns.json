@@ -1,0 +1,36 @@
+{
+  "before": 918,
+  "after": 918,
+  "matched": [
+    {
+      "script": "replay",
+      "code": 0,
+      "sha256": "5dc4cb35a0ff711550452a74b63df30222cc7593a1375d07f8f6358305bc01a5"
+    },
+    {
+      "script": "menu-extra",
+      "code": 0,
+      "sha256": "c901df76a1b0cc83f59e1fef63f711c19945cab0c4d4520816d7c2c549a48edb"
+    },
+    {
+      "script": "registry-extra",
+      "code": 0,
+      "sha256": "159cdc8c10b864a717b6fee4b7980bb1c5c03aea76c0ed6d73cbaa904ebc1ef6"
+    },
+    {
+      "script": "cut-and-type",
+      "code": 0,
+      "sha256": "db615368ed4b3a033fed083866803759f843d8458508b66d1116c3db866e410c"
+    },
+    {
+      "script": "q25-extra",
+      "code": 0,
+      "sha256": "86e1155507f1f8c3e41d81cbb7b85e39f344cfe3979b22ba56d33ebfae4fdf28"
+    },
+    {
+      "script": "q37-cli-check",
+      "code": 0,
+      "sha256": "09414a99c7161bc6615141ac7c2c258326c9d0b55e8f7579df0ee6f1fb910f6b"
+    }
+  ]
+}

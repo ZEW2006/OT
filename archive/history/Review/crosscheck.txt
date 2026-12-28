@@ -1,0 +1,9 @@
+14 0 of 34 extendable globally []
+14 PASS 011 and 101 avoid all 34 rules but each has C=1857
+15 PASS 351 pairs of SAT/UNSAT decisions and witness costs
+16 31 minimum crossing 6 [31, 55, 201, 225, 233, 254]
+16 55 minimum crossing 6 [55, 87, 169, 201, 233, 254]
+16 87 minimum crossing 6 [55, 87, 169, 201, 233, 254]
+16 134 minimum crossing 3 [127, 134, 148]
+16 146 minimum crossing 3 [127, 134, 146]
+16 148 minimum crossing 3 [127, 134, 148]

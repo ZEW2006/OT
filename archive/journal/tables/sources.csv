@@ -1,0 +1,115 @@
+﻿编号,包内文件,工作副本相对路径,字节数,SHA256,直接引用篇号
+D001,sources/D001-Conversation-Excerpts.md,WX26/A/chronicle/Conversation-Excerpts.md,7125,d8cfd294ec60cc0080f7d8f87c72fd8c85009aeb8f0773d01e579b002af869a4,01 02 03 06 07 15 20 21 24 26 29 31
+D002,sources/D002-Origins.md,WX26/A/Origins.md,6723,139ae27e4fce9c2db8277dae8373f9c0659de727669da22cf54f0312ee9db28e,01 03
+D003,sources/D003-unique_orientation_language_research.md,WX26/A/chronicle/01-origins/unique_orientation_language_research.md,28967,d4e3db96ab675daa2d938d5cf6a5133d6f8c4a675658957c7f97707582b0552d,01
+D004,sources/D004-unique_directional_pl_research_v2.md,WX26/A/chronicle/01-origins/unique_directional_pl_research_v2.md,24162,91d4bdc12536c09f0cc88598e3068c741ccf6a75391d521c3e79d6f6b48ac4e7,02
+D005,sources/D005-second_research_report.md,WX26/A/chronicle/01-origins/second_research_report.md,23893,b4a420ac26a990813fb74261c0f3f684c38ec9da5c270891c451698e1373c5af,02
+D006,sources/D006-Candidates.csv,WX26/A/Candidates.csv,4457,cf64673b5a0687bfee2ba795e38bbd080eced5eb347ff04cc08379a28b2a314e,03
+D007,sources/D007-Capability-Lab-v0.3.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.3.md,24459,ddd63b905630c22da2429bc866e283410d00b8b235ef657e1cd51e63b3bcdcfc,04
+D008,sources/D008-Lab.md,WX26/A/Lab.md,9568,6cd93665a8c6d6427d3223c35331bcb62a27c5c4c6c7f1b7aabcbf7c6e782f2b,04 05 06
+D009,sources/D009-lab.json,work/replan26/resumed/lab.json,14016,14426fc4d3189f13dce04af0ebf132a49c2ff0ee4f6c9e7c51e3acd4496d5a8e,04 15 47
+D010,sources/D010-Capability-Lab-v0.4-Acceptance.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.4-Acceptance.md,13968,10a34f94fbff722db28812664341f14cbd18c22588467330ebb1df842558a0f0,05
+D011,sources/D011-Capability-Lab-v0.5-External-Review.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.5-External-Review.md,19260,28e5178b576ad0f7bbdbe1114e1c6143cb7346ea7c2cd214e00b3e1191603e36,05
+D012,sources/D012-Capability-Lab-v0.7-Acceptance.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.7-Acceptance.md,10319,ffd912eb551e549c28f12f90d13dd32b8f37c49345928488027d9a21e07255cf,06
+D013,sources/D013-Capability-Zero-Panel.md,WX26/A/chronicle/02-lab/Capability-Zero-Panel.md,9049,17f7fdfaa0bda0b65f7a0bac660a3a35d8a819cd3733dfa7d28566addf1e1e05,06
+D014,sources/D014-Capability-ZeroNext.md,WX26/A/chronicle/02-lab/Capability-ZeroNext.md,4478,7d7b5ed8a36806d9d1c0cbad839f7e00fabfe5313dc79998d34cda226000200a,06
+D015,sources/D015-Capability-Growth01.md,WX26/A/chronicle/03-growth/Capability-Growth01.md,8286,bb70c0247835d62406acf7f239d38d55fb407b0016a2c73cfdfdfebb119d721e,07 08
+D016,sources/D016-growth.json,work/replan26/resumed/growth.json,724,28eeac499e4f0c10a8f49fe54f10a430686a7db5a6593b6d7a9eaad0a50dc82a,08
+D017,sources/D017-Growth.md,WX26/A/Growth.md,12040,c62ef1eba4acaac5c6b164e49c53ad54507d78895425bfce17d7de6bc2149473,08 10 12 15 16
+D018,sources/D018-Capability-Growth02.md,WX26/A/chronicle/03-growth/Capability-Growth02.md,8141,d0927bfcf4add0b5f9831a4d44787f3b4ce1b5e1adce24c4b2fddac4a6fb6b5b,09
+D019,sources/D019-Capability-Growth03.md,WX26/A/chronicle/03-growth/Capability-Growth03.md,19463,1df1841ca12dfe8f922edc0817bb52cb5b28d6bd151038f8ef67339149001509,10
+D020,sources/D020-Capability-Growth04.md,WX26/A/chronicle/03-growth/Capability-Growth04.md,21131,2abfde57706812a3035c79b815047e0ca30e723b4a8e37acfff13981742ddf95,11 12
+D021,sources/D021-Capability-Growth05.md,WX26/A/chronicle/03-growth/Capability-Growth05.md,13862,6ed00b6f0f35a321842e3eef73483efab6bbe9c38463cec533e477c65031e302,13
+D022,sources/D022-Atlas06-README.md,WX26/A/chronicle/03-growth/Atlas06-README.md,6372,6eed226f7ede83813118079d5579e1e93f467c4c052f88109d6d84c4a6d284de,14
+D023,sources/D023-Cube07-README.md,WX26/A/chronicle/03-growth/Cube07-README.md,5100,a46623ceaa467a6ff4714e16b940f459d88686505cd4b753cbabc69816678892,15
+D024,sources/D024-Period08-README.md,WX26/A/chronicle/03-growth/Period08-README.md,7975,173d7de4d10c1d10543fa4cc9e4052bf4c49b497b10189051dd8c252dce1b699,16
+D025,sources/D025-Split09-README.md,WX26/A/chronicle/03-growth/Split09-README.md,8941,d4b1d4df997eefad0954f835b16487571a47845640f4f8af3a8d0a3bc9eef041,17
+D026,sources/D026-Overlap10-README.md,WX26/A/chronicle/03-growth/Overlap10-README.md,10577,79ff6ef8c4b3286fe0d036588a5d23b97c96e94aaa4f754970419aa72149b94b,18
+D027,sources/D027-IDENTITY.md,WX26/A/R26-A/phase3/IDENTITY.md,10137,0e62e6b1559508251bef75496dcc99e0c38d136ee75b037ea48df84346bb5e80,18 46 49 50
+D028,sources/D028-Capability-Review11.md,WX26/A/chronicle/03-growth/Capability-Review11.md,5604,d2f1debec665e127ea2a52cb19af21c1ab565a8c1f3acfc93637700b86440246,19
+D029,sources/D029-Capability-105.md,WX26/A/chronicle/03-growth/Capability-105.md,5494,c4d3341a7ad2f5981e643a0c89b7a8d36d21f759c97ef8286bead4c21d1d9846,20
+D030,sources/D030-WX01-README.md,WX26/A/chronicle/04-language/WX01-README.md,7373,63eccbe939d73d19c4ff16c70adfa904345cc1b5769e1627ea9cc40f049b7bf4,21
+D031,sources/D031-WX01-majority.nand,WX26/A/chronicle/04-language/WX01-majority.nand,142,f1854c5a030fd78a098d73229699e537f5945b265332ffb78cd427aca1112f3a,21
+D032,sources/D032-WX01-sum.nand,WX26/A/chronicle/04-language/WX01-sum.nand,262,313a4eee26e52d90e77d2a3ef9edd8c5e83954f89f4fe92d980e2506ccc43324,21
+D033,sources/D033-Weixiang-Research22.md,WX26/A/chronicle/06-later/Weixiang-Research22.md,6230,1b6ddeb325e44014024a3be4be180239bdba4aabd3b26cc8d000e5e8767c37a9,21 30 32 33
+D034,sources/D034-Weixiang-Math.md,WX26/A/chronicle/04-language/Weixiang-Math.md,13231,3bb316f0703e15cb0f82730cd0cacd4159773078debf893ea1241047a992bf90,22 23
+D035,sources/D035-triple187.py,WX26/A/triple187.py,7437,0eaa5f52ec5dd4a2365e8c98511b6c5cf869d1f4df3a1c3eb96acac950ea6a4e,22 23
+D036,sources/D036-patterns.csv,work/replan26/resumed/patterns.csv,8368,0b346679158f02462b253e80ef74a4074b0decadc4deda490d9709c52d08a41f,22
+D037,sources/D037-cubes.csv,WX26/A/history/R22/original/language/evidence/cubes.csv,6528,3f88f3529e51be636457cc9ecc436d6f1773c821b0f845575727166c3f3fc78d,22
+D038,sources/D038-family.csv,WX26/A/history/R22/original/language/data/family.csv,7083,6103d17ebd5dcf896019fb92475cced7084040faeeb3cb4766ce8cf561b25b61,23
+D039,sources/D039-formula.csv,WX26/A/history/R22/original/language/evidence/formula.csv,3532,2b73f383b582b3990babb0758fc49ad75ee473542ef3d83cdad25fa1eb1d10e1,23
+D040,sources/D040-FAMILY.txt,work/replan26/FAMILY.txt,532,01054e31bfae5280443b49ef58b6fd91523f91a50a0f13d67dbd00d6df1e3a32,23
+D041,sources/D041-Weixiang-Pilot.md,WX26/A/chronicle/04-language/Weixiang-Pilot.md,9434,29071728766eea6fdd87499bd9850897cb13e8236b631ef5f70add0d0c16be67,24
+D042,sources/D042-Weixiang-Theory.md,WX26/A/chronicle/04-language/Weixiang-Theory.md,8440,19b59597e2cc8977ea3b9ccdd82ffe4525e908b1a4fbc791f5625bf3e17c8e24,25
+D043,sources/D043-README.md,WX26/C/R26-C/q31/README.md,6902,ee89d235d6d31d511b49a2a8b2b07fe234792f1cec36c07e0260c7817deea495,25
+D044,sources/D044-Weixiang-Relations.md,WX26/A/chronicle/04-language/Weixiang-Relations.md,5599,b8302e48fe61b190ebab751478e8c439e7e00dc943e5e485b9a3d9eacee6e364,26
+D045,sources/D045-Weixiang-Global.md,WX26/A/chronicle/04-language/Weixiang-Global.md,9629,da62c7293cd753397a5e7b15ef4c880c8f7f14a89191999f12d30a0a423c7732,27
+D046,sources/D046-Weixiang-Overlap.md,WX26/A/chronicle/04-language/Weixiang-Overlap.md,8549,b075947824d4ec6c27b2bf7ebde99cf9810877b54695839f4256133af386d987,28
+D047,sources/D047-Weixiang-Rescan.md,WX26/A/chronicle/04-language/Weixiang-Rescan.md,23751,97cee24fdd3f7494d0626e1ddf0d7fc9906cb78ffbc434d92f538d1a2cb36820,28 30
+D048,sources/D048-Weixiang-Agenda.md,WX26/A/chronicle/04-language/Weixiang-Agenda.md,21598,be88813393814f9a7f41527dcbac511e03df794a704cc2f7bebe3684b7a35f3a,29
+D049,sources/D049-Proofs.md,WX26/A/Proofs.md,10362,478aad6f34335567fe271b71d857938025f3437fe7e665e5784aedb8c5efdaad,29 30 31 32 33
+D050,sources/D050-Weixiang-Paper-v0.1-Credits.pdf,WX26/A/chronicle/05-paper/Weixiang-Paper-v0.1-Credits.pdf,551661,d86d3cdbfd304194dbb890842371309029f2d633ac8bf59235e975a8c5195929,31
+D051,sources/D051-README.md,WX26/C/R26-C/q38/README.md,11360,f9ee16d1bfa8ba15e68090bc75ddfa682baecd57865a2f98bd32a502090c8084,31
+D052,sources/D052-INTERFACE.txt,work/replan26/INTERFACE.txt,554,c278458269d30bec7b244473bb63b2678107fcf329ce11fb3f00cc79d0a31c54,31 40 43
+D053,sources/D053-count.json,WX26/A/history/R22/bounds/count.json,764,1827095d8f570a7a69e233b47486087e9a7d24c2022c3e2c86fce0c08ae7ea55,32 33
+D054,sources/D054-README.md,WX26/A/history/Review/README.md,2483,8ca663ff55b53ae66ece645706b4f49f98ebd6044d913a9166f05f615eddbd10,32 33
+D055,sources/D055-BOUNDARY.md,WX26/C/R26-C/q38/BOUNDARY.md,1383,041c9d433a038b5624edb0154017bfd36f68f5491f667f2642b584f69f04f701,32 33
+D056,sources/D056-R22-bounds-README.md,WX26/A/chronicle/06-later/R22-bounds-README.md,8023,67680c3f88955b8e968c614e93d2afd403ae8b489166d0a80388a33ec877a99e,32 33
+D057,sources/D057-COUNT.txt,work/replan26/COUNT.txt,912,11597031323ec38b55d10efa0449319ea3f77707d14073ab67510c44384f0674,33
+D058,sources/D058-Weixiang-Research23.md,WX26/A/chronicle/06-later/Weixiang-Research23.md,9571,992d539c030f14d0cfc05bafe6b11ea9adc9620148d242f4e6d9563fa460d325,34 35
+D059,sources/D059-README.md,WX26/A/history/R22/properties/README.md,2327,412fa970d402ab2d8e1bd586a6d1497925976c6c75efb01f1f331bbde043e11a,34
+D060,sources/D060-R23-editor-README.md,WX26/A/chronicle/06-later/R23-editor-README.md,5359,b175bfd1c61becfb7ef800f0297f3f42435838613d485c948724312b5e6ca3e3,35
+D061,sources/D061-Weixiang-Research24.md,WX26/A/chronicle/06-later/Weixiang-Research24.md,11279,41a247311009c792eccb2d54c6eae7b22b3a511092fe808e524785029a2e18a2,36 37
+D062,sources/D062-README.md,WX26/A/history/R24/registry/README.md,7356,6dad3c6d833bcf6f6e1bf218f9d2b6f9a4a40c1803edec16521c3a32173b403a,36 37
+D063,sources/D063-INVENTORY.txt,work/replan26/INVENTORY.txt,111,a290014f720876b08f55b3385f2c738b4d588aed5c0d625c1bb74cceab2a3edc,36
+D064,sources/D064-R24-migration-README.md,WX26/A/chronicle/06-later/R24-migration-README.md,5738,3f50c06850ea0ade279d94860a3b7bb4fd5a7e929c5223298a2f9d591ca53fca,37
+D065,sources/D065-Weixiang-Research25.md,WX26/A/chronicle/06-later/Weixiang-Research25.md,11039,86c295d4453f75e659d187005cc36d638fe549eac8f479e8b7a2cc52a34b6b74,38 39
+D066,sources/D066-START.md,WX26/A/history/R25/START.md,11039,86c295d4453f75e659d187005cc36d638fe549eac8f479e8b7a2cc52a34b6b74,38 39
+D067,sources/D067-REPORT.md,WX26/A/R26-A/REPORT.md,9050,a85cd0316612e4e496f8aed17b430d73c4630f93eed6a078221e992b3478cf1c,40
+D068,sources/D068-README.md,WX26/B/R26-B/README.md,9878,7ab2e43a40b0ab2499a1fbca313bff87632eb4677c2e75e31e9a257c8d05990b,40
+D069,sources/D069-README.md,WX26/C/R26-C/README.md,5450,6f1c75fca57e352b539fbb26f0a90020b1642029d364266fdd0f4702e5aba812,40
+D070,sources/D070-DEPTH.md,WX26/A/R26-A/phase2/DEPTH.md,6799,b2e447fd21b2d0a393dda648206883b787d37dbd2939c31040e8c53737a0ac31,41
+D071,sources/D071-REPORT.md,WX26/A/R26-A/phase2/REPORT.md,7891,aabc837e3fd76bed503c3cf392ab9a8dd84b940abc41dca205a3a94331fbed58,41
+D072,sources/D072-README.md,WX26/B/R26-B/second/README.md,9729,05fa4e690732957066c2ccad8f317cb9fb99bfb5b103ab10f360a3a932372dfe,42
+D073,sources/D073-README.md,WX26/C/R26-C/batch2/README.md,5485,b17db2692b0e6806dc2e4ba876452888a62ccdd09fa7b3b56ea8d9a604d5abd5,42
+D074,sources/D074-README.md,WX26/C/R26-C/batch3/README.md,8637,a7061b1008b8f907ee4df0b6a1114b23020b68a5774715a173906a7750ebd00a,42 45 48
+D075,sources/D075-REPORT.md,WX26/A/R26-A/phase3/REPORT.md,14415,c958021370c2c48ef4a5350c8c3ebb2706ec55254dd05e9be5afa28a018c5fed,43 44 46 47 49
+D076,sources/D076-README.md,WX26/A/R26-A/phase3/cost/README.md,8062,9dccdf4548984e7515e2676ab292ad39a02f59d737a415dd96aaa4fb374b4271,44
+D077,sources/D077-README.md,WX26/B/R26-B/third/README.md,11619,d62758702915a0f1c8866f9f37e30ec9d93858f89506e8cdddd8a05013a543a4,45 46
+D078,sources/D078-alpha.wx3,WX26/B/R26-B/third/public/alpha.wx3,200,fba1a56bda4fd60d57dc0c869406214de07209d86e320c1fe19be8b45aebb16b,45
+D079,sources/D079-beta.wx3,WX26/B/R26-B/third/public/beta.wx3,200,73a8aa54c6c8de81592d73308db433b97e0e65c0485e23392a6acc4afa4b9870,45
+D080,sources/D080-README.md,outputs/Weixiang-R26-Batch3-Audit/README.md,11946,ea9b9c049456c7b9dc4930b7329836d6d9f3a39f90c94bba6af9793676338a78,45 48 51
+D081,sources/D081-conclusion.md,WX26/A/R26-A/phase3/rolelower/conclusion.md,4226,4c36eb6b9594a98c8f0217156fb313f99be849f32d485ebeb9be3d028a04b4a5,47
+D082,sources/D082-directions.py,work/lit26/replay2/ports/directions.py,2957,455a2d2efa33124f574cdb62ef641bfebdc4452b6fe8bd8773c0a70259f91ea3,50
+D083,sources/D083-PORTS.txt,work/replan26/PORTS.txt,504,8be32725e6841eb466b557bc500157a7d9bbd98a71a58db9887c5899bff6d59f,50
+D084,sources/D084-Conflicts.md,WX26/A/Conflicts.md,9343,744cfc606de6df3d868742f7ce8518a6fa0805d3bf33a62fe85aadee7f77b713,51
+D085,sources/D085-disputes.csv,work/replan26/resumed/disputes.csv,5985,eacd3f7c1d5af81b64f0f9604f4670d7234caac6b16cf5e1fac7571749766357,51
+D086,sources/D086-unique_directional_pl_research.md,WX26/A/chronicle/01-origins/unique_directional_pl_research.md,39052,7e0e4bcfbe5335b2e35bee0a12532d11e6b3614003f862275df5cddaaae3a88f,背景资料
+D087,sources/D087-Capability-Lab-v0.4-Codex.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.4-Codex.md,17975,9f352411988042452f48e974b4cf7b142a115decbf03eb6f26002e1ad30d3389,背景资料
+D088,sources/D088-Capability-Lab-v0.5-Acceptance.md,WX26/A/chronicle/02-lab/Capability-Lab-v0.5-Acceptance.md,27352,adfcd49dbdc7033411e7e6796481aa4dc5b64142aa814738dc1197d761982506,背景资料
+D089,sources/D089-Capability-Order-R1-Acceptance.md,WX26/A/chronicle/02-lab/Capability-Order-R1-Acceptance.md,21187,56a673751d4d6d2db120d83535b3d6ccbf49b15e7525f4126181e0f59e2c5ad8,背景资料
+D090,sources/D090-Capability-R1-Kimi-Partners.md,WX26/A/chronicle/02-lab/Capability-R1-Kimi-Partners.md,9758,fe5b803da9ce3c03efc21f190acc44aa461cc4a3945852c3b15c2fabe90c8625,背景资料
+D091,sources/D091-Capability-R1-Neon-Review.md,WX26/A/chronicle/02-lab/Capability-R1-Neon-Review.md,13497,26fa87a2db298f6960779324fa0af518ce65f5285b544d794fd352718a37fa9c,背景资料
+D092,sources/D092-Capability-R3-Acceptance.md,WX26/A/chronicle/02-lab/Capability-R3-Acceptance.md,7529,d86c9e59323758a363abed4dc9d52972c1318fbda307ebc106ee4c4be49e0109,背景资料
+D093,sources/D093-Joint-Verification-README.md,WX26/A/chronicle/02-lab/Joint-Verification-README.md,3366,7763a965caa0a169dccba08e96a57a432dfca61523811aae517e9768913a2fb2,背景资料
+D094,sources/D094-Lab-v0.2-README.md,WX26/A/chronicle/02-lab/Lab-v0.2-README.md,8081,ea0160fac6b4b24280fedc62469f6479e423a147173a873a3aa87b78f19d1e0d,背景资料
+D095,sources/D095-Lab-v0.2-Review-DeepSeek.md,WX26/A/chronicle/02-lab/Lab-v0.2-Review-DeepSeek.md,4912,04bc80ccd465fcd1f590968db3f0dbed35511b332a42333acb91d854c0f65f0c,背景资料
+D096,sources/D096-Lab-v0.2-Review-Kimi.md,WX26/A/chronicle/02-lab/Lab-v0.2-Review-Kimi.md,3767,b1af1dbb7c34a820ae305dd35b5e322926a082290174792754a13a62a61db8d2,背景资料
+D097,sources/D097-Lab-v0.2-Review-REVIEW.md,WX26/A/chronicle/02-lab/Lab-v0.2-Review-REVIEW.md,1987,c373a6a4972f658f6e65cbe23060ad908e08837e4465852457a0f607d41dca4f,背景资料
+D098,sources/D098-Weixiang-Handoff.md,WX26/A/chronicle/04-language/Weixiang-Handoff.md,12555,d8f305904a4e02bd3c796f2e9df7a1e0f3a6d620d9fc2b58f3cc3cd205f2490f,背景资料
+D099,sources/D099-R22-check3-README.md,WX26/A/chronicle/06-later/R22-check3-README.md,3144,a12391f03af6ffaa756285f437be934abd7614f24db4d39155a0eb5b35ca0351,背景资料
+D100,sources/D100-R24-registry-README.md,WX26/A/chronicle/06-later/R24-registry-README.md,7356,6dad3c6d833bcf6f6e1bf218f9d2b6f9a4a40c1803edec16521c3a32173b403a,背景资料
+D101,sources/D101-R25-START.md,WX26/A/chronicle/06-later/R25-START.md,11039,86c295d4453f75e659d187005cc36d638fe549eac8f479e8b7a2cc52a34b6b74,背景资料
+D102,sources/D102-Review-README.md,WX26/A/chronicle/06-later/Review-README.md,2483,8ca663ff55b53ae66ece645706b4f49f98ebd6044d913a9166f05f615eddbd10,背景资料
+D103,sources/D103-Weixiang-Agenda-R22.md,WX26/A/chronicle/06-later/Weixiang-Agenda-R22.md,46453,8dc298ce78879a4c8391321dbc469e8f90d5720733fcd04a2d036f06776af029,27 29 30
+D104,sources/D104-Weixiang-Parallel-Audit.md,WX26/A/chronicle/06-later/Weixiang-Parallel-Audit.md,17001,4010c70f281c561d6d881ea736e9c0d5828b5fc2ac4c3b8499177f4bea51365a,背景资料
+D105,sources/D105-A.md,WX26/A/chronicle/07-tracks/A.md,6497,bceedd7ec46443403a8666c2002ae1660aa38c340dacec9b23f90673637c3902,背景资料
+D106,sources/D106-B.md,WX26/A/chronicle/07-tracks/B.md,7049,dff84205a628996d2af59b6c9ebe61d51ba3db2a617c3e72fdf01f58d14a0196,背景资料
+D107,sources/D107-C.md,WX26/A/chronicle/07-tracks/C.md,6731,55bf413343f2ef070accb8f0cd8b6363413dfa9c177d45b0eff81b8363e91ea1,背景资料
+D108,sources/D108-History.md,WX26/A/chronicle/07-tracks/History.md,11110,982f1ab37da4bc5f4fce0b3de1d4d47ba8571e235d0767e1ee0b0750f04c7f69,背景资料
+D109,sources/D109-Parallel.md,WX26/A/chronicle/07-tracks/Parallel.md,8598,301bb7e1736b8f997bf68b561aeb6b6936fc7261b6fb5e44682258de0415a0b1,背景资料
+D110,sources/D110-Questions.md,WX26/A/chronicle/07-tracks/Questions.md,41222,92b7b9288990dfb3b9bc47e94b4959febf1522a39cb20f091fbbd498c550ebfb,背景资料
+D111,sources/D111-README.md,WX26/A/chronicle/README.md,2175,7155a1bec75feb78cf6691a12ab99fdc3f8e10d34d666277e5f00b929734fbf1,背景资料
+D112,sources/D112-History.md,WX26/A/History.md,11110,982f1ab37da4bc5f4fce0b3de1d4d47ba8571e235d0767e1ee0b0750f04c7f69,背景资料
+D113,sources/D113-issues.md,WX26/A/R26-A/phase3/issues.md,2066,47f90dcb598fa3579a319bac9f88c862696b19fb4752697d4b9547dd704eddf6,背景资料
+D114,sources/D114-Q37-supplement.md,WX26/A/R26-A/phase3/Q37-supplement.md,2077,7622e9123bb3ad9683dd9c0bbfde7f53ccac94a327940b08bede44b076abe328,背景资料

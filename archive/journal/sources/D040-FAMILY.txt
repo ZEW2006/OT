@@ -1,0 +1,28 @@
+{
+  "base": 4294967014,
+  "zeta_sha256": "fbc5e4c510a7abf224855c1e8fffa580133ecd83691e29447e195f38b095185e",
+  "depth7_candidates": 17,
+  "targets": 17,
+  "editable_rows": 8,
+  "family": 187,
+  "strict": 186,
+  "base_partners": 136,
+  "partner_union": 45452,
+  "pairs": 17205,
+  "exact_pairs": 2562,
+  "triples": 1055240,
+  "exact_triples": 505391,
+  "mismatches": 0,
+  "inclusion_exclusion": 505391,
+  "terms": [
+    1055240,
+    703458,
+    171497,
+    18704,
+    822,
+    6,
+    0,
+    0,
+    0
+  ]
+}

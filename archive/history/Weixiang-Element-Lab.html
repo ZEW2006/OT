@@ -1,0 +1,157 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>唯向 · 元素为什么能连接</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#192f3b;font:16px/1.75 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere;--green:#076659;--red:#9a4219}
+main,header>div{max-width:990px;margin:auto;padding:0 4%}header{background:#122f3b;color:white;padding:35px 0 32px}header p{color:#d2e3e4;max-width:740px;margin-bottom:0}h1{line-height:1.35;font-size:clamp(25px,4.5vw,38px);margin:10px 0}small,.hint{font-size:14px;color:#576770}header small{letter-spacing:2px;color:#92dfcc}nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;margin-top:19px}a{color:#bfeee3;text-decoration:none}
+section{border-top:3px solid #205265;margin:26px 0;background:white;padding:23px 4% 27px;box-shadow:0 3px 16px #17343808;border-radius:4px}h2{font-size:23px;line-height:1.45;margin:4px 0 12px}h3{font-size:18px;margin:20px 0 7px}p{margin:10px 0}b,strong{color:var(--green)}.flag{font-size:13px;font-weight:600;color:var(--green);letter-spacing:1.2px}.math,.note,.warn{background:#ecf6f2;padding:12px 15px;margin:14px 0;border-left:3px solid #338a77}.math{font-family:Cambria,"Microsoft YaHei",sans-serif;font-size:18px;line-height:1.7;background:#eff4f8;border-color:#49758b}.warn{background:#fff3e8;color:#713212;border-color:#bf7131}button,select,input{font:inherit;accent-color:#087466}button,select{border:1px solid #bacacb;background:#fff;color:#1e4852;border-radius:5px;padding:5px 10px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#0e6258;color:white}label{display:inline-flex;align-items:center;gap:7px}input[type=range]{width:145px;max-width:43vw}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px;margin:12px 0;font-size:14px}table{width:100%;border-collapse:collapse;margin:11px 0;font-variant-numeric:tabular-nums;font-size:15px}th,td{padding:7px 9px;border-bottom:1px solid #dce5e1;text-align:left}th{font-weight:500;background:#234557;color:white}tr.changed td{background:#fff0dc;color:#8a330b;font-weight:bold}tr.hidden td{background:#e4f5ef}td.center{text-align:center} .chips{display:flex;flex-wrap:wrap;gap:5px}.chips button{font-size:13px;min-width:39px;padding:3px 5px}.counts{display:flex;gap:4px;align-items:end;margin:19px 0 6px}.counts div{flex:1;text-align:center;font-size:13px}.counts span{display:block;margin:2px auto;background:#438f86;width:75%;border-radius:3px 3px 0 0}.big{font-size:23px;font-weight:600;color:var(--green)}.bar{display:flex;min-height:8px;border-radius:5px;overflow:hidden;margin:10px 0}.bar i{display:block}summary{cursor:pointer;color:#165967}details{margin:12px 0}footer{font-size:13px;line-height:1.8;color:#455969;margin-bottom:42px}output{color:#096557;font-weight:700}.dim{opacity:.55}
+@media(max-width:620px){body{font-size:15px}section{padding:16px 13px}table{font-size:13px}th,td{padding:6px 4px}h2{font-size:20px}.math{font-size:16px;padding:9px}button{font-size:14px}label{gap:5px}.counts div{font-size:12px}}
+@media print{body{background:white;font-size:11pt}header,header p,header small{color:#163345;background:white}nav,.presets,button#reset{display:none}section{box-shadow:none;break-before:page}section:first-child{break-before:auto}table,.math,.note{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<header><div><small>唯向　/　理论笔记　　01—26.3</small><h1>两个元素，怎样才算能互换？</h1><p>从一条接线开始，推到元素的性质、共同搭档与扩展规律。原始设想里的元素是一种可复用的能力。这里用布尔函数做有限实验，最后回到加法与积分。</p>
+<nav><a href="#elem">元素坐标</a><a href="#see">替换实验</a><a href="#family">187 点族</a><a href="#depth">最小深度</a><a href="#growth">增长与共享</a><a href="#phy">物理含义</a></nav></div></header>
+<main><section id="elem"><div class="flag">01　从规则到关系　/　模型定义</div>
+<h2>一个元素有多少种用法？</h2>
+<p>先只给 n 个布尔输入，允许复用同一点，不免费给常量。每次把两个已知能力接入与非门 N(a,b) = ¬(a ∧ b)。允许 a 和 b 相同，所以可以用 N(a,a) 取反。给定 n 后，一个元素就是一张完整真值表，编号由各行的输出位写成。</p>
+<div class="math">n 个二值输入 → 2<sup>n</sup> 行 → 每行有两种输出 → 2<sup>2ⁿ</sup> 个元素。</div>
+<p>从输入投影开始，逐层加入上一层及更早各点能生成的所有结果。点 u 第一次出现的层数记为 d(u)。两个父点可以同时准备，等较慢的一个就绪后再过一门，所以这条接法的深度是 1 + max(d(a),d(b))。</p>
+<div class="math">P(a) = {b | d(N(a,b)) = 1 + max(d(a),d(b))}</div>
+<p>这是<b>能作为最浅最后一门</b>的所有搭档。即使 b 不在 P(a) 里，与非运算本身仍有结果，只是已有更浅的做法。选定一个语言版本以后，还要检查该版本具体准许哪一对。</p>
+<table><tr><th>坐标</th><th>怎样数</th><th>它告诉我们什么</th></tr><tr><td>X</td><td>搭档名单的长度</td><td>能和多少种元素直接组合</td></tr><tr><td>Y</td><td>把组合结果去重</td><td>能产生多少种不同目标</td></tr><tr><td>Z</td><td>所有最浅末门都用到它的目标数</td><td>哪些目标在最后一门离不开它</td></tr></table>
+<div class="note"><b>0 ≤ Z ≤ Y ≤ X</b>。每个搭档只产生一个目标，多个搭档可能产生相同目标。必经目标又只是可达目标中的一部分。这个不等式来自集合包含和映射计数。</div>
+<p><b>为什么 X 会大于 Y？</b> 在 a 取 0 的行，N(a,b) 必为 1。因此两个搭档只在这些行不同，最终结果就一样。三输入 119 号分别与 192、200 组合都得到 191。二者只差第 3 行，而该行 119 恰为 0。恒真点则只对搭档取反，永远一一对应。</p>
+<div class="controls"><label>输入数<select id="n"><option>2</option><option selected>3</option></select></label></div>
+<div id="census"></div><div id="bars" class="counts"></div><p class="hint">柱高按本层新出现元素数缩放。点击切换输入数，页面会从投影重新生成所有最浅候选。</p>
+<details><summary>为什么“周期表”里有空位，还不能据此预测新元素？</summary><p>四输入的 3,984 种输入换名结构落在 926 个 XYZ 坐标上。格子按不同原值的名次排列，一条看似连续的七格实际横坐标为 14、16、23、29、30、32、40。第 8 轮一个“先交再并”的局部规律在六组符合前提的对象中只有一组成立。坐标相近可以指引试验，预测还要经受留出族的检验。</p><p>后来采用的 X、B、K 另行计数。B 是元素的最浅上游父对数，K 在此语境下是逐个上游父对累加两端的共同搭档数。不要把两个坐标系的空位混用，也不要和代码中用于决胜的展开树成本混用。</p></details>
+</section>
+<section id="see"><div class="flag">02　从相似到替换　/　可复算</div><h2>坐标相同、搭档相同，结果也相同吗？</h2>
+<p>以下固定三个输入 x、y、z，行号为 x + 2y + 4z，编号的第 i 位就是第 i 行的输出。先把角色名称固定，再比较两个元素。页面枚举全体 256 个元素，不读取预填的接线名单。</p>
+<div class="controls presets"><button data-p="45,57,47">同名单，输出不同</button><button data-p="42,10,3">完整接手</button><button data-p="10,34,3">同坐标，不同名单</button><button data-p="57,121,107">名单包含仍失败</button></div>
+<div class="controls"><label>原点 c<select id="c"></select></label><label>候选 a<select id="a"></select></label><label>搭档 q<select id="q"></select></label></div>
+<div id="summary"></div><div id="relation"></div>
+<div id="verdict" aria-live="polite"></div><div id="rowview"></div>
+<details open><summary>任选原点的一个搭档，查看上面的逐行比较</summary><div id="partners" class="chips"></div></details>
+<h3>完整接手公式如何得到</h3>
+<p>对一个原搭档 q，若 q 为 0，两次与非都给 1。若 q 为 1，两次与非分别是 ¬a 与 ¬c，只有 a 和 c 相同时才相同。把所有搭档取 1 的行合起来，得到观察掩码 M。差异行由异或 a ⊕ c 给出。</p>
+<div class="math">M = 所有 q ∈ P(c) 的按位或<br>保持所有旧输出　⇔　(a ⊕ c) ∧ M = 0</div>
+<p>原来的接法已是最浅。如果替换后功能相同，就不可能变得更浅，只需排除变深。逐个搭档要求 d(a) ≤ max(d(c), d(q))。最严格的是最浅的那个搭档。把它的深度记为 h。</p>
+<div class="math">完整接手　⇔　(a ⊕ c) ∧ M = 0　且　d(a) ≤ max(d(c), h)</div>
+<p class="hint">要求 P(c) 非空。这里检查全部最浅直连用途，未检查某一已冻结版本的配额或具体实现。第 26 轮的接口替换还需要检查下游完整响应和旁路。</p>
+<div id="inter"></div></section><section id="family"><div class="flag">03　从交集到计数　/　限定的五输入族</div><h2>187 和 505,391 是怎样算出来的？</h2>
+<p>固定五输入原点 4294967014。原搭档观察不到的八行组成 D = {5,6,9,10,17,18,20,24}。在其中选一些行 g 把 1 改为 0，改后记为 c<sub>g</sub>。保住所有旧输出还要保住深度。本族中恰有三组不能整组清零。</p>
+<div class="math">A = {5,9,17}　　B = {6,10,18}　　C = {17,18,20,24}</div>
+<p>必要条件来自敏感位的深度下界。其余子集的充分性沿用第 13 轮五输入深度表的有限核验。下面从这三条已知约束开始，自行枚举子集。</p>
+<div class="controls" id="g"></div><div class="controls" id="h"></div><button id="reset">恢复示例</button>
+<div id="familyresult" aria-live="polite"></div>
+<h3>先把违规的子集扣掉</h3>
+<p>八行各有两种选择。包含 A 的子集只剩五行自由，包含 B 或 C 同理。任意两组并集都有六行，扣重了要加回。三组并集有八行，再扣一次。</p>
+<div class="math">2⁸ − 2 × 2⁵ − 2⁴ + 3 × 2² − 1 = 187</div>
+<p>其中一项是空集，对应原点，剩下 186 个严格替身。每个替身会多出搭档。把搭档在 D 上取 1 的行记成 S。该族中可用的 17 个目标都在 D 上取 1，因此搭档在这些行不能与新元素同时为 1。当 S ⊆ g 时，正好通过这部分约束。其余行与深度由这一族的底表固定。</p>
+<div class="math">P(c<sub>g</sub>) ∩ P(c<sub>h</sub>) = P(c<sub>g ∩ h</sub>)</div>
+<p>因为 S 要同时包含在 g 和 h 中，等价于包含在交集中。这也说明为什么清零行集合越大，名单就越大。只看改动次数仍然不够。只改第 5 行得到 272 个搭档，只改第 17 行得到 338 个。</p>
+<p>三个互异替身共同还原原名单，等价于三个清零集合没有公共行。枚举所有三元组，或令 r(U) 表示包含 U 的合法非空改法数，对公共行做容斥，两种数法可核对。</p>
+<div class="math">Σ<sub>U ⊆ D</sub> (−1)<sup>|U|</sup> C(r(U), 3) = 1,055,240 − 703,458 + 171,497 − 18,704 + 822 − 6 = 505,391</div>
+<div class="note" id="triple"></div><p class="hint">这条名单交集律目前有本族的证据。页面只复算组合计数及由该族权重公式推出的搭档数，没有在浏览器里重建五输入深度库。</p></section>
+<section id="depth"><div class="flag">04　一般性证明　/　固定模式匹配</div><h2>为什么最浅深度里出现对数和 2k − w？</h2>
+<p>有 k 个必须满足的条件，其中 w 个要求输入为 1，另 k − w 个要求为 0。其余输入随意。所有条件满足才输出 1。只使用投影与二输入 NAND，允许自配。</p>
+<div class="math">D₊(k,w) = min { 2⌈log₂(2k−w)⌉ , 1 + 2⌈log₂ k⌉ }</div>
+<div class="controls"><label>固定 k <input id="k" type="range" min="1" max="32" value="3"><output id="kv"></output></label><label>要求为 1 的 w <input id="w" type="range" min="0" max="3" value="1"><output id="wv"></output></label></div><div id="depthresult" class="note"></div>
+<h3>第一步　证明不可能更浅</h3>
+<p>取一行满足模式的输入。只翻转其中一个固定位置，输出就从 1 变为 0。把这样的输入位称为敏感位，其中原值为 1 的有 p 个，原值为 0 的有 z 个。</p>
+<p>一个输出为 1 的 NAND 至少有一个输入为 0。要让它变成 0，这个被选中的零输入必须变成 1。若它也是 NAND，其两个输入原先必定都为 1，至少一个必须改变。因此，根的敏感位都来自这两个正输出孙节点的敏感位并集。每往下走两层，容量最多翻一倍。</p>
+<p>深度 0 的正投影只有一个为 1 的敏感位。深度 1 的正 NAND 至多有一个敏感位。若两层递推提前遇到取零的投影，它贡献一个零位，在偶数层界中按 2 计。由这两个起点和并集的上界，归纳得到</p>
+<div class="math">深度 ≤ 2m 时，p + 2z ≤ 2<sup>m</sup><br>深度 ≤ 2m+1 时，p + z ≤ 2<sup>m</sup></div>
+<p>代入 p = w、z = k − w，两个左边分别变成 2k − w 与 k。反求最小整数 m，就出现以 2 为底的对数和向上取整。</p>
+<h3>第二步　真的搭出这么浅的电路</h3>
+<p>自配一层可以取反。先与非再取反，两层可做一次 AND。奇数层方案先反转所有要求为 0 的输入，再用平衡 AND 树合并。偶数层方案先把要求为 1 的输入两两合并，同时处理要求为 0 的输入，至多两层后剩 ⌈w/2⌉ + k − w 项，再按平衡树合并。单个正文字直接取输入。两种上界均能实现，取较小者就达到最浅深度。</p>
+<p class="hint">k ≥ 2 时，取匹配反面最小深度比正向少一层。k = 1 时反面深度为 w。原始实验对照 358 种模式和各自反面，一般性来自上述证明。</p></section>
+<section id="growth"><div class="flag">05　资源约束　/　区分预算、依赖和实际建门数</div><h2>为什么 55 能压到 52，却很难再低？</h2>
+<p>三输入扩为四输入，保留旧定义，早期 870 项允许重选，只考察新增点的最大负载。三个与非点各有 51 个必经目标。在最低旧配额预算下又各要承担 4 个，合为 55。三个点都减一个负担，至少需要多给旧点 3 个名额。另一方面，有或点在第三、四层分别有 22、30 个必经目标，底线是 52。</p>
+<div class="math">新增点的最小峰值 = max(52, 55 − ⌊Δ/3⌋)</div>
+<div class="controls"><label>最低预算之外多给 Δ <input type="range" min="0" max="12" value="3" id="budget"><output id="bval"></output></label></div><div id="peak" class="note"></div>
+<p>下界来自上述计数，能达到则依赖历史四档构造。若把整个旧表 F 也计入峰值，旧或点原有 11 项，扩容新增 43 项，整表下界为 54，已有达界构造。若连早期接线也冻结，情形又变。52、54、55 各自都有条件。</p>
+<h3>整表的 C、E 和实际工作负载</h3>
+<p>令 A(t) 为目标 t 的全部不同祖先，含输入、不含自身。令 B(t) 为它的直接父点集合。这里 B(t) 专指集合。C = Σ |A(t)|，E = Σ |B(t)|。它们分别衡量逐目标累计的依赖规模和整张表的直接父点关系数。先压 C 再压 E 是选择的优化顺序。</p>
+<p>同时要求一组输出 W 时，可共享的非输入门只建一次。计数变成各个 A(t) ∪ {t} 的并集去掉输入后的大小。一个与非结果再自配取反，单独输出二者分别需 1 门和 2 门，一起只需 2 门。</p>
+<div class="note"><b>第 26 轮的 140 与 88 从何而来？</b> 3 种新输入位置 × 10 种内层 × 10 种外层，共 300 条请求。先让每个最终目标单独选图，逐目标的上限求和后，结构和完整响应分别为 145、98。再强制所有目标共表，5 组互不重复的目标各损失至少 1、2 条，所以最多 140、88。达界表使两个上限分别成为精确值。它们不要求同一张表同时达到。</div>
+</section>
+<section id="phy"><div class="flag">06　回到语言</div><h2>哪些量有物理意义？</h2>
+<table><tr><th>量</th><th>可以解释为</th><th>不能直接读成</th></tr>
+<tr><td>d</td><td>单位门延迟模型中的最长串行层数</td><td>指定处理器上的秒数</td></tr>
+<tr><td>X、Y、Z</td><td>可选连接、不同去向、末门不可绕开性</td><td>材料的化合价或真实引脚数</td></tr>
+<tr><td>M</td><td>哪些输入情形能被一组搭档区分</td><td>信号的物理能量</td></tr>
+<tr><td>C、E</td><td>依赖规模和直接关联数</td><td>总功耗、芯片面积、维护工时</td></tr></table>
+<h3>加法能不能接积分？</h3>
+<p>在唯向的严格接口实验里，加法得到一个瞬时速度数值 5 m/s，直接送入被积函数口会被拒绝。如果明确它是某段时间内的恒速，就有了时间函数。两个来源若都是同一物体沿同一方向的可相加速度分量，量纲相同且可换算、所需引用都可用、两者在积分区间都有定义，才可按这个接口连接。</p>
+<div class="math">v(t) = 2 m/s + 3 m/s = 5 m/s，0 ≤ t ≤ 4 s<br>位移 = ∫₀⁴ v(t) dt = 20 m</div>
+<p>这里米和秒来自输入量的物理解释。类型、量纲、作用域、时间覆盖来自接口约定。第 26 轮第三批对限定的分段连续来源做了 9,600 项去重留出检查，未出现误放或误拒。它检验该契约下的直接准入，未解决任意函数的可积性。</p>
+<div class="note">由此可以回到最初的问题。新元素能否凭自身属性推导可接范围？在限定的积分接口中已有正例。在布尔实验里，三个计数甚至无标签的搭档名单都不足以恢复全部输出行为。进一步要问，保留哪些信息才足够，删掉哪一项便出现反例。</div></section>
+<footer><b>核对依据</b>　原始对话摘录、能力实验 06–12、第 13 轮数学稿、Growth03、Growth05、第 22 轮最优表及第 26 轮 A 线第三批资料。三元接线、模式深度、子集计数和预算滑块在浏览器计算。历史证书与五输入族参数按项目记录引用。这里只作推导讲解与有限模型复算，未作新一轮学术查新。<p id="health"></p></footer></main><script>
+const $=id=>document.getElementById(id),fill=(key,s)=>$(key).innerHTML=s, range=n=>Array.from({length:n},(_,i)=>i),sum=A=>A.reduce((a,b)=>a+b,0),bits=a=>a.toString(2).split('1').length-1;
+function world(n){
+ const N=2**(2**n),m=N-1,d=Array(N).fill(-1),L=range(N),p=L.map(()=>[]),t=L.map(()=>[]),z=L.map(()=>0),coords=[];
+ for(let j=0;j<n;j++)d[sum(range(2**n).map(i=>((i>>j)&1)<<i))]=0;
+ let depth=0;while(d.includes(-1)){
+  const ready=L.filter(i=>d[i]>=0);depth++;
+  for(let a of ready)for(let b of ready){let c=m^(a&b);if(d[c]<0)d[c]=depth}
+ }
+ for(let a of L)for(let b=a;b<N;b++){let c=m^(a&b);if(d[c]===1+Math.max(d[a],d[b])){p[a].push(b);if(a!==b)p[b].push(a);t[c].push([a,b])}}
+ for(let pairs of t)if(pairs.length)for(let a of new Set(pairs[0]))if(pairs.every(v=>v.includes(a)))z[a]++;
+ for(let a of L)coords.push([p[a].length,new Set(p[a].map(q=>m^(a&q))).size,z[a]]);
+ return {N,d,L,p,t,z,coords,levels:range(depth+1).map(k=>d.filter(e=>e===k).length)};
+}
+const models={2:world(2),3:world(3)},W=models[3],{L,p,d,coords}=W,nand=(a,b)=>255^(a&b);
+function census(){let n=+$('n').value,o=models[n],P=n===3?119:7,E=o.N-1;
+fill('census','<b>'+o.N+' 个元素　·　'+new Set(o.coords.map(String)).size+' 组坐标　·　'+sum(o.t.map(v=>v.length))+' 种最浅父对</b><br>与非点 '+P+' 的 XYZ 为 ('+o.coords[P]+')，恒真点 '+E+' 为 ('+o.coords[E]+')。');
+fill('bars',o.levels.map((v,i)=>'<div>'+v+'<span style="height:'+Math.max(2,76*v/Math.max(...o.levels))+'px"></span>第 '+i+' 层</div>').join(''))}
+$('n').onchange=census;census();
+function options(keys){return keys.map(i=>'<option>'+i+'</option>').join('')}
+fill('c',options(L));fill('a',options(L));const inter=(a,b)=>p[a].filter(q=>p[b].includes(q)),same=(q,c,a)=>nand(c,q)===nand(a,q);
+function select(c,a,q){$('c').value=c;$('a').value=a;refresh(q)}
+function refresh(q){
+ let a=+$('a').value,c=+$('c').value,C=p[c],A=p[a],I=inter(c,a),m=C.reduce((m,q)=>m|q,0),h=Math.min(...C.map(i=>d[i])),err=C.filter(v=>!same(v,c,a)),ok=(a^c)&m,depth=d[a]<=Math.max(d[c],h);
+ fill('summary','<table><tr><th>元素</th><th>深度</th><th>X 搭档</th><th>Y 目标</th><th>Z 必经</th></tr>'+[c,a].map(i=>'<tr><td>'+i+'</td><td>'+d[i]+'</td>'+coords[i].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table>');
+ let union=C.length+A.length-I.length;
+ fill('relation','仅原点有 '+(C.length-I.length)+' 个　·　共同 '+I.length+' 个　·　仅候选有 '+(A.length-I.length)+' 个'+(union?'<div class="bar">'+[C.length-I.length,I.length,A.length-I.length].map((v,i)=>'<i style="width:'+100*v/union+'%;background:'+['#4e7895','#108475','#e29963'][i]+'"></i>').join('')+'</div>':'')+'共同搭档中，'+I.filter(v=>same(v,c,a)).length+' 个保留同一输出。');
+ $('verdict').className=C.length&&!ok&&depth?'note':'warn';
+ fill('verdict',C.length?((c===a?'原点与候选是同一点。':(!ok&&depth?'候选可完整接手原点。':'候选不能完整接手原点。'))+'原名单共 '+C.length+' 个，输出改变 '+err.length+' 个，失去最浅资格 '+(C.length-I.length)+' 个。<br>观察掩码 M = '+m+'，能看出差异的行数为 '+bits(ok)+'。候选深度 '+d[a]+'，许可上限 '+Math.max(h,d[c])+'。'):'原点无最浅搭档。没有实际用途可供接手，不计接手成功。');
+ fill('q',C.length?options(C):'<option>无</option>');$('q').disabled=!C.length;
+ if(C.length)$('q').value=C.includes(q)?q:(err[0]??C[0]);
+ fill('partners',C.map(v=>'<button data-q="'+v+'">'+v+'</button>').join(''));showrow()
+}
+function showrow(){
+ let c=+$('c').value,a=+$('a').value,q=+$('q').value;
+ document.querySelectorAll('[data-q]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.q===q)));
+ if(!p[c].length)return fill('rowview','');
+ let u=nand(c,q),v=nand(a,q);
+ fill('rowview','<b>N('+c+', '+q+') = '+u+'　　N('+a+', '+q+') = '+v+'</b><table><tr><th>行</th><th>xyz</th><th>c</th><th>a</th><th>q</th><th>原输出</th><th>新输出</th></tr>'+range(8).map(i=>{
+ let cells=[c,a,q,u,v].map(t=>(t>>i)&1);return '<tr class="'+(cells[3]!==cells[4]?'changed':cells[0]!==cells[1]?'hidden':'')+'"><td>'+i+'</td><td>'+range(3).map(k=>(i>>k)&1).join('')+'</td>'+cells.map(t=>'<td>'+t+'</td>').join('')+'</tr>'}).join('')+'</table><p class="hint">浅橙色表示输出已改变。浅绿色表示元素本身不同，这个搭档却看不见差异。行号最低位是 x。</p>')
+}
+$('q').onchange=showrow;$('c').onchange=$('a').onchange=()=>refresh();$('partners').onclick=e=>{if(e.target.dataset.q){$('q').value=e.target.dataset.q;showrow()}};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>select(...b.dataset.p.split(',').map(Number)));select(45,57,47);
+let joint=inter(10,34);fill('inter','<div class="note"><b>一个可恢复的例子</b><br>10 号和 34 号各有 30 个搭档。交集为 '+joint.join('、')+'，恰好是 42 号的全部搭档。三者在这 11 个搭档上均得到 253。10、34 都能分别接手 42，但不能互相完整接手。</div>');
+const rows=[5,6,9,10,17,18,20,24],sets=[[5,9,17],[6,10,18],[17,18,20,24],[5,6,20],[9,10,24]],masks=sets.map(set=>sum(set.map(k=>1<<rows.indexOf(k)))),legal=x=>masks.slice(0,3).every(m=>(x&m)!==m);
+function X(g){let count=0;for(let s=g;;s=(s-1)&g){
+ let [a,b,c,e,h]=masks.map(m=>Number(!(m&s)));
+ count+=136+(1-c)*(2-a-b+a*b)*(68-2*e-2*h+e*h);
+ if(s===0)return count}}
+let gg=1,hh=16;
+function family(){
+ for(let [key,v]of [['g',gg],['h',hh]]){fill(key,'<b>'+key+' 清零行</b>'+rows.map((r,i)=>'<button aria-pressed="'+Boolean(v&(1<<i))+'" data-row="'+i+'">'+r+'</button>').join(''))}
+ let yes=legal(gg)&&legal(hh);$('familyresult').className=yes?'note':'warn';fill('familyresult',yes?'g 的搭档数为 '+X(gg)+'，h 的搭档数为 '+X(hh)+'，共同搭档数为 <b>'+X(gg&hh)+'</b>。'+(!(gg&hh)?'交集还原原名单。':'共同清零的行使名单扩大。'):'已整组清空禁止行，超出这个族的范围。取消任意多选的行再试。')}
+for(let key of ['g','h'])$(key).onclick=e=>{if(e.target.dataset.row!==undefined){let f=1<<Number(e.target.dataset.row);if(key==='g')gg^=f;else hh^=f;family()}};
+$('reset').onclick=()=>{gg=1;hh=16;family()};family();
+let xs=L.filter(g=>g&&legal(g)),valid=0,total=0;for(let i=0;i<xs.length;i++)for(let j=0;j<i;j++)for(let k=0;k<j;k++){total++;if(!(xs[i]&xs[j]&xs[k]))valid++}
+let ie=sum(L.map(u=>{let r=xs.filter(x=>(x&u)===u).length;return (-1)**bits(u)*r*(r-1)*(r-2)/6}));
+fill('triple','浏览器实算　'+xs.length+' 个严格替身，'+total.toLocaleString('en-US')+' 个三人组。<br>逐组检查得到 <b>'+valid.toLocaleString('en-US')+'</b> 组，容斥计算得到 <b>'+ie.toLocaleString('en-US')+'</b> 组。');
+function depthcalc(){
+ let k=+$('k').value;$('w').max=k;let w=+$('w').value;fill('kv',k);fill('wv',w);
+ let ev=2*Math.ceil(Math.log2(2*k-w)),od=1+2*Math.ceil(Math.log2(k)),d=Math.min(ev,od);
+ fill('depthresult','模式示例　'+('1'.repeat(w)+'0'.repeat(k-w))+'　（还可附加任意自由位）<br>偶数层界 '+ev+'，奇数层界 '+od+'。正向最少 <b>'+d+' 层</b>，反向最少 '+(k===1?w:d-1)+' 层。')}
+$('k').oninput=$('w').oninput=depthcalc;depthcalc();
+function budget(){let delta=+$('budget').value;fill('bval',delta);fill('peak','新点最小峰值　<b>'+Math.max(52,55-Math.floor(delta/3))+'</b>　·　相对早期构造至少改动 '+Math.min(9,3*Math.floor(delta/3))+' 项。')}
+$('budget').oninput=budget;budget();
+let count=0,swapErrors=0;
+for(let c of L)if(p[c].length){let m=p[c].reduce((x,q)=>x|q,0),h=Math.min(...p[c].map(i=>d[i]));
+ for(let a of L){let direct=p[c].every(q=>p[a].includes(q)&&same(q,c,a)),rule=((c^a)&m)===0&&d[a]<=Math.max(h,d[c]);count++;if(direct!==rule)swapErrors++}}
+let pass=!swapErrors&&X(0)===136&&X(1)===272&&X(16)===338&&ie===505391&&valid===ie&&total===1055240&&sum(W.t.map(r=>r.length))===3269&&String(joint)===String(p[42])&&String(p[45])===String(p[57])&&String(coords[119])==='61,38,15';
+fill('health',pass?'本页校验通过。三元域原名单非空的 '+count.toLocaleString('en-US')+' 个有序组合中，接手公式与逐搭档检查零差异，包含原点与自身配对。':'自检未通过，请勿据本页作结论。');
+</script></html>

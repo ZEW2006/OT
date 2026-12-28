@@ -1,0 +1,26 @@
+{
+  "canon": {
+    "rows": 2400,
+    "chains": 300,
+    "path": 65,
+    "effect": 65,
+    "response": 52,
+    "barrier": 39
+  },
+  "recommended": {
+    "rows": 2400,
+    "chains": 300,
+    "path": 140,
+    "effect": 140,
+    "response": 56,
+    "barrier": 45
+  },
+  "canon4": {
+    "rows": 139520,
+    "chains": 8720,
+    "path": 1254,
+    "effect": 1254,
+    "response": 854,
+    "barrier": 610
+  }
+}

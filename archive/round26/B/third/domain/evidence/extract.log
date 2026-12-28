@@ -1,0 +1,5 @@
+python -B -X utf8 evidence/extract.py
+old.jsonl 5030 878374
+edge.jsonl 13 3822
+prior counts Counter({'REJECT': 2379, 'VALUE': 1762, 'DIFFERENT': 747, 'EQUAL': 104, 'ERROR': 33, 'UNKNOWN': 5}) Counter({'REJECT': 5, 'EQUAL': 4, 'DIFFERENT': 2, 'ERROR': 1, 'UNKNOWN': 1})
+exit=0

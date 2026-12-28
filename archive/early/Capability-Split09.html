@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从二元到三元 · 能力实验 09</title>
+<style>
+:root{--ink:#132f35;--mut:#516968;--teal:#006b60;--line:#d4deda;--gold:#ffcf74}
+*{box-sizing:border-box}body{background:#f2f5f1;color:var(--ink);font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1010px;margin:auto;padding:22px 28px 44px}header,.row,.tabs,.path{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row{justify-content:space-between}
+header{font:700 13px/1.6 Consolas,monospace;letter-spacing:2px;padding:0 0 16px;border-bottom:1px solid #c9d6d1;color:#165e55}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,37px);line-height:1.4;letter-spacing:-.8px;margin:24px 0 5px}
+h2{font-size:21px}h3{font-size:17px}small,.sub,footer{font-size:14px;color:var(--mut)}button,select{cursor:pointer;font:inherit;color:inherit;border:1px solid var(--line);background:white;padding:6px 13px;border-radius:7px}
+button:hover,select:hover{border-color:var(--teal)}button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #dc9738}
+.tabs{gap:5px;font-size:14px}.tabs [aria-pressed=true],.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.panel{margin-top:18px;border:1px solid var(--line);border-radius:14px;background:white;padding:22px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 12px}
+.card{border-radius:11px;background:#103a42;color:#ecf5f2;padding:15px 20px}.card+.card{background:#234356}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:9px 0;gap:10px}
+.metric{border-left:1px solid #ffffff35;padding-left:13px}.metric:first-child{border:0;padding:0}.metric span{font-size:13px;color:#b6d5d4}.metric strong{display:block;font:600 36px/1.4 Consolas,monospace;color:#fafefc}
+.metric strong.hi{color:var(--gold)}.card small{color:#b6d5d4}.card p{font-size:14px;border-top:1px solid #ffffff30;padding-top:10px}
+.call{font-size:16px;background:#e9f4ee;padding:11px 14px;border-radius:8px;color:#074e43;margin:12px 0 0}
+.top{margin-top:10px}.title{font:700 13px Consolas,monospace;color:var(--teal);letter-spacing:1px;padding-right:8px}
+.cost{font-weight:600;color:var(--teal)}.path{justify-content:center;gap:19px;margin:14px 0;padding:15px;background:#f5f7f6;border-radius:9px}
+.stack{display:grid;gap:7px}.tile{border:1px solid #ccdad7;background:white;padding:8px 16px;border-radius:8px}
+.arrow{font-size:23px;color:#719891}.target{background:#0a6e61;color:white;border-color:#0a6e61}
+table{border-collapse:collapse;text-align:center;font-size:14px;width:100%;margin-top:9px}td,th{padding:5px 6px;border-bottom:1px solid #dde7e4}th{background:#e9f1ed}tr.hot{background:#fff0ce}
+summary{cursor:pointer;color:#09675f;font-size:14px;font-weight:600}details{margin-top:12px}select{max-width:100%;font-size:14px}footer{padding-top:14px}
+@media(max-width:670px){main{padding:14px 11px 25px}.steps{grid-template-columns:1fr;gap:9px}.panel{padding:14px}.card{padding:12px 15px}.metric strong{font-size:29px}.path{gap:6px;font-size:13px;padding:10px 3px}.tile{padding:6px}.tabs button{padding:6px 8px;font-size:13px}h2{font-size:19px}body{font-size:15px}table{font-size:12px}td,th{padding:5px 1px}}
+</style>
+<main>
+<header><span>CAPABILITY LAB　/　09</span><span>二元 → 三元</span></header>
+<h1>多一个变量，为什么就能分开了？</h1>
+<p class="sub">同一个点可以有很多搭档。先看搭档有几个，再看它们到底通向几个不同的目标。</p>
+<section class="panel">
+<div class="row"><h2><span class="title">01</span>追踪同一对元素</h2>
+<div class="tabs" id="stage"><button onclick="stage(0)">二元</button><button onclick="stage(1)">三元 · 同样三层</button><button onclick="stage(2)">三元 · 全部</button></div></div>
+<div class="steps" id="cards"></div>
+<p class="call" id="take" aria-live="polite"></p>
+<p class="sub top">X 数能与它直接搭配的点。Y 数不同目标。Z 数所有最浅接法都必须用到它的目标。只统计最早深度能达到的搭配。</p>
+</section>
+<section class="panel">
+<h2><span class="title">02</span>两个搭档，怎么会只得到一种结果？</h2>
+<p class="top">与非的特点是，只要其中一个输入为 0，输出就一定为 1。下面两个搭档只在一行有差别，正好被这个 0 遮住了。</p>
+<div class="path"><div class="stack"><div class="tile">搭档 A　y 且 z</div><div class="tile">搭档 B　A 或 (x 且 y)</div></div><span class="arrow">→</span><div class="tile">与 P 做与非<br><small>P = 与非(x,y)</small></div><span class="arrow">→</span><div class="tile target">同一目标<br>编号 191</div></div>
+<details><summary>逐行看这 8 种输入，黄色标出了唯一差异</summary>
+<table><thead><tr><th>x y z</th><th>P</th><th>A</th><th>B</th><th>与非(P,A)</th><th>与非(P,B)</th></tr></thead><tbody id="truth"></tbody></table>
+<p class="sub top">A、B 编号为 192、200。它们的最早深度都是 2，目标 191 的最早深度为 3，所以这两次搭配都计入。交换 x 与 y 又能得到一组。</p></details>
+<p class="top">换成恒真，它与任何搭档做与非，都只会把搭档的输出逐行反过来。两个不同的搭档永远会得到两个不同的目标。</p>
+</section>
+<section class="panel"><div class="row"><h2><span class="title">03</span>少准许一种搭配，会发生什么？</h2><button class="primary" id="toggle" onclick="toggleBan()">禁用一组搭配</button></div>
+<p class="top">这次比较三元中的另一对点。目标 245 原本有两种最浅接法，其中一条用到 95。试着取消另一条。</p>
+<div id="routes" class="path"></div><div id="others" class="steps"></div><p id="outcome" class="call" aria-live="polite"></p>
+<details><summary>换一组搭配继续试</summary>
+<p class="sub top">按所在目标分组列出三元的 3,269 组最浅搭配。选一条后，本页将从三个输入变量出发，重新生成全部可达点和最浅搭配。这里的试验与上方按钮相互独立。</p>
+<select id="edge" aria-label="禁用的搭配" onchange="trial()"></select>
+<p id="trial" class="call" aria-live="polite"></p></details>
+</section>
+<footer>完整三元一共有 256 个点。逐一禁用一组最浅搭配后，有 100 种选择让所有点仍可达、同时出现同 X 同 Y 不同 Z。其中 73 种连各点的最早深度也完全保留。这里改变了准许的连接，原模型的三元结果依然成立。</footer>
+</main>
+<script>
+'use strict';
+const $=x=>document.getElementById(x);
+function run(n,limit=20,ban=null){
+ const size=1<<n,mask=(1<<size)-1,ds=new Map(),list=new Map();
+ for(let i=0;i<n;i++){let f=0;for(let k=0;k<size;k++)f|=((k>>i)&1)<<k;ds.set(f,0)}
+ for(let d=1;d<=limit;d++){
+  const input=[...ds.keys()].sort((a,b)=>a-b),pending=new Map();
+  for(let i=0;i<input.length;i++)for(let j=i;j<input.length;j++){
+   const a=input[i],b=input[j];
+   if(ban&&a===ban[0]&&b===ban[1])continue;
+   if(Math.max(ds.get(a),ds.get(b))!==d-1)continue;
+   const t=mask^(a&b);if(ds.has(t))continue;
+   if(!pending.has(t))pending.set(t,[]);pending.get(t).push([a,b])
+  }
+  for(const [t,es] of pending){ds.set(t,d);list.set(t,es)}
+  if(!pending.size||ds.size===mask+1)break
+ }
+ const xyz=Array.from({length:mask+1},()=>[0,0,0]);
+ for(const [t,es] of list){
+  const track=new Map();
+  for(const pair of es)for(const x of new Set(pair))track.set(x,(track.get(x)||0)+1);
+  for(const [x,c] of track){xyz[x][0]+=c;xyz[x][1]++;xyz[x][2]+=+(c===es.length)}
+ }
+ return {ds,list,xyz}
+}
+const original=run(3),states=[run(2),run(3,3),original];
+const labels=['X 搭档','Y 目标','Z 必经'];
+function card(name,number,xyz,other,foot){
+ return '<div class="card"><div class="row"><h3>'+name+'</h3><small># '+number+'</small></div><div class="metrics">'+xyz.map((v,i)=>'<div class="metric"><span>'+labels[i]+'</span><strong class="'+(v!==other[i]?'hi':'')+'">'+v+'</strong></div>').join('')+'</div><p>'+foot+'</p></div>'
+}
+function stage(i){
+ const a=i?119:7,b=i?255:15,p=states[i].xyz[a],q=states[i].xyz[b];
+ Array.from($('stage').children).forEach((btn,k)=>btn.setAttribute('aria-pressed',k===i));
+ $('cards').innerHTML=card('与非 (x, y)',a,p,q,['4 个搭档，各自生成不同目标。','出现两组搭档，每组通向同一个目标。','61 个搭档总共通向 38 个目标。'][i])+card('恒真',b,q,p,'每个搭档各自通向一个目标。');
+ $('take').textContent=['前两项同为 4 和 4，最后一项分别是 2 和 1。点「三元 · 同样三层」看看。','深度都只算到 3。两个点还各有 19 个目标，但搭档数已相差 2。','继续算完第 4、5 层，两个点的 X 和 Y 都分开了。它们原来的四组搭配都保留了。'][i]
+}
+let blocked=false;
+function drawBan(){
+ const g=blocked?run(3,20,[15,170]):original;
+ $('toggle').textContent=blocked?'恢复这组搭配':'禁用 15 与 170';
+ $('routes').innerHTML=g.list.get(245).map(([a,b])=>'<div class="tile">'+a+' 与 '+b+' → 245</div>').join('');
+ $('others').innerHTML=card('与非 (y, z)',63,g.xyz[63],g.xyz[95],'到目标 245 的两条接法都没用到它。')+card('与非 (x, z)',95,g.xyz[95],g.xyz[63],blocked?'目标 245 现在必须用到它。':'目标 245 也可以绕开它。');
+ $('outcome').textContent=blocked?'X 和 Y 仍相同，Z 变成 15 和 16。所有点都能生成，全部最早深度保持不变。':'两个点都位于 (61, 38, 15)。点右上方的按钮，试着让其中一个点变得更重要。'
+}
+function toggleBan(){blocked=!blocked;drawBan()}
+function trial(){
+ const banned=$('edge').value.split(',').map(Number),g=run(3,20,banned);
+ let changed=0,example='';
+ const m=new Map();
+ for(const [a,d] of original.ds){
+   if(d!==g.ds.get(a))changed++;
+   if(!g.ds.has(a))continue;
+   const [x,y,z]=g.xyz[a],key=x+','+y,b=m.get(key);
+   if(!example&&b&&b[1]!==z)example='点 '+b[0]+' 和 '+a+' 的 X、Y 都是 ('+x+', '+y+')，Z 分别为 '+b[1]+' 和 '+z+'。';
+   m.set(key,[a,z])
+ }
+ $('trial').textContent='可达 '+g.ds.size+' / 256 个点，深度改变或不再可达的点有 '+changed+' 个。'+(example||'这次没有出现同 X 同 Y 不同 Z。')
+}
+function init(){
+ let s='';
+ for(let i=0;i<8;i++){
+   const x=i&1,y=i>>1&1,z=i>>2&1,p=1-x*y,a=y*z,b=a|x*y;
+   s+='<tr class="'+(a===b?'':'hot')+'">'+[[x,y,z].join(' '),p,a,b,1-p*a,1-p*b].map(v=>'<td>'+v+'</td>').join('')+'</tr>'
+ }
+ $('truth').innerHTML=s;
+ $('edge').innerHTML=[...original.list].sort(([a],[b])=>a-b).map(([t,rows])=>rows.map(([a,b])=>'<option value="'+a+','+b+'">禁用　'+a+' 与 '+b+' → '+t+'</option>').join('')).join('');
+ $('edge').value='15,170';stage(0);drawBan();trial()
+}
+init();
+</script></html>

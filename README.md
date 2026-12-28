@@ -6,6 +6,12 @@ OT（原名「唯向」，Weixiang）是一门实验性编程语言。它把“�
 
 OT is an experimental dataflow language for checking whether intermediate results remain replaceable. The repository includes a Python implementation, four working papers in Chinese, and reproducible experiments.
 
+## 研究档案
+
+从最初构想到第 26 轮，按时间收录 **51 篇研究日记**，并列出公式依据、反例和三线复核。旧文献沿用唯向与 Weixiang。
+
+[档案总目录](archive/README.md) · [日记 PDF](archive/journal/Weixiang-Journal-v1.pdf) · [38 项研究议程](archive/agenda.md) · [82 组公式与关系](archive/studies/formulas/Formulas.csv) · [53 个实验包](archive/packages.md)
+
 ## 三十秒试一下
 
 在仓库根目录运行。语言原型只用 Python 3.10 以上版本的标准库。

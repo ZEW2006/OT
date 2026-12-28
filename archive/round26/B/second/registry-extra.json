@@ -1,0 +1,125 @@
+{
+  "probes": [
+    {
+      "tag": "native equality",
+      "code": "SAME_IDENTITY",
+      "where": "reserve",
+      "prior": 480,
+      "bits": 48
+    },
+    {
+      "tag": "wrong second native",
+      "code": "EDGE",
+      "where": "1",
+      "prior": 480,
+      "bits": 48
+    },
+    {
+      "tag": "self call before publication",
+      "code": "EDGE",
+      "where": "1",
+      "prior": 480,
+      "bits": 48
+    },
+    {
+      "tag": "clerk claim",
+      "code": "DERIVED_RIGHTS",
+      "where": "",
+      "prior": 480,
+      "bits": 48
+    },
+    {
+      "tag": "compound equality",
+      "code": "SAME_IDENTITY",
+      "where": "reserve_then_v1",
+      "prior": 720,
+      "bits": 48
+    },
+    {
+      "tag": "same approved version tries alternate native",
+      "code": "VERSION_CLASH",
+      "where": "reserve_then_v1",
+      "prior": 720,
+      "bits": 48
+    },
+    {
+      "tag": "same approved version tries recursion",
+      "code": "VERSION_CLASH",
+      "where": "reserve_then_v1",
+      "prior": 720,
+      "bits": 48
+    },
+    {
+      "tag": "alias with alternate native",
+      "code": "NO_APPROVAL",
+      "where": "",
+      "prior": 720,
+      "bits": 48
+    },
+    {
+      "tag": "alias with compound",
+      "code": "NO_APPROVAL",
+      "where": "",
+      "prior": 720,
+      "bits": 48
+    },
+    {
+      "tag": "old identity",
+      "code": "SAME_IDENTITY",
+      "where": "v1",
+      "prior": 720,
+      "bits": 48
+    }
+  ],
+  "categories": {
+    "MISSING_DEPENDENCY": 1,
+    "VERSION_CLASH": 4,
+    "NO_APPROVAL": 2,
+    "SCOPE": 2,
+    "OBSERVATION": 2,
+    "BINDINGS": 1,
+    "RULES": 1,
+    "RIGHTS": 1,
+    "COST": 1,
+    "BEHAVIOR": 1,
+    "FAILURE_MUTATES": 1,
+    "SAME_IDENTITY": 2,
+    "EDGE": 2,
+    "DERIVED_RIGHTS": 1,
+    "DERIVED_FEE": 1,
+    "VERSION_BINDING": 1,
+    "OLD_SOURCE": 1,
+    "\u8c03\u7528\u65b9\u89d2\u8272\u4e0e\u5b58\u6863\u4e0d\u4e00\u81f4": 1,
+    "\u5b58\u6863\u5f53\u524d\u7248\u672c\u4e0d\u7b26\u5408\u8981\u6c42\uff0c\u5fc5\u987b\u663e\u5f0f\u8fc1\u79fb": 1,
+    "OUT_OF_SCOPE": 2,
+    "ARCHIVE": 8
+  },
+  "timeline": {
+    "11112": {
+      "capacities": [
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "rows": 98,
+      "local": [
+        3
+      ]
+    },
+    "1222": {
+      "capacities": [
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "rows": 98,
+      "local": [
+        3
+      ]
+    }
+  }
+}

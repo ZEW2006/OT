@@ -1,0 +1,48 @@
+﻿阶段,主题,结论与条件,本版选题,旧版编号,档案定位
+前史,从唯一走法到一个生效定义,二输入 Lab 在搭档上限 2 时覆盖 16 项，强制不汇流最多 12 项。发起人允许连接数不同，未规定必须保住每一个中间点。,P15 P10 P06 P12,06,"A/Origins.md
+A/Lab.md"
+R01,旧表扩容的最低配额,"固定三元表 F 和前 870 条新定义，补齐四元需给旧点追加 1,028 个名额，扣除已付 470 个，还需 558 个。",P05,05,A/chronicle/03-growth/Capability-Growth01.md
+R02,压低最忙的新点,冻结旧表和前 870 行、保持原配额，新点峰值从 128 降到 55。放开前缀并多付旧名额，峰值才可降到 52。,P05,05,A/chronicle/03-growth/Capability-Growth02.md
+R03,解释 52 与 55,最低配额之上每多给 3 个旧名额，最优新点峰值可降 1，直至 52。必经目标数和固定搭档身份数须分开。,P11 P05,05,"A/chronicle/03-growth/Capability-Growth03.md
+A/Growth.md"
+R04,五输入下界与对称性,"全五元峰值至少 10,482。前四层的 971 属于较小问题。从三输入起，整张最浅表无法保持非平凡的输入置换对称。",P11 P10 P05,05 03,A/chronicle/03-growth/Capability-Growth04.md
+R05,旧定义可以动多少,冻结 F 时全表最低 54。允许重分配旧配额，已有调整六个旧定义达到 52 的构造。五属性排序仍需编号决胜。,P05 P10,05,A/chronicle/03-growth/Capability-Growth05.md
+R06,能力元素表,分开候选搭档、下游目标、必经目标与实际搭档。二至四输入覆盖全域，五输入只看前四层。,P09,04,A/chronicle/03-growth/Atlas06-README.md
+R07,三维坐标的碰撞,"四元点 61166 有 4,738 个候选搭档，却只对应 1,381 个目标，52 个目标必用它。三个数不能还原名单。",P09,04,A/chronicle/03-growth/Cube07-README.md
+R08,周期表能预测吗,连续七个名次包含 12 种结构、128 个点。局部相等关系在加条件后仅命中 6 个候选中的 1 个，尚无空位预测证据。,P09,04,A/chronicle/03-growth/Period08-README.md
+R09,加入输入后的分裂,解释与非和恒真这一对为何从三输入起分开。它们的输出映射分别可能合并和保持一一对应，不能据此推广到所有点。,P09 P11,04,A/chronicle/03-growth/Split09-README.md
+R10,名单包含能否接手,"四元非空严格包含共 1,047,588 对，只有 43,752 对能在原搭档上逐一保留目标。名单相同也可能改变输出。",P04 P09,04,A/chronicle/03-growth/Overlap10-README.md
+R11,从深度表恢复关系,"封存名单后重建 43,752 条异点接手关系和 61,818 组精确交集。仍依赖环境的完整深度表。",P04,04,A/chronicle/03-growth/Capability-Review11.md
+R12,105 个五输入点,75 个没有完整异点替身，30 个分成 10 组三人组。限定每个原点由单个异点接手时，最少需要 10 个替身，身份仍保留。,P04,04,A/chronicle/03-growth/Capability-105.md
+R13,唯向 0.1 与深度公式,"引擎支持一至五输入、单输出。得到任意输入数下单模式匹配的深度公式，另有 187 点族交集律及 201,376 点切片。",P07 P04 P06,04 07,"A/chronicle/04-language/WX01-README.md
+A/chronicle/04-language/Weixiang-Math.md
+A/triple187.py"
+R14,AI 首次试写,21 份手写首稿中 9 份直过，另 11 份行为正确却违反指定接法。改表可让 218 个功能少用门，也使 268 个旧写法不兼容。,P06 P08,06 08,A/chronicle/04-language/Weixiang-Pilot.md
+R15,多输出共享的代价,全部派生点可作输出、按依赖并集计费时，任意组合不增门等价于逐项依赖包含。发现单算从 11 降到 10、联算从 11 升到 12 的实例。,P08,08,"A/chronicle/04-language/Weixiang-Theory.md
+C/R26-C/q31/README.md"
+R16,对称目标无法选定唯一表,二输入 64 张逐点最浅表中，祖先总数最低 46，两张最优表只差输入换名。名称对称的代价无法独自给出唯一带名表。,P10 P01,03 01,A/chronicle/04-language/Weixiang-Relations.md
+R17,直接边与总依赖的取舍,"三输入先取最少直接边 423 时，总依赖至少 1,880。按总依赖优先则可达 1,856，所需直接边至少 435。",P01 P08,01,A/chronicle/04-language/Weixiang-Global.md
+R18,伙伴相同，选择空间不同,126 和 190 有相同的 24 个搭档，能进入最优表的父对却分别有 15 和 1 种。局部名单无法决定整表选择。,P09 P01,04 01,A/chronicle/04-language/Weixiang-Overlap.md
+R19,38 题与局部禁配,建立六类问题。34 对冲突只在指定基准的单改范围有效。三项统计能区分若干换名族，二输入已有碰撞。,P09 P01,01 03,A/chronicle/04-language/Weixiang-Agenda.md
+R20,重扫数字巧合与作者稿件,旧基准可独立放开的位置数下界达到 59。另测 20 份草稿，19 份行为正确、8 份直接编译通过。不同测试集分别报告。,P16 P07 P06,01 06,A/chronicle/04-language/Weixiang-Rescan.md
+R21,第一篇论文成稿,固定其余 250 个位置，只动 79、115、188。八种组合恰有两种超标，但所有两位投影都有合法补全。19 组局部见证可归为同一机制。,P01,01,"A/chronicle/05-paper/Weixiang-Paper-v0.1-Credits.pdf
+C/R26-C/q38/README.md"
+R22,补齐充分性与精确计数,"604 项域内，1,713 条二元和 159 条三元禁配足够。结合反例，所需最大元数恰为 3。另有全局证书和两路整数计数。",P01 P16 P09 P08,01,"A/history/R22/bounds/count.json
+A/history/Review/README.md
+C/R26-C/q38/BOUNDARY.md"
+R23,端口、编辑与可观察语义,"时钟原点缺失造成 278 次误放、58 次误拒。指定预算下 608,795 个局部可接动作有 390,182 个会走进死路。",P12 P14 P13,06,A/chronicle/06-later/Weixiang-Research23.md
+R24,迁移与未来可区分性,"268 项迁移核对 25,728 行。9,840 条扣补串在容量 3 有 310 类，保留任意扩容行为需 651 类。旧代表搬到容量 4 会错 2,548 条。",P13 P06 P14,06,"A/chronicle/06-later/Weixiang-Research24.md
+A/history/R24/registry/README.md"
+R25,四语言与中间承诺,"四种受限前端转译 1,088 份程序、8,968 行。300 条链中原表保住 65 条，换表可再救 106 条，逐点最浅下仍排除 129 条。",P06 P02,02 06,"A/chronicle/06-later/Weixiang-Research25.md
+A/history/R25/START.md"
+R26.1,从分解到共同实现,A 对 300 条链测出逐链 171、分目标合计 145、共表 140。若任意输出组合都不得相对 0.1 增门，则只能保住 65 条。B 冻结 R26-B.1。C 复核旧论文和共享成本。,P02 P12 P08 P01 P06 P14,01 02 08,"A/R26-A/REPORT.md
+B/R26-B/README.md
+C/R26-C/README.md"
+R26.2,给既有承诺定价,"A 的第 260 链同保指定点时至少 4 层、5 门。另给出单个切点的深度增量公式。B 核查 9,020 条链，210 条同时出现原值与反值。C 复核评测隔离及旧证书。",P07 P02 P05 P14 P06 P08,02 06 07,"A/R26-A/phase2/DEPTH.md
+B/R26-B/second/README.md
+C/R26-C/batch2/README.md"
+R26.3,把结构、行为与隔离分开,A 确定共表严格上限 88，核对端口角色信息。B 交付独立实验语言 WX3.1。C 验收旧版五项，另一项部分通过。正式作者双变更实验尚未启动。,P02 P03 P04 P06 P08 P09 P10 P12 P14,02 03 06,"A/R26-A/phase3/REPORT.md
+B/R26-B/third/README.md
+C/R26-C/batch3/README.md"
+补验甲,查询方向的独立对照,"四输入有 188,448 对同时需要双向和自适应才能把三问降到两问。原静态式只作背景。",P03,查新对照,work/lit26/replay2/ports/directions.py
+补验乙,本版基础理论复算,两种 14 各自复现。三元坐标、121 的四个父对、扩维三层计数、716 项模式深度与 187 项搭档计数逐项复核。第 17 行改为 337。,P04 P07 P09 P10 P11 P15,本版附核,work/replan26/resumed/

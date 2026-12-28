@@ -1,0 +1,43 @@
+{
+  "Capability-Joint-Verification.zip": {
+    "sha256": "99e320c3b5ad0ca51258f9749ccc3886c6a39a16ba139c9011019ee33f6b552d",
+    "entries": 19,
+    "crc": true
+  },
+  "Capability-Lab-v0.2.zip": {
+    "sha256": "d2f9b79b6da96b7a9eaf3acf9f889fd786d3929a3de58540bb7ed7ff6aa0109e",
+    "entries": 8,
+    "crc": true,
+    "readme_same": true
+  },
+  "Capability-Lab-v0.7-Results.zip": {
+    "sha256": "285f24b55e396d1aa5706300d4d9420f7e098e3ac783ab22b2881e5dd1880dd8",
+    "entries": 1854,
+    "crc": true
+  },
+  "Weixiang-v1-private.zip": {
+    "sha256": "4d175a0b63432b630ba22eacd7c1866e32b01101801ff1dd23800e13b9f12176",
+    "entries": 8,
+    "crc": true
+  },
+  "Weixiang-v1-public.zip": {
+    "sha256": "1e6d19da85141295a09cf1b8be97d90d77b28175126e17088cdba1e16d368057",
+    "entries": 50,
+    "crc": true
+  },
+  "assessment_v1": {
+    "partitions": {
+      "train": 12,
+      "dev": 6,
+      "holdout": 6
+    },
+    "aggregates": {
+      "two_outputs": 10,
+      "input_rows": 328,
+      "stable": 340,
+      "changed": 70,
+      "new": 18
+    },
+    "assessment": "metadata and constraints counted, no participant testing. No questions or answers included."
+  }
+}

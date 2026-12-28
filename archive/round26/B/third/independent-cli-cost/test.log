@@ -1,0 +1,4 @@
+inner physical histories [[1, 0], [3, 0], [18, 0], [180, 0], [2700, 0], [56700, 150]]
+outer support sets [[1, 0], [5, 0], [23, 0], [108, 0], [504, 0], [2225, 0], [8995, 6]]
+prefix actions, 14 versus 13 [[1, 0], [21, 1]] [[1, 0], [21, 0], [588, 14]]
+OK, minimum 13, depths 6 and 5, no bypass, 3 witnesses, 72 rows each

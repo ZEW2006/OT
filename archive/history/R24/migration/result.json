@@ -1,0 +1,152 @@
+{
+  "tables": {
+    "0.1": "2270106bdf3f3f04976dc174b0b815ada41ca8b89a8a34150e246c239d63d7b4",
+    "112": "2fa0ae7ecbccb7d9cb766841732c7e77b06ff6ee7acf87b7eb850d67e2fb649e"
+  },
+  "patch": {
+    "15": [
+      [
+        65520,
+        65535
+      ],
+      [
+        65520,
+        65520
+      ]
+    ],
+    "4369": [
+      [
+        61166,
+        65535
+      ],
+      [
+        61166,
+        61166
+      ]
+    ],
+    "65263": [
+      [
+        4080,
+        61713
+      ],
+      [
+        4080,
+        4369
+      ]
+    ]
+  },
+  "full_scan": {
+    "targets": 65536,
+    "changed": 268,
+    "unchanged": 65268,
+    "actual_gates": [
+      784521,
+      784302
+    ],
+    "delta_changed": {
+      "-2": 1,
+      "-1": 217,
+      "0": 50
+    },
+    "expanded_gates": [
+      833529,
+      833889
+    ],
+    "distinct_input_rows": 4288,
+    "roundtrips_per_direction": 268,
+    "wrong_version_each_direction": 268,
+    "forms_replayed": 1608,
+    "replayed_output_rows": 25728
+  },
+  "shared_counterexample": {
+    "targets": [
+      65263,
+      61713
+    ],
+    "outputs_match_all_inputs": true,
+    "versions": {
+      "0.1": {
+        "individual": [
+          11,
+          5
+        ],
+        "shared": [
+          4095,
+          13107,
+          21845,
+          61166,
+          61713
+        ],
+        "union": 11
+      },
+      "112": {
+        "individual": [
+          10,
+          5
+        ],
+        "shared": [
+          13107,
+          21845,
+          61166
+        ],
+        "union": 12
+      }
+    }
+  },
+  "rejections": {
+    "missing_schema": "FIELDS",
+    "missing_origin": "FIELDS",
+    "missing_active": "FIELDS",
+    "missing_environment": "FIELDS",
+    "missing_arity": "FIELDS",
+    "missing_target": "FIELDS",
+    "missing_ports": "FIELDS",
+    "missing_bindings": "FIELDS",
+    "missing_row_index": "FIELDS",
+    "missing_truth": "FIELDS",
+    "missing_versions": "FIELDS",
+    "unknown_version": "VERSION",
+    "numeric_version": "VERSION",
+    "unavailable_version": "VERSION",
+    "ports": "ORDER",
+    "bit_order": "ORDER",
+    "float_target": "TARGET",
+    "wrong_target": "TARGET",
+    "bool_target": "TARGET",
+    "truth": "BEHAVIOR",
+    "arity": "ARITY",
+    "schema": "SCHEMA",
+    "role_reverse": "BINDING",
+    "role_repeat": "BINDING",
+    "role_reserved": "BINDING",
+    "role_normalization": "BINDING",
+    "environment": "ENVIRONMENT",
+    "wrong_inner_version": "VERSION",
+    "false_table": "TABLE",
+    "wrong_hash": "SOURCE_HASH",
+    "bad_source": "SOURCE",
+    "inactive_wrong_binding": "BINDING",
+    "inactive_target": "TARGET",
+    "noncanonical_generated": "NORMAL",
+    "checksum": "CHECKSUM",
+    "duplicate_nested": "DUPLICATE",
+    "duplicate_root": "DUPLICATE",
+    "nonfinite": "FORMAT",
+    "stale_caller": "VERSION",
+    "stale_bindings": "BINDING",
+    "no_version": "VERSION",
+    "wrong_save_target": "TARGET",
+    "unknown_destination": "VERSION",
+    "wrong_input_word": "WORD",
+    "bad_declaration": "SOURCE",
+    "three_input": "ARITY",
+    "direction": "DIRECTION",
+    "dead": "SOURCE"
+  },
+  "cli": {
+    "commands": 9,
+    "preserved_utf8_crlf_and_names": true,
+    "projection_both_versions": true
+  },
+  "affected_sha256": "6bcfc7d6eb8ed69b53e4581645972c9a314837a395cc65aa4cc1691171bacb1f"
+}

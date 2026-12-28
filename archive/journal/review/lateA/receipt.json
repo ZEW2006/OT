@@ -1,0 +1,16 @@
+{
+  "task": "lateA",
+  "started": "2026-12-28T15:47:04.510127+00:00",
+  "prompt_sha256": "9cc1796da58282018e2f5e402a66c9b404a4ac39d42442d029454646c8cd07f7",
+  "ended": "2026-12-28T15:47:34.497687+00:00",
+  "rc": 0,
+  "receipt": {
+    "mode": "public",
+    "ok": true,
+    "blind_author_certified": false,
+    "version": "codex-cli 0.180.0-alpha.5.1",
+    "rc": 0,
+    "seconds": 29.832
+  },
+  "reply_sha256": "eead7d0825809ee27bf68386db3efb01b3f3d8fdc76ba40a7be86a081a1d7ffb"
+}

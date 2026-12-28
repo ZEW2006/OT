@@ -1,0 +1,1270 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>唯向研究纪事 · 从最初构想到第 25 轮</title><style>*{box-sizing:border-box}html{--ink:#142e39;--c:#086962;--teal:#147a71;--bg:#e9efec;--rule:#d2ddd9;--rust:#ad472e;--grey:#51676c;font-family:"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}body,h1,h2,h3,p,blockquote,ul,ol{margin:0}a{color:inherit;text-decoration:none}b,strong{font-weight:700}button,input{font:inherit}button{cursor:pointer}aside{position:fixed;background:#122f38;color:#e6f4ef;left:0;width:275px;top:0;height:100vh;overflow-y:auto;z-index:10;padding:30px 18px;scrollbar-width:thin;scrollbar-color:#39525a transparent}aside h2{font-size:21px;letter-spacing:.6px;margin:0 9px 7px}aside small{display:block;font:11px Arial;color:#87c6bc;letter-spacing:2px;margin:0 10px 23px}aside label{display:flex;align-items:center;gap:9px;border:1px solid #5d7980;border-radius:5px;padding:9px 12px;color:#9dcac6}aside input{color:white;background:transparent;border:none;width:100%;outline:0;font-size:14px}aside label:focus-within{border-color:#a7e4d8}aside input::placeholder{color:#bbcdca}aside nav a,aside #hits a{display:flex;gap:8px;padding:7px 9px;border-radius:4px;font-size:13px;line-height:1.5}aside nav a em{font:12px monospace;padding-top:2px;color:#83b8b1}aside nav a:hover,#hits a:hover,aside a.active{background:#2c5057;color:#fff}aside h4{font-size:12px;color:#90c1b9;margin:19px 9px 6px;letter-spacing:1px}aside #hits p{font-size:12px;color:#a4c8c1;margin:16px 9px 8px}aside #hits a{display:block;overflow-wrap:anywhere}aside #hits a span{display:block;font-size:11px;line-height:1.5;color:#b1d6d1;margin-top:3px}.bar{display:none}main{margin-left:275px;padding:25px 23px}.sheet{max-width:830px;background:#fffefb;margin:0 auto 23px;padding:43px 60px 36px;box-shadow:0 3px 9px #183b3810;scroll-margin-top:18px;position:relative}.run,footer{display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.5px;color:var(--grey)}.run{padding-bottom:12px;border-bottom:1.5px solid var(--ink)}.run b{color:var(--c);letter-spacing:2px;font-size:12.5px}footer{border-top:1px solid var(--rule);padding-top:11px;margin-top:36px;gap:10px;letter-spacing:0;font-size:11.5px}footer b{font:600 14px 'Consolas',monospace;color:var(--c)}.kicker{margin:29px 0 10px;display:flex;align-items:center;gap:10px;color:var(--teal);font-size:13px;letter-spacing:1px;font-weight:bold}.kicker i{display:block;width:21px;height:3px;background:#d36540}h1{font-size:30px;line-height:1.35;letter-spacing:.2px;margin-bottom:19px;overflow-wrap:anywhere}h2{font-size:18.5px;line-height:1.45;letter-spacing:.3px;margin:23px 0 8px;color:var(--c)}.main{font-size:16px;line-height:1.91;overflow-wrap:anywhere}.main p{margin:0 0 12px}.main p:last-child{margin-bottom:0}.main blockquote{padding:13px 19px 13px 20px;background:#edf5f0;border-left:3px solid var(--teal);font:600 17px/1.8 "Microsoft YaHei",sans-serif;margin:18px 0;letter-spacing:.3px}.main blockquote p:before{content:'“';color:var(--c)}.main blockquote p:after{content:'”';color:var(--c)}.main li{margin:7px 0}.main ul,.main ol{padding-left:1.35em}.main li::marker{color:var(--teal);font-weight:700}.main pre{font:14.5px/1.45 Consolas,monospace;background:#153642;color:#f0faf2;padding:15px 21px;overflow:auto;margin:13px 0 15px;border-radius:3px}.main table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;margin:15px 0 18px}th,td{vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left}th{color:#f4faf8;font-weight:600;background:#18535a}tbody tr:nth-child(even){background:#f3f6f3}tbody tr td:first-child{font-weight:600}table td{min-width:50px}table td:first-child{min-width:90px}.figure{margin:19px 0}.figure svg{width:100%;display:block}.figure small{font-size:12px;line-height:1.6;display:block;margin-top:9px;color:var(--grey)}.meter{display:flex;overflow:hidden;border-radius:3px;font:600 17px/2.8 Arial;color:#fff}.meter span{text-align:center}.key{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:#41585e;margin-top:5px}.key b{display:inline-block;width:9px;height:9px;border-radius:1px;margin-right:5px}.states{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.states div{background:#e1f0ea;color:#185651;padding:9px 12px;border-top:3px solid #228478;font-size:13px;line-height:1.4}.states .fail{background:#fbece4;color:#8a361d;border-color:#c35331}.states b{display:block;font:600 22px/1.4 Consolas,monospace;letter-spacing:3px}.states span{display:block;margin-top:3px}.cover{background:#123540;color:white;overflow:hidden}.cover .run,.cover footer{border-color:#64948e;color:#d6e7de}.cover .run b,.cover footer b{color:#a4dacd}.cover .flag{color:#a5dcca;letter-spacing:3px;margin-top:58px;font-size:14px}.cover h1{font-size:68px;margin:9px 0 0;letter-spacing:6px;font-weight:700}.cover h2{font-size:27px;color:white;margin:7px 0 0;font-weight:500}.cover svg{margin:26px auto 28px;display:block;width:100%}.cover .deck{border-left:3px solid #ec996b;padding-left:20px;margin:10px 0 45px;font-size:17px;max-width:35em;line-height:1.85;color:#e4f1ed}.cover .by{font-size:13px;color:#a8d3cd;letter-spacing:.6px}.item{border-top:1px solid #aec6bf;margin:14px 0;padding-top:12px;scroll-margin-top:62px}.item h3{display:flex;gap:8px;align-items:baseline;font-size:17px;line-height:1.45}.item h3 b{font:700 16px Consolas,monospace;color:var(--teal)}.item .meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:5px 0 8px;font-size:12px;color:#52696c}.meta span{font-size:11.5px;background:#ebf1ef;padding:2px 7px;line-height:1.6;border-radius:3px;color:#244b54}.meta span.s0{color:#12604c;background:#ddf1e6}.meta span.s1{color:#75571a;background:#f8eed2}.meta span.s2,.meta span.s3{color:#95371f;background:#ffebe0}.item p{font-size:14px;line-height:1.7;margin-bottom:4px}.item p b{color:var(--c);padding-right:.5em}.item:target{background:#eff6f3}.sub{color:var(--grey);font-size:13px;line-height:1.7}.caps table {font-size:14px;table-layout:fixed}.caps td:first-child,.caps th:first-child{width:22%}.caps td:nth-child(2),.caps th:nth-child(2){width:31%}.caps td,.caps th{padding:11px 9px}.compact h1{font-size:26px;margin-bottom:10px}.compact .kicker{margin-top:20px}.closing td:first-child{width:26%}.toc td:first-child{color:var(--c)}.toc td a:hover{text-decoration:underline}.toc td{padding:7px 9px}.toc table{font-size:14px}.toc td:last-child{text-align:right;font-family:Consolas;white-space:nowrap}.toc td:nth-child(2){color:#52676a}.main .fn{font-size:13px;line-height:1.65;color:var(--grey)}
+@media screen and (max-width:1080px){main{margin-left:238px;padding:14px}aside{width:238px;padding-left:10px;padding-right:10px}.sheet{padding:30px 35px}}
+@media screen and (max-width:850px){main{margin:0;padding:0}.sheet{padding:26px 6vw;margin:0 auto 12px;scroll-margin-top:47px}.bar{display:flex;position:sticky;top:0;z-index:14;justify-content:space-between;background:#123540;color:white;align-items:center;padding:9px 5vw;font-size:14px}.bar button{color:white;border:1px solid #769091;background:none;border-radius:4px;padding:4px 10px;font-size:13px}aside{display:none;top:47px;max-width:100%;width:360px;padding:18px 14px 88px}body.nav aside{display:block}.run{font-size:10px;letter-spacing:0}.run b{letter-spacing:.4px;font-size:11px}.cover h1{font-size:50px}.cover h2{font-size:21px}.main{font-size:16px;line-height:1.87}h1{font-size:25px}.cover .deck{font-size:15px}.main table{font-size:12.5px;line-height:1.55}.main td,.main th{padding:6px 5px;min-width:0}.main td:first-child{min-width:49px}.main blockquote{font-size:16px}.kicker{font-size:12px}.states{grid-template-columns:repeat(2,1fr)}.toc td:nth-child(2){display:none}.caption{display:none}.main .figure svg{min-width:320px}.figure{overflow-x:auto}.item h3{font-size:16px}.item p{font-size:15px}.caps td{overflow-wrap:anywhere}footer{font-size:10px}.main pre{font-size:13px}}
+@page{size:A4;margin:0}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}html,body{margin:0;padding:0;background:white}aside,.bar{display:none}main{margin:0;padding:0}.sheet{width:210mm;height:296.8mm;max-width:none;box-shadow:none;break-after:page;padding:14mm 18mm 17mm;margin:0;overflow:hidden;background:white}.sheet:last-child{break-after:auto}.cover{background:#123540}footer{position:absolute;bottom:11mm;left:18mm;right:18mm;margin-top:0;padding-top:8px;font-size:10.8px}.main{font-size:15.4px;line-height:1.82}.kicker{margin-top:23px}.main p{margin-bottom:12px}.main table{font-size:13.8px;line-height:1.6}.main blockquote{font-size:16px}.main pre{font-size:14px}.cover svg{margin:30px 0}.item p{font-size:13.3px;line-height:1.6;margin-bottom:3px}.item{margin:13px 0;padding-top:11px}.item h3{font-size:15.8px}.meta span{font-size:11.2px}.item .meta{margin:4px 0 5px}.caps td{padding:11px 8px}.toc td{padding:6px 7px}.main .figure svg{max-height:230px}.sheet.dense .main{font-size:14.6px;line-height:1.7}.sheet.dense .main table{font-size:13px}.sheet.dense h2{margin:15px 0 6px}.sheet.dense .main p{margin-bottom:9px}.sheet.dense .item p{font-size:12.8px;margin-bottom:2px}.sheet.dense .item{margin:9px 0;padding-top:8px}.sheet.dense .item .meta{margin:3px 0 4px}.sheet.dense .main td{padding:7px}.main p{orphans:1;widows:1}}
+
+@media print{.cover .flag{margin-top:84px}.cover h2{margin-top:16px}.cover svg{margin:62px 0 55px}.cover .by{margin-top:68px}.item p{font-size:14.2px;line-height:1.72;margin-bottom:4px}.item{margin:17px 0;padding-top:15px}.sheet:has(.item:nth-child(6)) .item{margin:13px 0;padding-top:11px}.toc td{padding:7.5px}.main blockquote{font-weight:600}#p23 .figure{margin:12px 0}#p23 .figure svg{max-height:151px}}
+@media screen and (max-width:850px){.cover h2{font-size:min(4.7vw,21px);letter-spacing:0}.cover .flag{letter-spacing:1px}.cover .deck{font-size:14px;padding-left:13px}.cover .by{font-size:11px}.cover svg{margin:42px auto}.bar{height:50px}}
+</style><body><div class="bar"><b>唯向研究纪事</b><button id="menu">目录与搜索</button></div><aside><h2>唯向研究纪事</h2><small>WEIXIANG　/　2026.12</small><label>⌕<input type="search" id="find" aria-label="搜索纪事" placeholder="搜索 146、共同性、Q27"></label><div id="hits"></div><nav><h4>阅读记录</h4><a href="#p1"><em>01</em><span>唯向研究纪事</span></a><a href="#p2"><em>02</em><span>研究路线与材料索引</span></a><h4>01　最初的想法与试验</h4><a href="#p3"><em>03</em><span>一门语言能让代码更好改吗</span></a><a href="#p4"><em>04</em><span>从两点之间的路说起</span></a><a href="#p5"><em>05</em><span>一个“点”到底指什么</span></a><a href="#p6"><em>06</em><span>第一次外审为什么要求重做</span></a><a href="#p7"><em>07</em><span>只准走一条路，会丢掉什么</span></a><a href="#p8"><em>08</em><span>为还没有出现的功能留位置</span></a><a href="#p9"><em>09</em><span>从 146 条指定到零条，换了什么</span></a><h4>02　规律与语言</h4><a href="#p10"><em>10</em><span>52 和 55 为什么挨得这么近</span></a><a href="#p11"><em>11</em><span>从一张表，到一个立方体</span></a><a href="#p12"><em>12</em><span>先把搭档的名字写出来</span></a><a href="#p13"><em>13</em><span>唯向第一次能写程序了</span></a><a href="#p14"><em>14</em><span>写对了，为什么还要拒绝</span></a><a href="#p15"><em>15</em><span>整张图最简单时，答案唯一吗</span></a><a href="#p16"><em>16</em><span>重合的数字，能说明同一条规律吗</span></a><h4>03　论文与续研</h4><a href="#p17"><em>17</em><span>三个开关，八种组合，两个例外</span></a><a href="#p18"><em>18</em><span>19 张例外表，究竟有几种机制</span></a><a href="#p19"><em>19</em><span>两处不够，三处够不够</span></a><a href="#p20"><em>20</em><span>能接下一步，还能走到终点吗</span></a><a href="#p21"><em>21</em><span>今天完全一样，明天还能合并吗</span></a><a href="#p22"><em>22</em><span>四种语言，可以落到同一张图吗</span></a><a href="#p23"><em>23</em><span>最初那个 B，后来还在吗</span></a><a href="#p24"><em>24</em><span>38 道题，谁在接着查</span></a><a href="#p25"><em>25</em><span>哪些愿望已经落地</span></a><h4>04　附录与研究账</h4><a href="#p26"><em>26</em><span>计算与比较</span></a><a href="#p27"><em>27</em><span>组合、调用与对象</span></a><a href="#p28"><em>28</em><span>状态、时间与异常</span></a><a href="#p29"><em>29</em><span>Q01 — Q03 语言到底保证什么</span></a><a href="#p30"><em>30</em><span>Q04 — Q06 语言到底保证什么</span></a><a href="#p31"><em>31</em><span>Q07 — Q10 元素分类与共同搭档</span></a><a href="#p32"><em>32</em><span>Q11 — Q13 元素分类与共同搭档</span></a><a href="#p33"><em>33</em><span>Q14 — Q16 最优接法与组合冲突</span></a><a href="#p34"><em>34</em><span>Q17 — Q20 最优接法与组合冲突</span></a><a href="#p35"><em>35</em><span>Q21 — Q23 扩展、预留与版本</span></a><a href="#p36"><em>36</em><span>Q24 — Q26 扩展、预留与版本</span></a><a href="#p37"><em>37</em><span>Q27 — Q29 语言原型与 AI 实测</span></a><a href="#p38"><em>38</em><span>Q30 — Q33 语言原型与 AI 实测</span></a><a href="#p39"><em>39</em><span>Q34 — Q36 走出布尔域与独立审查</span></a><a href="#p40"><em>40</em><span>Q37 — Q38 走出布尔域与独立审查</span></a><a href="#p41"><em>41</em><span>从对话到两条研究线</span></a><a href="#p42"><em>42</em><span>从两份交卷到能力立方体</span></a><a href="#p43"><em>43</em><span>语言、论文与新对话的交接</span></a><a href="#p44"><em>44</em><span>这份记录能追溯到哪里</span></a></nav></aside><main><section class="sheet cover" id="p1"><div class="run"><b>唯向　/　研究纪事</b><span>项目档案　·　纪事</span></div><div class="main"><div class="flag">2026 / 12 / 25　—　12 / 28</div><h1>唯向</h1><h2>从“一个萝卜一个坑”到一门实验语言</h2>
+<svg viewBox="0 0 650 296" role="img" aria-label="A 经 B 到 C 的路线和直接合成路线，中间点需要保留吗？">
+<defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1" fill="#457179"/></pattern>
+<marker id="teal" markerHeight="7" markerWidth="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#97d6be"/></marker>
+<marker id="peach" markerHeight="7" markerWidth="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#ed9b6d"/></marker></defs>
+<rect width="650" height="296" fill="url(#dots)"/><path d="M86 209 L295 87 M358 89 L564 209" stroke="#97d6be" stroke-width="3" fill="none" marker-end="url(#teal)"/>
+<path d="M99 225 H552" stroke="#ed9b6d" stroke-width="3" marker-end="url(#peach)"/>
+<g fill="#123540" stroke="#9ad5c3" stroke-width="2"><circle cx="65" cy="225" r="29"/><circle cx="585" cy="225" r="29"/><circle cx="325" cy="70" r="30" fill="#a7e5cc"/></g>
+<g text-anchor="middle" font-family="Georgia,serif" font-size="29" fill="#fff"><text x="65" y="235">A</text><text x="325" y="80" fill="#163741">B</text><text x="585" y="235">C</text></g>
+<g text-anchor="middle" font-size="15"><text x="325" y="143" fill="#a7e5cc">保留中间结果</text><text x="325" y="257" fill="#ffb78a">直接生成最终结果</text></g></svg>
+<div class="deck">一项功能，能否只有一种实现？<br>走到第 25 轮，问题多了一层。<br>如果 A 到 C 可以更短，还要不要留下 B？</div><div class="by">构想与研究方向　Z.EW　　｜　　资料整理　ChatGPT</div></div><footer><span>项目纪事　/　初始讨论至第 25 轮与三线补遗</span><b>01</b></footer></section><section class="sheet toc compact" id="p2"><div class="run"><b>唯向　/　研究纪事</b><span>目录　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>阅读指南　/　按话题定位</div><h1>研究路线与材料索引</h1><table><thead><tr><th>章节</th><th>内容</th><th>页</th></tr></thead><tbody><tr><td><a href="#p3">起点</a></td><td><a href="#p3">为什么要收紧一种语言的写法</a></td><td><a href="#p3">03</a></td></tr><tr><td><a href="#p4">路径与能力</a></td><td><a href="#p4">A、B、C，加法与积分，新点如何登记</a></td><td><a href="#p4">04</a></td></tr><tr><td><a href="#p6">早期实验</a></td><td><a href="#p6">v0.2 外审、单路径、搭档配额与预留</a></td><td><a href="#p6">06</a></td></tr><tr><td><a href="#p9">规则与增长</a></td><td><a href="#p9">146 项的压缩条件，四输入的 52 和 55</a></td><td><a href="#p9">09</a></td></tr><tr><td><a href="#p11">元素与共同性</a></td><td><a href="#p11">立方体、同位素、105 个元素的去向</a></td><td><a href="#p11">11</a></td></tr><tr><td><a href="#p13">第一门原型</a></td><td><a href="#p13">唯向 0.1、加法、AI 试写与联合成本</a></td><td><a href="#p13">13</a></td></tr><tr><td><a href="#p15">理论与重扫</a></td><td><a href="#p15">全图最小值、K 坐标与 38 个问题</a></td><td><a href="#p15">15</a></td></tr><tr><td><a href="#p17">论文与复核</a></td><td><a href="#p17">三个开关的反例、19 张邻表与独立审稿</a></td><td><a href="#p17">17</a></td></tr><tr><td><a href="#p19">第 22—24 轮</a></td><td><a href="#p19">三元约束、构造时禁选、扩容与旧版回放</a></td><td><a href="#p19">19</a></td></tr><tr><td><a href="#p22">第 25 轮</a></td><td><a href="#p22">跨语言转译、300 条链的中间结果</a></td><td><a href="#p22">22</a></td></tr><tr><td><a href="#p24">研究交接</a></td><td><a href="#p24">三个方向与最初设想的对照</a></td><td><a href="#p24">24</a></td></tr><tr><td><a href="#p26">附录 A</a></td><td><a href="#p26">31 项候选能力与撤除试验</a></td><td><a href="#p26">26</a></td></tr><tr><td><a href="#p29">附录 B</a></td><td><a href="#p29">38 项原题、逐轮状态、验收与主责</a></td><td><a href="#p29">29</a></td></tr><tr><td><a href="#p41">附录 C</a></td><td><a href="#p41">三日年表与关键发言</a></td><td><a href="#p41">41</a></td></tr><tr><td><a href="#p44">附录 D</a></td><td><a href="#p44">材料索引与未取得的记录</a></td><td><a href="#p44">44</a></td></tr></tbody></table><h2>怎样读版本号</h2><p>Capability Lab 的 v0.2—v0.7 记录早期实验，Order 的 R1—R3 是平行路线。随后研究改用 01—25 轮编号。唯向编译器 0.1、论文 v0.1 以及库存实验中的服务版本各自独立。</p><p class="fn">阅读电子版时，可按目录跳转。网页版还可搜题号、功能编号或原话片段。第 26 轮只收录已形成的任务安排。</p></div><footer><span>页码与同版 PDF 一致　｜　原话摘录、实验记录与事后复核分开标明</span><b>02</b></footer></section><section class="sheet " id="p3"><div class="run"><b>唯向　/　研究纪事</b><span>序言　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>2026.12.25—28　起点与读法</div><h1>一门语言能让代码更好改吗</h1><blockquote>
+<p>我在想如果一门语言它非常的自洽，并且完成度非常高的话，那我想不会有这么多屎山代码</p>
+</blockquote>
+<p>最初的争论围绕一个直觉。既然数学体系可以重构，编程语言是否也能从底层改造，让后来的作者少留下一些谁也不敢碰的代码？讨论一度转向有没有现成的类似语言，以及 Claude 参与设计语言的例子。真正推动实验的是随后加上的两项限制。</p>
+<blockquote>
+<p>一个功能只能以一种方式实现。一个单位只能存在于固定位置</p>
+</blockquote>
+<p>这两句话很短，检验办法却不同。同一个位置可以保存多个历史版本，同一个功能可以写成不同文本，同一份实现也可以在多处被调用。研究的每次推进，大多来自把两个原来揉在一起的要求拆开，找一个可运行的小例子，看看它们能否同时满足。</p>
+<h2>这份记录怎样读</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>从哪里读起</th>
+<th>当时想回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 月 25—26 日</td>
+<td>起点、两点之间、基础能力</td>
+<td>“唯一”具体要约束什么？</td>
+</tr>
+<tr>
+<td>12 月 26—27 日</td>
+<td>早期实验、配额、压缩</td>
+<td>哪些约束会让功能做不出来？</td>
+</tr>
+<tr>
+<td>12 月 27 日</td>
+<td>第 01—12 轮</td>
+<td>增长时该给谁留位置？哪些元素能共用？</td>
+</tr>
+<tr>
+<td>12 月 28 日凌晨</td>
+<td>第 13—21 轮</td>
+<td>能否写成语言？怎样衡量全图？</td>
+</tr>
+<tr>
+<td>12 月 28 日上午</td>
+<td>第 22—25 轮与三线补遗</td>
+<td>如何接入、迁移并保留原来的功能？</td>
+</tr>
+</tbody>
+</table>
+<p>范围限于唯向项目。引文框摘自当前可见的 Z.EW 发言，保留原意和口语，部分只取原句片段。正文结合日期、交接与验收材料重新叙述。看不到的助手原话没有补写，无关闲聊从略。文中的后续进展也没有倒填到早期实验。</p>
+</div><footer><span>对话《编程语言的根本问题》· 研究 19 与第 25 轮交接 · 本册按北京时间记日</span><b>03</b></footer></section><section class="sheet " id="p4"><div class="run"><b>唯向　/　研究纪事</b><span>路径　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.25—26　问题的提出</div><h1>从两点之间的路说起</h1><blockquote>
+<p>何不构建一门具有唯一定向性的语言呢？就是通俗地说一个萝卜一个坑。</p>
+</blockquote>
+<p>最早的问题来自一项日常观察。同样的功能，换个人写，接口、放置位置和依赖关系都可能改变。一个项目积累许多这样的选择后，接手者就得重新猜每个选择的原因。Z.EW 想知道，能否把其中一部分选择权交给语言本身。</p>
+<h2>第一个模型只有 A 和 B</h2>
+<p>平面上，A 到 B 可以是直线、折线，也可以是任意曲线。最早的设想是把路减到一条，并让绕路的程序根本构造不出来。加入 C 后，出现了第一次分歧。如果从 A 直接到 C 更短，还要不要允许 A 经 B 到 C？</p>
+<p><strong>一条思路是规定距离。</strong> 先定义怎样才算短，再从可行路径里选最短的一条。若好几条一样短，还得规定怎样决胜。另一条思路是规定邻接。先说清 A 可以接谁，再问按照这张名单能否到达 C。</p>
+<blockquote>
+<p>那么应该说 AC是 AB的一次扩展。</p>
+</blockquote>
+<p>这句话留下了一个很晚才得到检验的问题。AB 可以作为一个独立功能存在。做出 AC 时，计算过程是否也必须保留 AB 的结果？第 25 轮才把这两种要求拆成能够逐个计数的实验。</p>
+<h2>一开始就应分开的三件事</h2>
+<table>
+<thead>
+<tr>
+<th>想固定什么</th>
+<th>后来怎样检验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功能身份</td>
+<td>固定输入和观察方式，检查每一行输出</td>
+</tr>
+<tr>
+<td>实现方式</td>
+<td>每个目标只批准一对直接上游，并递归沿用同表定义</td>
+</tr>
+<tr>
+<td>路径数</td>
+<td>数一个输入沿不同依赖边能走几条路到达目标</td>
+</tr>
+</tbody>
+</table>
+<p>后来的实验保住了前两项的一种有限实现。第三项若按字面执行，会损失表达能力。</p>
+</div><footer><span>本对话早期原话 · 01-origins 四份理论报告 · 07-tracks / History.md</span><b>04</b></footer></section><section class="sheet " id="p5"><div class="run"><b>唯向　/　研究纪事</b><span>能力　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.26　研究对象</div><h1>一个“点”到底指什么</h1><blockquote>
+<p>比如加法之后它就不能直接接积分，类似这样的形式</p>
+</blockquote>
+<p>早期外部报告把“点”理解成程序图上的节点，讨论在通用计算中能否为每种行为自动寻找唯一实现。Z.EW 随后把对象说得更具体。一个点可以是加法、积分、比较、等待这样能够反复使用的能力。现在要问的是，能力之间有什么理由允许直接连接。</p>
+<h2>用同一个例子跟踪三种情形</h2>
+<table>
+<thead>
+<tr>
+<th>送去积分的结果</th>
+<th>第 22 轮实验采用的处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两个数相加得到 5</td>
+<td>没有自变量的标量，不能直接接函数积分口</td>
+</tr>
+<tr>
+<td>两个函数的和</td>
+<td>还要查变量、单位和作用域是否匹配</td>
+</tr>
+<tr>
+<td>显式声明常值函数 f(x) = 5</td>
+<td>把自变量和定义域说清后，按函数规则重新检查</td>
+</tr>
+</tbody>
+</table>
+<p>这是后来用来检验原始直觉的模型。它没有规定数学中的常数不能积分。它要求作者交代常数在这里扮演的角色，避免系统暗中补上缺失的语义。</p>
+<h2>新能力从哪里来</h2>
+<p>最初讨论过两条入口。一条把已有能力组合起来，复用其约束。另一条允许引入此前没有的原生能力，需要在加入时说明它能和哪些点相连。两条入口后来分别对应组合推导和原生登记，不能把“从旧图里搜一个等价点”当成全部扩展机制。</p>
+<blockquote>
+<p>应该是发现</p>
+</blockquote>
+<p>当讨论触及能力是被发明还是被发现时，Z.EW 选择了“发现”，并说“语言本身只用作描述，但它不可能反过来定义”。随后他要求停止哲学争论，转向实验。31 项清单因此保留为候选，每项都附有“撤掉它会怎样”的问题。第 9 项原字仍待核，附录保留了这处缺口。</p>
+</div><footer><span>早期对话原话 · 01-origins / second_research_report 与 unique_directional_pl_research_v2</span><b>05</b></footer></section><section class="sheet " id="p6"><div class="run"><b>唯向　/　研究纪事</b><span>取证　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.26　早期实验</div><h1>第一次外审为什么要求重做</h1><blockquote>
+<p>别再研究这个哲学问题了，赶快把这个做个打包，然后去给外部的智能体去给它审一下</p>
+</blockquote>
+<p>最初两组理论报告反复讨论一个风险。如果要求覆盖任意通用程序，还要自动判断它们是否在所有输入上等价，语言便背上了一项远超格式化和类型检查的任务。实验于是退到可穷举的小世界。研究者能把所有输入摊在桌面上，逐行检查两个程序。</p>
+<h2>v0.2 做了什么</h2>
+<p>与非门 NAND 只在两端都为 1 时输出 0。两个布尔输入有四行，给每行选 0 或 1 就有 16 种功能。初轮构造从两个投影扩展到全部 16 种。另一组实验用有理系数多项式与简单端口，检查不同写法如何共用一个位置。</p>
+<p>审查指出，真值表规范化、相同结构复用等手段已有先例。更重要的是，有些验证没有检查它声称检查的对象。</p>
+<table>
+<thead>
+<tr>
+<th>当时的做法</th>
+<th>为什么不够</th>
+<th>后续修订</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接读真值差异位</td>
+<td>绕过了待检验的表达式</td>
+<td>解析并实际运行外层表达式</td>
+</tr>
+<tr>
+<td>对照 4,096 个按位算式</td>
+<td>没有逐一执行存档里的构造树</td>
+<td>校验树、共享图和嵌套展开</td>
+</tr>
+<tr>
+<td>用对象地址判定同一</td>
+<td>能另造相等对象，缓存也可污染</td>
+<td>统一构造、弱引用、边界与回收测试</td>
+</tr>
+<tr>
+<td>只检查简单等等级端口</td>
+<td>可借不合法端口降低等级</td>
+<td>约束入口和出口，补非法串联与汇流测试</td>
+</tr>
+</tbody>
+</table>
+<p>v0.3 把“数学上成立”“只在本次搜索中成立”“由工程规定”分开。这个做法后来成为审查每一轮实验的共同标准。</p>
+</div><footer><span>02-lab / Lab-v0.2、Lab-v0.2-Review、Capability-Lab-v0.3 · 对话中转交的两次审查</span><b>06</b></footer></section><section class="sheet " id="p7"><div class="run"><b>唯向　/　研究纪事</b><span>代价　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.26　v0.3 与 v0.4</div><h1>只准走一条路，会丢掉什么</h1><blockquote>
+<p>自然是让他无法被构造。</p>
+</blockquote>
+<p>二输入模型允许一个点和自己配对，自配只计一个搭档、一条依赖边，没有免费常量。给每项派生功能固定一种定义，可以覆盖全部 16 项。若再要求每个输入到每个结果最多一条路，即使允许自配，也只能得到 12 项。缺的是恒假、异或、同或、恒真。</p>
+<table>
+<thead>
+<tr>
+<th>二输入约束</th>
+<th>可核对的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每点最多 1、2、3、4 个搭档</td>
+<td>完整表最小深度依次为无解、6、4、3</td>
+</tr>
+<tr>
+<td>每点最多 2 个搭档，每个源至目标最多 2 条路</td>
+<td>至多 14 种功能</td>
+</tr>
+<tr>
+<td>严格单路径，另给免费常量 1</td>
+<td>可以得到 14 种，异或与同或仍缺席</td>
+</tr>
+</tbody>
+</table>
+<p><strong>唯一的直接定义容许内部共享。</strong> 一条支路算出的中间结果可以同时喂给另外两条支路。禁止这种汇合会把有用的计算也禁掉。外审还发现，自配若按两个端口收费，上述最小深度会变。后来的每份报告都得说明怎么计费。</p>
+<h2>加入第三个输入</h2>
+<p>三输入有八行真值和 256 个功能，扣去三个输入，需要 253 个派生定义。v0.4 复核找到每点最多四个搭档、最深六层的完整表。若把上限压到两个，仍有完整构造，但当时的一份见证要走 29 层。把共享图展开成树，最长文本超过两千万字符。</p>
+<p>四位摘要也没达到原指标。按该轮的方向计数，506 次合法请求中，零误放条件下至多接受 240 次，目标至少 355 次。这个下界限于该轮接口和配额。</p>
+<p>外审还试了改变检查方式。三输入下，只许逐层接入原始掩码时，深度下界为三。允许掩码先在支路合成后，深度二就能区分全部 256 种功能。同一证明不能跨这两种模型照用。</p>
+</div><footer><span>02-lab / Capability-Lab-v0.3、Capability-Lab-v0.4-Acceptance · v0.3 外审摘录</span><b>07</b></footer></section><section class="sheet " id="p8"><div class="run"><b>唯向　/　研究纪事</b><span>预留　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.26—27　v0.5、R1、R2</div><h1>为还没有出现的功能留位置</h1><blockquote>
+<p>有的功能它需要连接更多的点位，这不是很正常的事吗？</p>
+</blockquote>
+<p>一度把“每个点只能和指定的点连接”简化成“所有点的搭档数必须一样少”。Z.EW 指出这两件事可以分开。后续把统一上限保留下来做对照，允许每种能力承担不同负担。</p>
+<h2>两条实验路线开始分工</h2>
+<p><strong>Capability Lab 研究旧程序能否长大。</strong> 冻结二输入的 14 条规则，指定的三搭档、四搭档旧表可以在十二层内扩展到全部三输入功能。另一项试验把同样的新增规则接到六张旧表上，四个出口以及每个出口的使用次数都相同，只有三张赶得上十二层。预留多少位置之外，还得知道哪个结果最迟何时可用。</p>
+<p><strong>Capability Order 研究点之间有没有可预测的秩序。</strong> 若每个目标都要达到各自最小深度，三输入的最小统一搭档上限达到 15。它与“四搭档、全图六层”并存。后者只保证最慢的那个输出不超过六层，其他点可以比各自最快的实现多走几层。</p>
+<h2>为什么单独能用的选择仍要一起查</h2>
+<p>R2 与 v0.6 联合对照中，三输入有 3,269 个最浅候选。按当时配额，有 2,633 个能各自出现在某张完整表中。再固定旧 14 条历史后，保留 2,594 个。两份结果各自承诺了单项可行。联合复验时，即使冻结同样的 14 条定义，两个方案仍有 109 个目标选了不同父对。逻辑编号、当前定义和追加时分配的地址，必须分开记录。</p>
+<p>那次交接还遇到 32 MiB 的传输限制。改传 Lite 包、复用旧基线并运行输入自检后才继续。后来的研究把任务、版本、输入和检查命令一起封存，以免换对话就换了实验。</p>
+</div><footer><span>02-lab / v0.5 验收与外审、Order-R1、Joint-Verification · 研究 19 议程</span><b>08</b></footer></section><section class="sheet " id="p9"><div class="run"><b>唯向　/　研究纪事</b><span>压缩　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.27　R3 与 v0.7</div><h1>从 146 条指定到零条，换了什么</h1><blockquote>
+<p>怎么才能把这146条进一步减少？</p>
+</blockquote>
+<p>有一张完整的目标表 A。若一部分选择可以由共同规则推出，只需明确写出剩下那些例外。“需要指定多少行”由两件事共同决定。一是必须重建哪张表，二是允许解码器使用什么规则。</p>
+<table>
+<thead>
+<tr>
+<th>保留条件</th>
+<th style="text-align:right">结果</th>
+<th>读数方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原表 A，原来的指定语法</td>
+<td style="text-align:right">146</td>
+<td>固定目标下的最少指定数</td>
+</tr>
+<tr>
+<td>原表 A，加入自配默认规则</td>
+<td style="text-align:right">70</td>
+<td>保留全部父对</td>
+</tr>
+<tr>
+<td>原表 A，允许新偏好和末级裁决</td>
+<td style="text-align:right">43</td>
+<td>含不同限制的另一方案为 48</td>
+</tr>
+<tr>
+<td>允许换目标表，沿用 R3 原语法</td>
+<td style="text-align:right">64</td>
+<td>已有构造，最小值当时在 60 至 64 之间</td>
+</tr>
+<tr>
+<td>允许换表，使用 v0.7 联合偏好</td>
+<td style="text-align:right">0</td>
+<td>四条共同规则选出一张新表</td>
+</tr>
+</tbody>
+</table>
+<h2>四条偏好怎样工作</h2>
+<p>优先少用一组名额紧张的点。还有平局时，优先让两个上游所依赖的变量个数接近，再优先让两者真值表中 1 的总数较少。最后按编号顺序决胜。</p>
+<p><strong>以 127 号为例。</strong> 原来有 27 对候选，四步依次剩 9、3、3、1 对。新表保留了旧的 14 条定义，但与 A 相比，有 51 项输出换了上游，116 个位置的搭档名单改变。把零写成“原表 A 已经不用存任何信息”会误导接手者。</p>
+<p>外审随后要求进一步区分，哪些选择来自功能本身，哪些来自编号排序。即使全表成本完全一样，仍可能有大量不同的合法构造。</p>
+</div><footer><span>02-lab / Capability-R3-Acceptance、Capability-Lab-v0.7-Acceptance、Capability-Zero-Panel</span><b>09</b></footer></section><section class="sheet " id="p10"><div class="run"><b>唯向　/　研究纪事</b><span>增长　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.27　Growth 01—05</div><h1>52 和 55 为什么挨得这么近</h1><blockquote>
+<p>这简单，算就行了。就在限定规模内去一个一个比对</p>
+</blockquote>
+<p>先筛查 2,424 份二输入历史。其中 64 份逐点最浅，16 份能按原配额扩展，变换输入位置后得到 48 张三输入表。再加原表 F，共 49 张。</p>
+<p>接下来是另一个问题。给这些三输入旧表增加第四个输入，先接前三层的 870 个新目标。已知用哪张旧表时，最少需要新增 470 个搭档名额。若 49 张表必须共用一套追加清单和接线，最低变成 474。多出的四个名额分别给了 51、85、170、204 号。</p>
+<h2>冻结一张表，然后让它长大</h2>
+<p><strong>第 01 轮。</strong> 保留三输入旧表 F 和已经确定的 870 条定义，把四输入的 65,536 个功能补齐。旧点最少追加 1,028 个名额。按这一口径扣去先前的 470 个，还需要 558 个。</p>
+<p><strong>第 02、03 轮。</strong> 固定最少追加清单后，最忙的新点从一份构造中的 128 个搭档降到 55。为什么距 52 还差三个？按目标逐个找出哪些上游避不开，出现了两类不同来源的压力。</p>
+<table>
+<thead>
+<tr>
+<th>四输入里的一对变量</th>
+<th style="text-align:right">必经目标</th>
+<th style="text-align:right">原追加配额下额外负担</th>
+<th style="text-align:right">实际搭档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与非</td>
+<td style="text-align:right">51</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">55</td>
+</tr>
+<tr>
+<td>或</td>
+<td style="text-align:right">52</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">52</td>
+</tr>
+</tbody>
+</table>
+<p><strong>第 04 轮。</strong> 扫描五输入前三层的 5,742 个候选父点，30 个点各有 10,482 个必经目标。这给出了峰值下界。更深层还可能抬高它。</p>
+<p><strong>第 05 轮。</strong> 把“新点峰值”压到 52 时，旧表 F 仍有点承担 54。改动 6 条旧定义，整表峰值才也能到 52。原来问的“能否降到 52”，答案取决于允许谁动、允许谁多承担。</p>
+</div><footer><span>02-lab / ZeroNext · 03-growth / Growth01 至 Growth05</span><b>10</b></footer></section><section class="sheet " id="p11"><div class="run"><b>唯向　/　研究纪事</b><span>排列　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.27　第 06—09 轮</div><h1>从一张表，到一个立方体</h1><blockquote>
+<p>你有三种性质，所以自然而然的你要把它扩展成一个立方体啊</p>
+</blockquote>
+<p>用周期表作比喻的目的，是让相似的元素靠近，看看排列能否预告还不知道的关系。第 06 轮先按搭档数排列。第 07 轮把三个量各放在一条轴上。第 08 轮研究同一切片里连续出现的格子。第 09 轮转去解释二输入到三输入的一次分裂。</p>
+<table>
+<thead>
+<tr>
+<th>早期坐标</th>
+<th>它问什么</th>
+<th>为什么不能混同</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X　搭档数</td>
+<td>这个点可以直接和谁配对？</td>
+<td>同一目标可有多个搭档</td>
+</tr>
+<tr>
+<td>Y　目标数</td>
+<td>配对后能得到多少种不同功能？</td>
+<td>多个搭档可能给出同一个结果</td>
+</tr>
+<tr>
+<td>Z　必经目标数</td>
+<td>哪些目标的所有最浅接法都要它？</td>
+<td>非必经的父点仍可能很好用</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>三种性质完全相同。本身依然可能不同。而当同位素算。</p>
+</blockquote>
+<p>这项修正保住了同一格里的多个身份。若把坐标当成唯一地址，分组时就会丢掉后面研究替换关系所需的样本。</p>
+<h2>一对点怎样分开</h2>
+<table>
+<thead>
+<tr>
+<th>观察范围</th>
+<th>与非的 X、Y、Z</th>
+<th>恒真的 X、Y、Z</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>二输入完整，最深三层</td>
+<td>4，4，2</td>
+<td>4，4，1</td>
+</tr>
+<tr>
+<td>三输入只看到第三层</td>
+<td>21，19，15</td>
+<td>19，19，1</td>
+</tr>
+<tr>
+<td>三输入完整，最深五层</td>
+<td>61，38，15</td>
+<td>77，77，1</td>
+</tr>
+</tbody>
+</table>
+<p>恒真与另一个点做与非，得到的是对方的取反，搭档和目标一一对应。与非点则会把不同搭档送到同一目标。多一个输入后，这种差别可以直接数出来。它解释了这对点，周期表能否预测一般空位仍是 Q09。</p>
+</div><footer><span>03-growth / Atlas06、Cube07、Period08、Split09 的 README</span><b>11</b></footer></section><section class="sheet " id="p12"><div class="run"><b>唯向　/　研究纪事</b><span>共同性　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.27　第 10—12 轮</div><h1>先把搭档的名字写出来</h1><blockquote>
+<p>假设一个元素能和其他三个元素相连，另一个元素能和十个元素相连。</p>
+</blockquote>
+<p>Z.EW 的下一步要求是逐点统计搭档，把名单有重叠的元素打包研究。只知道一个点有三个搭档、另一个有十个，无法知道那三个是不是全包含在十个里面。研究从比较数字改成比较集合。</p>
+<h2>共同搭档，未必有共同输出</h2>
+<p>第 10 轮找到了一个整齐的例子。三输入的 10 号和 34 号各有 30 个搭档，各自独有 19 个。中间重叠的 11 个恰好是 42 号的全部搭档。分别接上其中任何一个，三个点都得到 253。这里的替代有方向，只检验了 42 号已有的用途。</p>
+<p>反例后来也出现了。57 与 75 各有 28 个搭档，共有 14 个。把两者都接到 107，却分别得到 214 和 180。126 与 190 的 24 个搭档完全相同，可进入最优表的上游接法分别有 15 种和 1 种。</p>
+<h2>105 个特殊元素的去向</h2>
+<p>第 11 轮暂时封存四输入搭档表，利用全环境的最小深度信息恢复出 43,752 条不同点之间的接手关系和 61,818 组精确交集。它仍需要整个环境的信息。第 12 轮专门处理五输入里剩下的 105 个点。</p>
+<table>
+<thead>
+<tr>
+<th>结果</th>
+<th style="text-align:right">元素数</th>
+<th>在指定旧搭配里能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>没有其他点能完整接手</td>
+<td style="text-align:right">75</td>
+<td>保留原实现</td>
+</tr>
+<tr>
+<td>可以分成十组三人组</td>
+<td style="text-align:right">30</td>
+<td>每组有 27 个共用候选，十组可用十个实现</td>
+</tr>
+</tbody>
+</table>
+<p>30 个身份仍然存在。换一种运算、单独输出它们，或者加一个搭档，都要重新检验。这里的“105 个”也与后来三输入编号 105 的偶校验功能无关。</p>
+</div><footer><span>03-growth / Overlap10、Capability-Review11、Capability-105 · 04-language / Weixiang-Overlap</span><b>12</b></footer></section><section class="sheet " id="p13"><div class="run"><b>唯向　/　研究纪事</b><span>原型　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 13 轮</div><h1>唯向第一次能写程序了</h1><blockquote>
+<p>来，教教我这门语言怎么玩，咱们先用它写一个最简单的加法程序。😋</p>
+</blockquote>
+<p>理论和语言在这里分了工。数学侧开始给特定功能族写公式。工程侧把一套固定规则做成编译器、命令行和离线页面。“唯向”成为原型的工作名，语言版本从 0.1 开始。此前 v0.7 是实验室编号。</p>
+<h2>一份真的能运行的源码</h2>
+<p>三个输入 x、y、z 中至少两个为真，就产生进位。下列程序来自原版三人表决示例。输出 f 的功能编号为 232。和位另用 150 号功能计算。</p>
+<pre><code class="language-text">inputs x y z
+let a = nand(y, z)
+let b = nand(x, z)
+let c = nand(a, b)
+let d = nand(c, z)
+let e = nand(x, y)
+let f = nand(d, e)
+emit f
+</code></pre>
+<p>当输入是 110，进位为 1，和位为 0，合起来就是二进制 10。原版一次只输出一个布尔量，需要分别运行。若把第一行门的 y、z 交换，数学结果没变，编译器会因父点次序不合规而拒绝。普通检查允许改局部名。严格检查还要与规范文本逐字节一致。</p>
+<h2>数学侧的一个通式</h2>
+<p>只固定 k 个输入位，其中 w 个要求取 1，其余固定位要求取 0，未指定位不管。用自配允许、无免费常量的二输入与非门，单个这样的条件最少需要的深度为</p>
+<p><strong>D₊ = min(2⌈log₂(2k−w)⌉, 1+2⌈log₂ k⌉)</strong>，其中 1 ≤ k ≤ n。</p>
+<p>例如把 10000 改成 11000，只换一位，深度由 7 变成 6。公式描述单个模式，两种模式取并仍需另证。</p>
+</div><footer><span>04-language / Weixiang-Math · 0.1 原版 README、examples、验收记录 · 研究 22 的联合层</span><b>13</b></footer></section><section class="sheet " id="p14"><div class="run"><b>唯向　/　研究纪事</b><span>试写　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 14—15 轮</div><h1>写对了，为什么还要拒绝</h1><blockquote>
+<p>我有个想法，让AI使用这门语言去编程，将实际问题汇总再研究。</p>
+</blockquote>
+<p>最早的七道题包括提醒、音源选择、投票和分数比较。三组交了 21 份草稿，初次直接通过 9 份。一次修订后累计 14 份通过。余下 7 份逐行行为全对，6 份首错是父对不符，1 份是方向。另一组先写判定式再调用生成器，7 份程序通过全部 88 行。两组任务条件有差别。</p>
+<h2>一份被拒的草稿，反过来改进了选法</h2>
+<p>研究从草稿中提取最浅候选，组合成 192 套四输入策略。候选 112 只改三个父对。逐个计算 65,536 个功能时，218 个省门、其余持平。若只看这个总表，它好像处处都好。第 15 轮把两个功能放到同一个程序里再算。</p>
+<table>
+<thead>
+<tr>
+<th>四输入任务</th>
+<th style="text-align:right">原表门数</th>
+<th style="text-align:right">候选 112</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只算 A，编号 65263</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>只算 B，编号 61713</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>A 和 B 共享的门</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>一起交出 A 和 B</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">12</td>
+</tr>
+</tbody>
+</table>
+<p>原来算完 A 时已经顺便得到了 B。改完后，A 自己便宜了一门，却少共享两门。联合成本从 11 变成 12。</p>
+<h2>怎样保证任意一组输出都不变贵</h2>
+<p>记 D(t) 为算出 t 所需的非输入节点，包含 t。只按去重节点计成本，并允许任意节点被点名输出时，所有输出组都不增门，当且仅当每个新 D(t) 都包含于对应的旧集合。若引进一个新节点，只要把原集合的每项都指定为输出，就能看到额外成本。第 25 轮会再次用到这条判据。</p>
+</div><footer><span>04-language / Weixiang-Pilot、Weixiang-Theory · 06-later / Parallel-Audit</span><b>14</b></footer></section><section class="sheet " id="p15"><div class="run"><b>唯向　/　研究纪事</b><span>全图　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 16—17 轮</div><h1>整张图最简单时，答案唯一吗</h1><blockquote>
+<p>是不是可能有一个公式能表示所有点之间联系的总和复杂程度最小。</p>
+</blockquote>
+<p>对每个目标 t，若直接上游是 a 和 b，那么它的祖先集合是 {a,b} 与 a、b 两个祖先集合的并。它包括输入，不包括 t 自己。沿几条路遇见同一个祖先只算一次。把所有目标的祖先个数相加得到 <strong>C</strong>。只数各自直接父点的个数再相加得到 <strong>E</strong>，自配计一条。</p>
+<p>这两个分数有明确含义。它们并不直接标价程序运行时间。上一页衡量的是多个输出合算时共享的非输入门，口径又不同。</p>
+<h2>先问唯一性，再问代价</h2>
+<p>第 16 轮穷举二输入的 64 张逐点最浅表，最低 C 为 46。并列的两张表只在恒真点 15 的接法上不同，交换输入名可以互换。若起点和评分都对输入换名完全对称，编号或输入角色就成为打破平局的重要约定。</p>
+<p>第 17 轮逐个增加三输入的直接边预算，求该预算下最低的 C。多留几条直连，可能让许多目标少依赖不同的中间结果。</p>
+<table>
+<thead>
+<tr>
+<th>允许的直接边上限</th>
+<th style="text-align:right">最低 C</th>
+<th>增加下一条边的作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>422 及以下</td>
+<td style="text-align:right">无可行表</td>
+<td>423 才首次可行</td>
+</tr>
+<tr>
+<td>423</td>
+<td style="text-align:right">1,880</td>
+<td>到 426 前每条少 3</td>
+</tr>
+<tr>
+<td>426</td>
+<td style="text-align:right">1,871</td>
+<td>到 432 前每条少 2</td>
+</tr>
+<tr>
+<td>432</td>
+<td style="text-align:right">1,859</td>
+<td>到 435 前每条少 1</td>
+</tr>
+<tr>
+<td>435 及以上</td>
+<td style="text-align:right">1,856</td>
+<td>继续放宽不再降低 C</td>
+</tr>
+</tbody>
+</table>
+<p>所以先压 C，再在并列方案中压 E，得到 (1856,435)。这给出了评价一整张表的方法。直接采用这两个分数，还选不出唯一一张表。</p>
+</div><footer><span>04-language / Weixiang-Relations、Weixiang-Global · 06-later / Parallel-Audit</span><b>15</b></footer></section><section class="sheet " id="p16"><div class="run"><b>唯向　/　研究纪事</b><span>重扫　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 18—20 轮</div><h1>重合的数字，能说明同一条规律吗</h1><blockquote>
+<p>把所有的巧合都汇总起来，再用MCP去让其它模型检测语言</p>
+</blockquote>
+<p>第 18 轮把共同性落实成逐点名单。第 19 轮把问题整理成六条研究线、38 道题。第 20 轮用十路本地 CLI 复查数学，由 Kimi 和 Gemini 氖实际试写。十路来自同一模型的不同会话。其中一次把上游集合当搭档集合，修正后重跑才入表。</p>
+<h2>两种立方体坐标别混在一起</h2>
+<p>早期三轴是搭档数、目标数和必经目标数。后来的 X、B、K 另有含义。P(t) 是可与 t 配对的搭档名单，Q(t) 是能最浅生成 t 的父对清单。X 数 P 的成员，B 数 Q 中的父对。对每个父对，数两端的共同搭档，把这些数相加就是 K。</p>
+<table>
+<thead>
+<tr>
+<th>输入数</th>
+<th style="text-align:right">按输入换名分出的派生类</th>
+<th style="text-align:right">X、B、K 三项合计分出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align:right">79</td>
+<td style="text-align:right">79</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align:right">3,983</td>
+<td style="text-align:right">3,983</td>
+</tr>
+</tbody>
+</table>
+<p>二输入的 0 和 8 同为 (0,1,4)，深度却分别为 3 和 2。三输入里的 114 也出现了三次，分别数不同搭档名单、有必经上游的点，以及这些点内部的非空名单严格包含对。换规模后不再一致。</p>
+<h2>另外一组 52、55、59</h2>
+<p>三输入最优表的 604 项可用接法分布在 253 个目标上，145 个固定、108 个可变。23、105、232、255 这四个点的选择不改变 C、E，选择数相乘为 324。余下 104 个点还存在成本联系。</p>
+<p>0 号表保留旧备选能独立放开 52 处，重选备选后为 55。25 号表有 60 个位置各自可改，能任意组合的最多 59。这里在最大化自由度，和早期要最小化的四输入峰值是两件事。</p>
+</div><footer><span>04-language / Weixiang-Overlap、Weixiang-Agenda、Weixiang-Rescan</span><b>16</b></footer></section><section class="sheet " id="p17"><div class="run"><b>唯向　/　研究纪事</b><span>论文　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 21 轮</div><h1>三个开关，八种组合，两个例外</h1><blockquote>
+<p>先写个论文吧。是你写还是怎么办？</p>
+</blockquote>
+<p>第一篇七页研究稿题为《成对约束能否刻画最优与非门规则表？》。它选了一个足够窄的问题。假定希望保留所有同成本的最优表，只给原始位置列单点规则和两两限制，能否筛得恰到好处？三处改接已经足以说明困难。</p>
+<h2>只看 79、115、188 三个位置</h2>
+<p>其余 250 行固定。每个位置有两个备选，分别记作 0 和 1。令 a、b、c 依次记录 79、115、188 的选择。三处无论怎样改，直接边总数都是 435。差别只在最后一处能否复用两条分支共享的一个祖先。</p>
+<div class="figure"><div class="states"><div class="ok"><b>000</b><span>C = 1856　达标</span></div><div class="ok"><b>001</b><span>C = 1856　达标</span></div><div class="ok"><b>010</b><span>C = 1856　达标</span></div><div class="fail"><b>011</b><span>C = 1857　多 1</span></div><div class="ok"><b>100</b><span>C = 1856　达标</span></div><div class="fail"><b>101</b><span>C = 1857　多 1</span></div><div class="ok"><b>110</b><span>C = 1856　达标</span></div><div class="ok"><b>111</b><span>C = 1856　达标</span></div></div><small>按 a、b、c 的次序读码。橙色表示超出一项依赖。八个组合使用同一套其余定义。</small></div>
+<p><strong>C = 1856 + c × (a + b − 2ab)</strong>。若 c 为 0，a、b 可自由选择。若 c 为 1，必须有 a = b。否则 188 会多依赖一个祖先。受影响的是整个组合，单看任意两个开关，00、01、10、11 都在达标表里出现过。</p>
+<h2>两种检查，恰好会犯相反的错</h2>
+<p><strong>全局投影会误放。</strong> 对 011 而言，前两位可由 010 作证，首尾可由 001 作证，后两位可由 111 作证。三份证据拼到一起却超标。</p>
+<p><strong>基准禁配会误拒。</strong> 从 000 出发，单改都行。一起改后两位得到 011，若把这对永久列为禁止，就会错过三处都改、恢复达标的 111。这正是当初只研究一张表时容易漏掉的情况。</p>
+</div><footer><span>05-paper / Weixiang-Paper-v0.1 · tables / base.csv、rescues.json</span><b>17</b></footer></section><section class="sheet " id="p18"><div class="run"><b>唯向　/　研究纪事</b><span>核验　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　审稿与交接</div><h1>19 张例外表，究竟有几种机制</h1><p>初稿来自一次扩大样本的复核。最早的 26 张表是为覆盖已见接法而保留的，每张都通过各自局部的成对禁配检查。对这批表做 3,367 次合法单改，保留输入名字，按整表去重得到 3,347 张一步邻表，其中 7 张也在原组。</p>
+<table>
+<thead>
+<tr>
+<th>基准范围</th>
+<th style="text-align:right">完全吻合</th>
+<th style="text-align:right">误拒好组合</th>
+<th style="text-align:right">误放坏组合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最初 26 张</td>
+<td style="text-align:right">26</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>3,347 张一步邻表</td>
+<td style="text-align:right">3,328</td>
+<td style="text-align:right">19</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table>
+<p>其中 18 组涉及 79、115、188，另 1 组涉及 59、93、230。独立审稿发现，允许输入换名、交换前两行并同时翻转前两位的选项编码后，局部只剩一种机制。19 张完整表仍彼此不同。这个抽样方式也不能估计现实程序的出错概率。</p>
+<h2>三个时间点的结论要分开</h2>
+<ol>
+<li><strong>初稿。</strong> 八张表即可检验固定成本层的反例。把它称为最优表的结论，还要靠全局下界。原稿随附求解编码与日志。</li>
+<li><strong>项目内独立复核。</strong> 另一会话从原始规则重新编码，补充下界与候选覆盖的可检查证明记录。报告建议修订后再送审，并要求分清两类错误。它没有认定学术首创性。</li>
+<li><strong>第 22 轮。</strong> 接着追问最多需要同时看几个位置。这项结果晚于原稿与审稿报告，见下一页。</li>
+</ol>
+<h2>贡献说明</h2>
+<p>Z.EW 提出原始构想和研究方向。ChatGPT 参与建模、推导、执笔和复核。Codex CLI 会话编写检查程序、构造和复查表。Kimi 与 Gemini 氖参加评议和试写。贡献说明版列出五方分工。项目内审查不能替代外部同行评议，未据此声称已发表。</p>
+</div><footer><span>05-paper / 独立审稿与贡献说明版 · 06-later / Review-README · 07-tracks / History</span><b>18</b></footer></section><section class="sheet " id="p19"><div class="run"><b>唯向　/　研究纪事</b><span>续研　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 22 轮</div><h1>两处不够，三处够不够</h1><p><strong>在这批三输入问题的 604 项候选范围内，恰好需要看到三个位置。</strong> 这回答了第一篇稿子当时还不能回答的问题。它同时给出下限和可以实际使用的上限。</p>
+<h2>三个位置，与三个输入是不同的数</h2>
+<p>每个位置的选项是一对直接父点。一条二元禁配禁止两个具体选项同时出现，一条三元禁配看三个位置。依然使用二输入与非门。限制留在原始位置上，不增设能编码整组选择的辅助变量。</p>
+<table>
+<thead>
+<tr>
+<th>检查对象</th>
+<th>有限计算结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>禁止模式</td>
+<td>1,713 条二元与 159 条三元足够</td>
+</tr>
+<tr>
+<td>带输入名的达标表</td>
+<td>12,435,566,174,516,456,471,248,733,705,601,024</td>
+</tr>
+<tr>
+<td>允许三个输入整体换名后的类</td>
+<td>2,072,594,362,419,409,411,874,788,950,933,504</td>
+</tr>
+</tbody>
+</table>
+<p>两种整数算法的计数一致，独立 SAT 编码另有证明回放。四个看似需要一起检查四处的候选，可借 191 号的选择消解。<strong>最大检查元数最小为三，不等于 1,872 条限制已经最少。</strong> 从 3,269 项到 604 项的排除证据另查审稿材料。</p>
+<h2>同一轮还补了三个缺口</h2>
+<ul>
+<li><strong>共同性。</strong> 五输入恰有两行输出为真的 496 个功能分成 28 个换名类。K 单独分开 28 类，同类内部一致。它还没有覆盖整个五输入空间。</li>
+<li><strong>加法。</strong> 独立的具名联合输出层把和位、进位放到一次计划。分开用 18 门，合算 17 门，119 号只执行一次，八行全过。0.1 仍是单输出。</li>
+<li><strong>维护试验。</strong> 变更后手写与非门 12/18 通过，条件生成与普通表达式各 9/9。294 行应保持的输出都未退化。还看不出相对普通表达式的维护优势。</li>
+</ul>
+</div><footer><span>06-later / Weixiang-Research22、R22-bounds-README、R22-check3-README</span><b>19</b></footer></section><section class="sheet " id="p20"><div class="run"><b>唯向　/　研究纪事</b><span>构造　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 23 轮</div><h1>能接下一步，还能走到终点吗</h1><blockquote>
+<p>一个功能只能以一种方式实现。一个单位只能存在于固定位置</p>
+</blockquote>
+<p>第 23 轮把最早的要求改写成编辑器可以核对的问题。给定已经摆好的节点、用户填写的输出要求和剩余门数，下一步菜单里的每个动作，是否都至少存在一种完成方式？</p>
+<div class="figure"><div class="meter"><span style="background:#b45135;width:64.09086802618287%">390,182</span><span style="background:#137369;width:35.90913197381713%">218,613</span></div><div class="key"><span><b style="background:#b45135"></b>会走进死路</span><span><b style="background:#137369"></b>仍可补全</span></div><small>608,795 次局部允许的下一步中，约 64.1% 会耗掉完成任务所需的可能性。</small></div>
+<p>在二输入、有限门数、允许部分真值行未知的指定试题里，逐一查了 6,831,159 组规格、预算和前缀。用完整补全反查下一步，未发现漏选或错放。上图分母只取仍有解且有余量的前缀，按规格重复累计，不能当成用户写错程序的概率。搜索超出编辑器设定的范围时应报告未决。</p>
+<h2>从布尔值走回加法与积分</h2>
+<p>两台仪器都用秒，各自记录了从第 0 秒到第 3 秒的速度。若第二台晚开两秒，两条曲线只有第 2 至 3 秒重叠。单写“时间、秒、0 到 3”无法表达这层差异。于是端口还要说明原点或提供显式换算。扩展测试的 1,600 组里，忽略原点会误放 278 组、误拒 58 组。显式换算到同一时间轴后，这两类错误都消失。</p>
+<h2>同一个数值也未必可替换</h2>
+<p>将 (x²−1)/(x−1) 化为 x+1 会抹掉 x=1 处的除零。若后面能捕获该错误，原式可能走恢复分支，化简式却直接返回 2。在 630 个上下文里，忽略定义域造成 50 处差异。有限解释器因此比较返回值、错误、状态、日志和剩余预算五项。</p>
+<p>这一轮也试了受信内核下的新能力登记，旧调用有回放，负例有拒绝。任意新内核与任意副作用的接入仍未解决。</p>
+</div><footer><span>06-later / Weixiang-Research23、R23-editor-README · 38 题中的 Q04、05、27、29、36</span><b>20</b></footer></section><section class="sheet " id="p21"><div class="run"><b>唯向　/　研究纪事</b><span>扩容　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 24 轮</div><h1>今天完全一样，明天还能合并吗</h1><p>库存操作规定整组成功才提交，失败就回滚。现在比较连续扣四次和连续扣五次，每次扣相同数量。把两组的权限和费用也调成相同。库存上限为三时，正数请求都会失败，扣零都能成功。按这个世界里所有能看到的结果，二者确实等价。</p>
+<h2>只把库存上限从三提高到四</h2>
+<table>
+<thead>
+<tr>
+<th>初始库存 4，每次扣 1</th>
+<th>四次扣减</th>
+<th>五次扣减</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>执行结果</td>
+<td>四步全部成功</td>
+<td>第五步失败</td>
+</tr>
+<tr>
+<td>最终库存</td>
+<td>0</td>
+<td>回滚到 4</td>
+</tr>
+</tbody>
+</table>
+<p>容量三时，9,840 种操作串按实验观察分成 310 类。扩到四后，沿用旧代表会让 2,548 种原始串出错。把具体输入也计入，246,000 组中有 2,825 组差异。这是两种分母。保存扩容行为的方案在同一测试中没有差异。</p>
+<h2>哪些可以复用，哪些必须重做</h2>
+<ul>
+<li><strong>缓存。</strong> 纯计算结果可以复用。角色、预算和费用每次重新核对。店员扣零件成功，查看员对同一库存请求扣零件，仍不得沿用店员的许可。两种设置各核对 41,128 条串行序列。</li>
+<li><strong>迁移。</strong> 候选 112 只改三处父对，却影响 268 份源码。50 份门数不变也得改写。保留角色、原文、版本和规则摘要后，双向迁移和回迁共核对 25,728 行，行为一致。</li>
+<li><strong>组合。</strong> 两位加法、计数和扣减通过 36 组单步及 132 组连续两步。故意把第二次扣减接回初始库存，64 例里有 24 例出错。单看两步的成功标志会漏掉它们。</li>
+</ul>
+<p>实验里的库存服务 v1、v2 与唯向编译器的版本分别计数。这里检验的是有限串行模型，尚未验证生产服务的并发与授权环境。</p>
+</div><footer><span>06-later / Weixiang-Research24、R24-registry-README、R24-migration-README</span><b>21</b></footer></section><section class="sheet " id="p22"><div class="run"><b>唯向　/　研究纪事</b><span>转译　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 25 轮</div><h1>四种语言，可以落到同一张图吗</h1><p>保留 0.1 原版后，新对话提出一次回到主线的试验。程序员能否继续用自己熟悉的写法，由唯向负责把同一行为归到统一实现？实验选择 Python、JavaScript、C# 和 SQLite SQL 中可逐行求值的纯布尔子集。</p>
+<h2>同一个二选一</h2>
+<p>选择位 sel 为真时取左值，否则取右值。把三个角色依次绑定到 x、y、z，四种写法得到同一份规范源码，功能编号 216。</p>
+<pre><code class="language-text">inputs x y z
+let g1 = nand(x, y)
+let g2 = nand(x, x)
+let g3 = nand(g2, z)
+let g4 = nand(g1, g3)
+emit g4
+</code></pre>
+<p>交换两个分支的含义，编号变成 228，八行里四行改变。仅调换形参的声明顺序，仍照位置硬读会得到 202，按角色重新对齐则恢复 216。参数名可以变，哪个输入代表选择位必须有记录。</p>
+<h2>两套试验不能混成一个百分比</h2>
+<table>
+<thead>
+<tr>
+<th>怎么测</th>
+<th>结果</th>
+<th>能说明什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四路 CLI 手写 NAND</td>
+<td>32 份行为正确，4 份直接通过</td>
+<td>其余 28 份首错都是方向</td>
+</tr>
+<tr>
+<td>只重排父点顺序</td>
+<td>累计 12/32 通过</td>
+<td>还剩 17 份父对不符、3 份绕路</td>
+</tr>
+<tr>
+<td>按提交编号合成</td>
+<td>32/32 通过</td>
+<td>试题内能自动补全规范接法</td>
+</tr>
+<tr>
+<td>独立程序化转译</td>
+<td>1,088 份、8,968 行一致</td>
+<td>16 项选定功能加全部 256 个三输入功能，各用四种源语言</td>
+</tr>
+</tbody>
+</table>
+<p>四种语言的输入限一至五个布尔量，单输出，无副作用。没有覆盖任意 SQL、JavaScript 或 C# 程序，也没有在本轮测开发工时。</p>
+</div><footer><span>06-later / Weixiang-Research25、R25-START · 四语种纯布尔子集</span><b>22</b></footer></section><section class="sheet  dense" id="p23"><div class="run"><b>唯向　/　研究纪事</b><span>重逢　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　第 25 轮与补遗</div><h1>最初那个 B，后来还在吗</h1><blockquote>
+<p>那么应该说 AC是 AB的一次扩展。</p>
+</blockquote>
+<p>这一次把原来的三点换成一道具体计算。先求 F = a 与 b，再求 H = F 或 c。F 的编号是 136，H 的编号是 248。若 F 必须实实在在传给下一门，能否同时保持 H 最浅？</p>
+<div class="figure"><svg viewBox="0 0 648 164" role="img" aria-label="两种计算路线。整体最浅图算出 F 的反值，分段计算交出 F 的正值。"><defs><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6Z" fill="#537577"/></marker></defs><rect width="648" height="164" rx="3" fill="#edf3ef"/>
+<g fill="#163940" font-size="15" font-weight="bold"><text x="16" y="45">整体最浅</text><text x="16" y="122">保留中间值</text></g>
+<g fill="none" stroke="#537577" stroke-width="1.8" marker-end="url(#ar)"><path d="M165,25H209"/><path d="M165,58H209"/><path d="M342,25L399,40"/><path d="M342,58L399,43"/><path d="M165,116H209"/><path d="M342,116H399"/></g>
+<g fill="#fff" stroke="#b6cfc7"><rect x="212" y="9" width="130" height="31" rx="4"/><rect x="212" y="44" width="130" height="31" rx="4"/><rect x="212" y="95" width="130" height="42" rx="4"/></g>
+<g fill="#115e58"><rect x="402" y="20" width="93" height="42" rx="5"/><rect x="402" y="95" width="93" height="42" rx="5"/></g>
+<g fill="#164149" font-size="15" text-anchor="middle"><text x="144" y="30">a, b</text><text x="144" y="63">c</text><text x="144" y="121">a, b</text><text x="277" y="30">非 F</text><text x="277" y="65">非 c</text><text x="277" y="122" font-weight="bold" fill="#a64023">F = a 与 b</text><text x="448" y="47" fill="#fff">与非 → H</text><text x="448" y="121" fill="#fff">或 c → H</text><text x="566" y="46">3 门，2 层</text><text x="566" y="121">5 门，4 层</text></g></svg><small>两份实测实现。下路的“或”由与非门展开。分段方案显式交出 F，上路不产生 F 本身。</small></div>
+<p>F 自己最快要两层。H 可以在两层完成，办法是保存 F 的反值，和 c 的反值一起做与非。若坚持 F 的正值要进入下一门，H 至少需要三层。实测分段实现用了五门四层，这份例子没有证明四层就是最低值。</p>
+<h2>300 条链给出的答案</h2>
+<div class="figure"><div class="meter"><span style="background:#137369;width:21.666666666666668%">65</span><span style="background:#497090;width:35.333333333333336%">106</span><span style="background:#b45135;width:43.0%">129</span></div><div class="key"><span><b style="background:#137369"></b>原表已保留</span><span><b style="background:#497090"></b>换最浅图可保留</span><span><b style="background:#b45135"></b>逐点最浅时不可保留</span></div><small>数据取自 300 条组合逐行记录。每一条按能否保留内层 F 分类。</small></div>
+<p>三组分别有 65、106、129 条，合计 300 条组合、114 种最终功能。106 条各有自己的可行见证，不能断言共用一张表。129 条中，57 条由深度直接排除，另 72 条还需核对能否沿最浅接法到达。</p>
+<p>加上第 15 轮的另一条要求，答案又变了。若相对原表，任意一组输出都不许多用门，那么把缺失的 F 加回去就会扩大旧依赖集合。235 条原来没保留 F 的组合全部受限，能保住的上限仍是 65。这个条件并非所有任务都需要。</p>
+<p>原始问题因此有了三种可以分开核验的承诺。最后算得一样，原来的功能还能单独调用，原来的结果仍在这张图里。写语言时，作者应能说清自己要哪一种。</p>
+</div><footer><span>06-later / Weixiang-Research25、Weixiang-Parallel-Audit · tables / chains3.csv</span><b>23</b></footer></section><section class="sheet " id="p24"><div class="run"><b>唯向　/　研究纪事</b><span>交接　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>12.28　截至第 25 轮与三线补遗</div><h1>38 道题，谁在接着查</h1><blockquote>
+<p>那38个问题你给她了吗？</p>
+</blockquote>
+<p>第 19 轮原表把 38 项分成先做 5 项、随后 25 项、探索 8 项。第一次交接确实带了原表，但只把它放在历史材料里。后续会话逐项重查，保留了原题号和各轮状态。第 25 轮补证据，没有擅自把进展升格为结题。</p>
+<table>
+<thead>
+<tr>
+<th>检查时点</th>
+<th style="text-align:right">已解决</th>
+<th style="text-align:right">部分解决</th>
+<th style="text-align:right">尚未解决</th>
+<th style="text-align:right">强命题被证伪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 22 轮</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>第 23 轮</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>第 24 轮及第 25 轮补充</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">23</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>仍未解决的三道原题</strong>是哪些能力必须原生提供（Q03）、规则能否给出唯一化简结果（Q06）、立方体能否预测未见的空位（Q09）。被证伪的三项分别是跨基准复用原 34 对禁配、小步遍历所有最优表、用全图 C 代表任意实际负载。附录逐项说明证伪到什么程度。</p>
+<h2>新任务的分工</h2>
+<ul>
+<li><strong>A 理论，19 题。</strong> 先检验 114 组目标的保留条件，以及仅凭属性能否推导连线。区分每个目标各有一个见证和存在一张表能全部兼顾。</li>
+<li><strong>B 语言，12 题。</strong> 在实验副本登记一项新原生能力和一项组合能力，让编译器能解释保留、拒绝或分段执行，并记录可回放的角色与版本。</li>
+<li><strong>C 应用和独立复核，7 题。</strong> 同题比较普通写法与转译，跟踪需求变更、返工时间、失守的旧行为和实际负载。保留论文核验责任。</li>
+</ul>
+<p>第 23 轮连续三次改需求的 100 个题次中，行为全对，直接通过 93 个。没人类作者对照，各种入口的净用时也未分离。Q27 仍需新的对照试验。</p>
+<p>这是新三包中的字母顺序。更早交接的 A、B 含义相反。第 26 轮目前按任务书记录，不预报结果。</p>
+</div><footer><span>07-tracks / A、B、C、History · 06-later / Weixiang-Parallel-Audit · tables / Agenda38.csv</span><b>24</b></footer></section><section class="sheet " id="p25"><div class="run"><b>唯向　/　研究纪事</b><span>判断　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>结语　回到最初的设想</div><h1>哪些愿望已经落地</h1><p><strong>现在可以展示一个具体的“一个萝卜一个坑”。</strong> 只要固定输入角色、行为范围和规则版本，实验语言可以把同一个布尔行为交给同一张规范依赖图。即使作者用四种不同的源语言写出逻辑，受限测试中也可以落到相同的规范文本。</p>
+<h2>哪些问题已经有可运行的回答</h2>
+<table>
+<thead>
+<tr>
+<th>最初的要求</th>
+<th>现在能演示的部分</th>
+<th>还不能承诺的部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定位置</td>
+<td>输入数和真值表编号确定有限功能身份</td>
+<td>跨状态、异常、资源与未来版本的通用身份</td>
+</tr>
+<tr>
+<td>限定连接</td>
+<td>0.1 检查定义、方向和深度</td>
+<td>由少数固有性质推出所有合法连接</td>
+</tr>
+<tr>
+<td>不能绕路</td>
+<td>原版保持逐点最浅，有限编辑器能提前排除死路</td>
+<td>同时保留任意旧节点、最低开销和最短深度</td>
+</tr>
+<tr>
+<td>允许新增</td>
+<td>受信内核登记原生点和组合点，旧调用可回放</td>
+<td>任意新原语自报属性就能安全接入</td>
+</tr>
+<tr>
+<td>少留难改的代码</td>
+<td>能分开测逻辑错误、接法错误和变更回归</td>
+<td>在真实项目中比普通语言更省工或更易维护</td>
+</tr>
+</tbody>
+</table>
+<h2>最值得下一轮回答的一句话</h2>
+<p>如果作者明确说“我以后还要用 B”，编译器能否在构造 AC 之前告诉他，原表能不能做到，换表要改变什么，分段计算要多花什么，以及以后改需求时哪些承诺仍有效？</p>
+<p>这个问题把最早的路径图、后来的共享成本、编辑器禁选和跨语言转译连在了一起。验证它时，最有说服力的结果会是同一批新任务的可复现对照，包括没成功的程序、第一次出错的输入、改了几次，以及实际花了多久。</p>
+<p>下一页开始保留两个容易在长对话里丢失的清单。31 项是研究起点，38 题是追踪问题的议程。它们都不等于已经内置的语言指令。</p>
+</div><footer><span>对照第 13、15、21—25 轮及三线补遗 · 下列判断限于归档材料</span><b>25</b></footer></section><section class="sheet compact caps" id="p26"><div class="run"><b>唯向　/　研究纪事</b><span>候选　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 A　/　31 项候选能力　·　1 / 3</div><h1>计算与比较</h1><p>这一清单来自三份交接包的候选登记表。原始口述未完整保存，第 9 项“有／与”仍待核字。各项都要指定语义，再问能否通过其他能力构造。</p>
+<table>
+<thead>
+<tr>
+<th>编号与候选</th>
+<th>要先说明什么</th>
+<th>拿掉之后怎样检验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01　加法</td>
+<td>整数还是固定宽度？溢出时的结果是否可见？</td>
+<td>用异或、进位与组合构造两位加法，再单测溢出。</td>
+</tr>
+<tr>
+<td>02　乘法</td>
+<td>允许多次加法、循环或位移吗？</td>
+<td>有界无符号乘法分别按步数、位宽计价。</td>
+</tr>
+<tr>
+<td>03　除法</td>
+<td>除零怎样失败，负数怎样取整？</td>
+<td>对照重复扣减与原运算，分别测商、余数和异常。</td>
+</tr>
+<tr>
+<td>04　取余</td>
+<td>与取整规则是否一致？</td>
+<td>固定除法语义，再核验 x−商×y，单列零除与最小整数。</td>
+</tr>
+<tr>
+<td>05　取反数</td>
+<td>数值的相反数与逻辑非如何区分？</td>
+<td>固定零元、减法和位宽后，检查最小负数。</td>
+</tr>
+<tr>
+<td>06　相等</td>
+<td>按值还是按可观测行为比较？</td>
+<td>给出相同值、不同对象以及相同值、不同失败方式的样例。</td>
+</tr>
+<tr>
+<td>07　小于</td>
+<td>有序域是否全序？</td>
+<td>只留等值和结构，找保持结构却反转次序的置换。</td>
+</tr>
+<tr>
+<td>08　同一性</td>
+<td>两个值相等的对象是否共享同一位置？</td>
+<td>别名与独立副本分别做一次更新，检查观察差异。</td>
+</tr>
+<tr>
+<td>09　与（待核原字）</td>
+<td>早期线索存在字词冲突，暂按 And 检验。</td>
+<td>先区分纯布尔与短路语义。只在纯域用 NAND 自配再取反。</td>
+</tr>
+<tr>
+<td>10　非</td>
+<td>真假之外是否存在未知或异常？</td>
+<td>先用 NAND 自配，再考察三值输入。</td>
+</tr>
+</tbody>
+</table>
+</div><footer><span>原始整理表见 tables / Candidates31.csv　｜　问题 Q03</span><b>26</b></footer></section><section class="sheet compact caps" id="p27"><div class="run"><b>唯向　/　研究纪事</b><span>候选　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 A　/　31 项候选能力　·　2 / 3</div><h1>组合、调用与对象</h1><p>右栏是建议的撤除试验。列在这里表示它值得单独考察，并不表示原版已经内置或已经证明它不能再分。</p>
+<table>
+<thead>
+<tr>
+<th>编号与候选</th>
+<th>要先说明什么</th>
+<th>拿掉之后怎样检验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11　有序组合</td>
+<td>交换两个分量是否可区分？</td>
+<td>要求能分别取回每个分量，测试重复元素与异类型。</td>
+</tr>
+<tr>
+<td>12　序列</td>
+<td>长度有无上界，是否允许空序列？</td>
+<td>先对固定长度元组构造，再指出可变长时增加的能力。</td>
+</tr>
+<tr>
+<td>13　变体</td>
+<td>相同载荷、不同标签能否区分？</td>
+<td>显式标签与载荷组合，检查无效标签的行为。</td>
+</tr>
+<tr>
+<td>14　索引</td>
+<td>越界与负索引如何定义？</td>
+<td>固定长度先用选择器，越界与空序列分测。</td>
+</tr>
+<tr>
+<td>15　条件选择</td>
+<td>是否只执行被选分支？</td>
+<td>先合成布尔选择器，再放入未选分支会失败的反例。</td>
+</tr>
+<tr>
+<td>16　条件循环</td>
+<td>次数上限、终止与资源耗尽是否可见？</td>
+<td>先做定界展开，不能以有限域成功推出一般循环可消去。</td>
+</tr>
+<tr>
+<td>17　调用</td>
+<td>能否内联，递归与副作用如何处理？</td>
+<td>先内联无递归纯函数，再比较共享调用次数与日志。</td>
+</tr>
+<tr>
+<td>18　类型转换</td>
+<td>是否允许精度损失、默认升格？</td>
+<td>标量到常值函数、单位换算各给显式与隐式对照。</td>
+</tr>
+<tr>
+<td>19　创建</td>
+<td>新对象是否获得可观察的独立身份？</td>
+<td>连续创建两个等值对象并测别名。</td>
+</tr>
+<tr>
+<td>20　销毁</td>
+<td>失效是否能被外部操作观察？</td>
+<td>检查释放后读取和同地址再次分配。</td>
+</tr>
+</tbody>
+</table>
+</div><footer><span>原始整理表见 tables / Candidates31.csv　｜　问题 Q03</span><b>27</b></footer></section><section class="sheet compact caps" id="p28"><div class="run"><b>唯向　/　研究纪事</b><span>候选　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 A　/　31 项候选能力　·　3 / 3</div><h1>状态、时间与异常</h1><p>右栏是建议的撤除试验。列在这里表示它值得单独考察，并不表示原版已经内置或已经证明它不能再分。</p>
+<table>
+<thead>
+<tr>
+<th>编号与候选</th>
+<th>要先说明什么</th>
+<th>拿掉之后怎样检验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21　状态获取</td>
+<td>可否显式传入旧状态？</td>
+<td>同一程序读两次，中间加入更新，检查读到的状态。</td>
+</tr>
+<tr>
+<td>22　状态更新</td>
+<td>失败是否提交部分更新？</td>
+<td>新旧状态显式传递，增加两步拒绝和回滚。</td>
+</tr>
+<tr>
+<td>23　输入</td>
+<td>输入是否建模为已给定的数据流？</td>
+<td>固定输入带可回放。外部未知输入保留为假设。</td>
+</tr>
+<tr>
+<td>24　输出</td>
+<td>输出的次序、重复次数与内容如何计入？</td>
+<td>返回值相同而输出顺序不同，检查后续可见性。</td>
+</tr>
+<tr>
+<td>25　时间</td>
+<td>允许读取真实时钟还是只给逻辑时间？</td>
+<td>同一输入分别重放固定时钟和变化时钟。</td>
+</tr>
+<tr>
+<td>26　随机性</td>
+<td>是否提供种子、独立熵或分布语义？</td>
+<td>显式固定种子可复验，不据此宣称得到独立随机源。</td>
+</tr>
+<tr>
+<td>27　任务创建</td>
+<td>任务身份及调度是否可观测？</td>
+<td>先给有限交错与顺序模拟的等价条件。</td>
+</tr>
+<tr>
+<td>28　等待</td>
+<td>超时与失败如何暴露？</td>
+<td>已完成、未完成及超时三种路径分开记录。</td>
+</tr>
+<tr>
+<td>29　同步</td>
+<td>顺序保证、互斥和原子性各指什么？</td>
+<td>列出允许轨迹，比较引入同步前后可见集合。</td>
+</tr>
+<tr>
+<td>30　异常产生</td>
+<td>异常携带什么信息，何时终止？</td>
+<td>与显式错误值比较，保留后续执行和费用。</td>
+</tr>
+<tr>
+<td>31　异常处理</td>
+<td>恢复是否改变状态、日志或预算？</td>
+<td>用约分与除零样例区分值相同但恢复路径不同的程序。</td>
+</tr>
+</tbody>
+</table>
+</div><footer><span>原始整理表见 tables / Candidates31.csv　｜　问题 Q03</span><b>28</b></footer></section><section class="sheet compact" id="p29"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q01 — Q03</div><h1>语言到底保证什么</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q01" class="item"><h3><b>Q01</b> 一个坑究竟固定什么？</h3><div class="meta"><span class="s0">已解决 → 已解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 先做</span></div><p><b>依据</b>固定输入角色后，以输入数和真值表编号认功能，版本决定规范图。交换加法两端，和与进位仍为 6、8。等值双名共用 5 门。反序绑定非对称条件时编号从 2 变 4。改局部名仍可编译，只有 strict 要求字节一致。</p><p><b>补充</b>固定形参角色后，四种受限源语言能生成同一规范文本。另验 150 个端口排列。N3、N4 说明若要保留中间结果，还须存下不同的承诺。</p><p><b>验收</b>同一角色、输入数与版本应生成同一规范图。换序后按角色恢复，缺映射报歧义。</p></div><div id="Q02" class="item"><h3><b>Q02</b> “不能绕路”要禁止到哪一层？</h3><div class="meta"><span class="s0">已解决 → 已解决 → 已解决</span><span>A 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>严格禁止依赖汇流时，原二元模型最多覆盖 12/16。0.1 固定每点一对父点，允许分支汇流。实测 XOR 最浅 3 层、5 门，x 和 y 各有 2 条路径。半加器进位 2 层、2 门，各 1 条，两个输出合计 7 门。</p><p><b>补充</b>新问题 A1 涉及是否保留特定前置点。三输入 300 条组合里，原表保留 65，换逐点最浅表另可留 106，余下 129 不能在这些表中保留。</p><p><b>验收</b>保留二元 12/16 与 XOR 汇流反例。另开 A1，只改变必须保留的中间点，别混同唯一路径和唯一规则。</p></div><div id="Q03" class="item"><h3><b>Q03</b> 31 个候选基本能力中，哪些真要原生提供？</h3><div class="meta"><span class="s2">尚未解决 → 尚未解决 → 尚未解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>交接仍把 31 项列为候选。选 NAND 便于穷举，不能据此判定对象同一、值相等、可互换等通用能力能否互相定义。</p><p><b>验收</b>先固定允许的构造语言和观察项，分别撤掉同一性与相等。每项交合法构造、分离见证或未决。可互换单独建关系。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>29</b></footer></section><section class="sheet compact" id="p30"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q04 — Q06</div><h1>语言到底保证什么</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q04" class="item"><h3><b>Q04</b> 新能力能否自报连接范围而不破坏旧规则？</h3><div class="meta"><span class="s1">尚未解决 → 部分解决 → 部分解决</span><span>B 主责 · 首批</span><span>原定 随后</span></div><p><b>依据</b>新接入补货、原子双扣。1,344 项调用及恢复通过，41 例拒绝。9,840 种限定串联按权限、费用和行为分 310 类，43 类存在不同长度。见 registry。</p><p><b>补充</b>只保留最终真值会抹去局部名。N3、N4 同为 248，要保留的分别为 136 与 119。登记时需要说明观察范围。</p><p><b>验收</b>给一个新原生点及一个复合点走登记、拒绝、旧档恢复。不能只登记最终编号，两个 H=248 的中间点要求要分得开。</p></div><div id="Q05" class="item"><h3><b>Q05</b> 能否由性质推出连线，又不把名单偷藏在性质里？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 首批</span><span>原定 随后</span></div><p><b>依据</b>扣补串联可由前缀最低点、最高点、净位移、权限和总费精确判定。容量 3 下压缩的信息扩到 4 会失效。见 registry/capacity.py。此前时钟原点结论保留。</p><p><b>补充</b>129 条不可能保留中，57 条由深度直接排除，另 72 条需检查父对可达性。深度条件本身还不够。</p><p><b>验收</b>先限定允许读的属性与信息量，按整族留出。提交误放、误拒和最小不可区分对，禁止隐含邻接表。</p></div><div id="Q06" class="item"><h3><b>Q06</b> 规则能否给出唯一化简结果？</h3><div class="meta"><span class="s2">尚未解决 → 尚未解决 → 尚未解决</span><span>A 主责 · 备选</span><span>原定 探索</span></div><p><b>依据</b>固定表给定生成结果。尚无面向用户自定义等式的终止性、不同次序是否收敛或证明代价结论。</p><p><b>验收</b>从两条可重叠的化简规则开始，枚举短式所有次序，报告循环、不同终点或有边界的合流证明。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>30</b></footer></section><section class="sheet compact" id="p31"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q07 — Q10</div><h1>元素分类与共同搭档</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q07" class="item"><h3><b>Q07</b> 共同性 K 到底识别了什么？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 接续</span><span>原定 先做</span></div><p><b>依据</b>X、B、K 合用分开三输入 79 类和四输入 3,983 类。五输入单真行 32 点分 6 类，双真行 496 点分 28 类，K 单独在两批内都能分清。二输入 0、8 同为 (0,1,4)，通用身份假设已经失败。</p><p><b>验收</b>封存 K 的构造后再测五输入三真行。单列同类分裂、异类碰撞和成本，不能用训练样本给自身打分。</p></div><div id="Q08" class="item"><h3><b>Q08</b> 多出来的信息来自交集，还是来自数字取值范围？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>去掉自配贡献后，配上 X、B 仍能区分三、四元全部派生类。四元改用和或积分别仅分 3,979、3,980 类。三元打乱名单的 100 次对照平均分出 78.43 种，却破坏 60.75 类的内部一致性。</p><p><b>验收</b>做等取值数、等描述长度和保度随机对照，输出同一留出族的预测差值。</p></div><div id="Q09" class="item"><h3><b>Q09</b> 立方体能否预测空位？</h3><div class="meta"><span class="s2">尚未解决 → 尚未解决 → 尚未解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>旧坐标在三输入得到 45 组。后续工作核对已知对象的分类，未见连同泄露信息一起遮住整族后的预测结果。</p><p><b>验收</b>遮整族并清除反推入口，事先锁定预测对象、负例和基准。若坐标需要答案才可算，记录为泄漏。</p></div><div id="Q10" class="item"><h3><b>Q10</b> 同一类还要补多少端口信息？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>四输入约 97.43% 的族对受相对端口对齐影响。即便两个父点都属于投影族，N(x,x) 是非 x，N(x,y) 依赖两个输入。最少需要描述多少对应关系仍未知。</p><p><b>补充</b>具名输入和 150 次重排核验显示角色映射可恢复语义。最少需要几位仍未证明。</p><p><b>验收</b>固定一个换名类对，先给必须保留的端口对齐信息下界，再给实现该界的编码或差距。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>31</b></footer></section><section class="sheet compact" id="p32"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q11 — Q13</div><h1>元素分类与共同搭档</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q11" class="item"><h3><b>Q11</b> 名单包含何时能真正接手？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>名单包含不保证替换。搭档 107 与 57、121 分别得到 214、150。非空名单已有保持输出和深度的充要判据，要在原搭档能观察的各行等值，且替换后不得变深。</p><p><b>验收</b>逐项检验观察位、深度、允许父对。在新增常量或切版后输出第一个无法接手的搭档。</p></div><div id="Q12" class="item"><h3><b>Q12</b> 三人以上共享时，能否由交集直接推出共用实现？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>五元指定 105 点中，75 点无异点完整接手，30 点可分为 10 个三人组，须保留各自身份。187 点族和五个零行子域已有两替身交集检验，异深情况会影响结论。</p><p><b>验收</b>每个共享组分别给共用点、不能少用一个的证据、原功能独立调用的反例。</p></div><div id="Q13" class="item"><h3><b>Q13</b> 换掉运算或起点，规律还剩多少？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 探索</span></div><p><b>依据</b>变换 f*(x)=非 f(非 x) 给出 NAND 与 NOR 的对偶。三输入新增免费 0 时有 78 类却仅 77 个三项签名。加入 XOR 后 42、130 同深同签名。</p><p><b>验收</b>以 NAND/NOR 对偶为正对照，把免费 0 与新增 XOR 分开测，列首个签名碰撞或分裂。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>32</b></footer></section><section class="sheet compact" id="p33"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q14 — Q16</div><h1>最优接法与组合冲突</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q14" class="item"><h3><b>Q14</b> 34 对冲突能否跨基准复用？</h3><div class="meta"><span class="s3">已被证伪 → 已被证伪 → 已被证伪</span><span>A 主责 · 封存</span><span>原定 先做</span></div><p><b>依据</b>被推翻的是“34 对就足以跨基准判定”。在 604 项候选范围内，原 34 对逐对核验都仍然冲突，但 011、101 避开全部 34 对仍超标。原位置上不加辅助变量，最大约束元数恰需 3。1,713 条二元和 159 条三元足够。</p><p><b>验收</b>保留 011、101。只有更换候选域、约束语言或引入辅助变量才立新题。</p></div><div id="Q15" class="item"><h3><b>Q15</b> 必须成组才能改变的点有哪些？</h3><div class="meta"><span class="s0">已解决 → 已解决 → 已解决</span><span>A 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>固定 0 号表，逐个求得全部 108 个可变位置及 351 种非原选项的最小改法。59 个位置单改可行，5 个需要再改 1 处，44 个需要再改至少 2 处。39 和 114 最少各陪改 20 处。指定接法时最多需陪改 28 处。</p><p><b>验收</b>保留 108 个位置、351 个非原选项的距离及见证，改基准时另立编号。</p></div><div id="Q16" class="item"><h3><b>Q16</b> 所有最优表能否经小步改动彼此到达？</h3><div class="meta"><span class="s3">已被证伪 → 已被证伪 → 已被证伪</span><span>A 主责 · 封存</span><span>原定 随后</span></div><p><b>依据</b>被推翻的是“每步至多改一处或两处可以走遍所有最优表”。按 31 号位置是否自配分组，两侧都有达标表。跨组的一步至少改变 6 个位置，且有恰改 6 处的见证。即便每步放宽到 5 处也走不遍。</p><p><b>验收</b>31 号分组跨越至少改 6 处。可另问允许改 6 处时全体是否连通，须给路径或分割证书。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>33</b></footer></section><section class="sheet compact" id="p34"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q17 — Q20</div><h1>最优接法与组合冲突</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q17" class="item"><h3><b>Q17</b> 最多能独立选择多少位置？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>寻找至少 56 处的阶段目标已超额完成。25 号基准有 60 个可单改位置，能同时独立放开 59 个。第 22 轮得到整个候选域的达标表总数，独立选择问题仍只有跨基准下界 59。</p><p><b>验收</b>先问能否独立放开 60 处，给一组可行的双选备选集或可复核上界。</p></div><div id="Q18" class="item"><h3><b>Q18</b> 直接边和所有依赖之间为何有折点？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>三输入 E 从 423 到 435，最小 C 从 1,880 到 1,856。前 3 步各省 3，中 6 步各省 2，后 3 步各省 1。13 张见证已重算，指定样表前三步均不能单改达档，后九步可以。</p><p><b>验收</b>复核 13 个折点见证，再尝试推出斜率的局部结构。拟合与证明分栏。</p></div><div id="Q19" class="item"><h3><b>Q19</b> 有多少唯一性来自编号裁决？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>恒真点说明对称评分会留下平局。三输入达标表去掉整体输入名后，每类仍对应 6 张有名表。四元有 1,183 个目标无法保留局部对称性，压峰值至 52 还须额外放弃 24 个。</p><p><b>验收</b>将输入角色、历史冻结与编号裁决逐项消融，统计无法保持对称的目标和额外决策位。</p></div><div id="Q20" class="item"><h3><b>Q20</b> 全图总依赖能否代表实际工作量？</h3><div class="meta"><span class="s3">已被证伪 → 已被证伪 → 已被证伪</span><span>C 主责 · 封存</span><span>原定 探索</span></div><p><b>依据</b>被推翻的是“全表 C 越小，任意负载工作越少”。同一对输出 149、45，在三张等 E 的表中，全表 C、各调用一次的祖先和、同时计算的门数分别选出三张不同的表。只求 149 时也能反序。</p><p><b>验收</b>保留 149、45 三表对照。更换工作负载后，仍分别报全表成本、分算和联算成本。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>34</b></footer></section><section class="sheet compact" id="p35"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q21 — Q23</div><h1>扩展、预留与版本</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q21" class="item"><h3><b>Q21</b> 每个点需要不同搭档数，能提前算吗？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>增长实验已计入争用。五元前四层的 30 个关键点各必经 955 次，整组还需承担 480 次，最低峰值为 971。完整五元至少 10,482 属于不同范围。三元逐点最浅时峰值 15。</p><p><b>验收</b>事前封存逐点配额预测，给未见点的峰值误差、总误差及瓶颈召回。</p></div><div id="Q22" class="item"><h3><b>Q22</b> 怎样预留空位才能抵抗未来变化？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>B 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>原 870 个新目标在已知历史下追加 470 个名额，49 份指定历史共用方案需 474。增长实验又给出 H、W 两组的定向预留方案。未见在未参与设计的旧表上验收。</p><p><b>验收</b>同一预留规则对未见旧表复跑，报告首次超额、额外名额和承受变化范围。</p></div><div id="Q23" class="item"><h3><b>Q23</b> 旧定义变更与新点峰值如何交换？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>B 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>三至四输入的六处改动已有 4×64 个组合复核。固定新点峰值 52 的构造时，六处全改才把整表压到 52。冻结 F 时整表最低 54，新点从 55 降到 52 对应追加总量从 1,028 增至 1,037。</p><p><b>验收</b>固定旧定义冻结范围，按可改行数绘出新点与全表两条峰值曲线，保留失效见证。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>35</b></footer></section><section class="sheet compact" id="p36"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q24 — Q26</div><h1>扩展、预留与版本</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q24" class="item"><h3><b>Q24</b> 146 项能否压缩为可迁移的规律？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>B 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>146、70、48、43 是不同规则下复原指定表 A 的逐项指定数。改为生成另一张表时，四条偏好可做到零逐项指定，最后还用编号裁决。</p><p><b>验收</b>分开报告复原指定表、生成任意达标表的完整规则描述长度，跨历史冻结试验。</p></div><div id="Q25" class="item"><h3><b>Q25</b> 按需加入点会不会把后来的点堵死？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>B 主责 · 接续</span><span>原定 探索</span></div><p><b>依据</b>同一初始注册表试两种到达次序，五步 11131 与三步 222 互相占位。按限定全集选择最短代表后次序无关。未测任意容量分配。</p><p><b>验收</b>对同批注册请求跑正序、反序及刻意不利次序。比较逻辑身份、规范实现、地址与最小撤销数。</p></div><div id="Q26" class="item"><h3><b>Q26</b> 最浅深度的闭式公式能扩到哪些结构？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>A 主责 · 备选</span><span>原定 探索</span></div><p><b>依据</b>单个匹配条件及补函数已有一般深度公式。两个条件取并时，旧统计将 8746 和 12834 分在一起，实际深度为 5 和 4。补记共同要求为真的位数后，五元 639 组内未再混深。</p><p><b>验收</b>先保留 8746、12834，再为两模式并给可证上下界，在六元保留题上找反例。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>36</b></footer></section><section class="sheet compact" id="p37"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q27 — Q29</div><h1>语言原型与 AI 实测</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q27" class="item"><h3><b>Q27</b> AI 写唯向到底省不省返工？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>C 主责 · 首批</span><span>原定 先做</span></div><p><b>依据</b>两路 CLI、两题、两次变更共 12 稿。两套判卷全过。4 次变更最小非空白增删，声明式 106、普通式 344。无可靠分入口工时。见 study。</p><p><b>补充</b>四路 CLI 各写 8 个正例，32 份行为正确，直接通过 4 份。没有新的连续变更对照。程序化转译数据不能计作手写样本。</p><p><b>验收</b>同题同信息、按完整变更任务计分。独立测功能回归、中间点丢失、返修次数和时间，不用字数替代工时。</p></div><div id="Q28" class="item"><h3><b>Q28</b> 同一个半加器能否一次给出和位与进位？</h3><div class="meta"><span class="s0">已解决 → 已解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 先做</span></div><p><b>依据</b>实验接口一次输出具名和位、进位。半加器 4/4，5+2 共 7 门。全加器 8/8，12+6 共享 119 号门，每次实算 17 门。声明顺序、重复功能别名及与原单输出程序的逐行对照通过。</p><p><b>验收</b>半加器 4 行、全加器 8 行逐行核对，119 号在全加器中只执行一次。</p></div><div id="Q29" class="item"><h3><b>Q29</b> 能否让非法接法在编辑时就选不到？</h3><div class="meta"><span class="s0">部分解决 → 已解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>限定规格与预算，6,831,159 组核对通过。编辑菜单仅给能完成已知规格的下一步，见 editor。</p><p><b>验收</b>固定原预算与规格重验。新增保留点条件后要独立搜全补全路径，超出规模返回未决。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>37</b></footer></section><section class="sheet compact" id="p38"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q30 — Q33</div><h1>语言原型与 AI 实测</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q30" class="item"><h3><b>Q30</b> 让 AI 提交错误，能否反过来改好规则表？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>C 主责 · 接续</span><span>原定 随后</span></div><p><b>依据</b>候选 112 的三条替换让 218 个四输入功能省门，涉及 268 份旧写法。F、H、J 末门替换分别从 12、13、8 门降至 10、12、7，仍被原版拒绝。个别双输出反而多用一门。</p><p><b>补充</b>32 份中直接编译 4 份。对两端排序后共过 12 份，余下 17 份同深但父对不同、3 份绕路。按正确功能编号重新合成 32 份全过。</p><p><b>验收</b>将 CLI 失败分为语义、方向、父对、深度、格式。仅在留出任务与旧版迁移均通过时建议候选规则。</p></div><div id="Q31" class="item"><h3><b>Q31</b> 共享优化能够保住所有输出组合吗？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>C 主责 · 首批</span><span>原定 随后</span></div><p><b>依据</b>复核 65263 单项由 11 门减到 10 门，与 61713 联算由 11 门增至 12 门。见 migration。不能用此例否定逐点依赖包含的充分条件。</p><p><b>补充</b>四输入的 8,720 条组合只核对原表，其中 1,254 条出现 F。还要分开量化分段代价和共享收益。</p><p><b>验收</b>同一组输出对比单算、联算、扇出和延迟。报告最坏组合，保留 65263 与 61713 的退化。</p></div><div id="Q32" class="item"><h3><b>Q32</b> 从布尔门走向能复用的程序，第一步够小吗？</h3><div class="meta"><span class="s0">部分解决 → 部分解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>限定原题首步。两位加法、计数器、扣减全部 36 单步、132 个传状态两步、528 个独立请求对通过。宿主负责串联与提交。见 state。</p><p><b>验收</b>保留 36 单步、132 传状态两步、528 独立请求对。新语言原生状态另立题目。</p></div><div id="Q33" class="item"><h3><b>Q33</b> 旧版源码能否自动迁移且可回放？</h3><div class="meta"><span class="s0">尚未解决 → 尚未解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 探索</span></div><p><b>依据</b>限四输入与 0.1、112。受影响的 268 项双向迁移回迁共 25,728 行零差异，双方错版均拒绝 268 项。见 migration。</p><p><b>补充</b>从最终编号恢复不能区分 N3 和 N4 的中间要求。迁移试验需增加这对例子。</p><p><b>验收</b>复验 268 项双向迁移。新格式需另测中间功能丢失、缺版本、缺角色及旧档可恢复性。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>38</b></footer></section><section class="sheet compact" id="p39"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q34 — Q36</div><h1>走出布尔域与独立审查</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q34" class="item"><h3><b>Q34</b> 摘要能压到几位，代价是什么？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>C 主责 · 备选</span><span>原定 随后</span></div><p><b>依据</b>原题记录的三元、指定四搭档、零误放模型中，4 位摘要至少误拒 506 个合法请求中的 266 个。该界依赖可见信息，不能移用到允许查表的接口。</p><p><b>验收</b>相同请求分别测纯摘要、可查表、可拒绝三种成本，单列准备成本、内存、误放和误拒。</p></div><div id="Q35" class="item"><h3><b>Q35</b> 同一个结果在不同权限下能否共用？</h3><div class="meta"><span class="s0">尚未解决 → 尚未解决 → 已解决</span><span>C 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>限定串行库存模型。开关缓存各 41,128 序列、115,112 事件与无缓存规格相符。9 类故障均检出。见 access。</p><p><b>验收</b>保留串行角色和预算交叉测试，仅在新增可观测行为时扩展。暂不建设业务系统。</p></div><div id="Q36" class="item"><h3><b>Q36</b> 定义域和异常是否属于能力身份？</h3><div class="meta"><span class="s0">部分解决 → 已解决 → 已解决</span><span>B 主责 · 回归</span><span>原定 随后</span></div><p><b>依据</b>限定解释器中五字段足以保留后续行为。8,190 个端点通过，见 semantics。</p><p><b>补充</b>若允许观察中间功能，N3 和 N4 的承诺不同。旧题限定观察范围内的判断仍保留。</p><p><b>验收</b>先复验 8,190 个端点。加入显式输出后，用相同后续操作暴露差异，说明新观察范围。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>39</b></footer></section><section class="sheet compact" id="p40"><div class="run"><b>唯向　/　研究纪事</b><span>议程　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 B　/　Q37 — Q38</div><h1>走出布尔域与独立审查</h1><div class="sub">状态按第 22、23、24 轮排列。第 25 轮增补证据，未改判。A 理论　B 语言　C 应用与核验</div><div id="Q37" class="item"><h3><b>Q37</b> 能否将有限布尔结果迁移到别的可判定领域？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>B 主责 · 接续</span><span>原定 探索</span></div><p><b>依据</b>有界整数、进位溢出、失败回滚与扩容观察已有实例。3 扩到 4 后 2,548 种旧替换出错。保留前缀极值可跨容量。见 registry/capacity.json。</p><p><b>补充</b>Python、JavaScript、C#、SQLite 纯布尔子集转译共 1,088 份、8,968 行通过。跨语言相通仍不能推出跨类型或跨单位相通。</p><p><b>验收</b>用显式单位比例、时间原点和定义域缺口测试标量、函数与积分。列出转换规则和首个不合法点。</p></div><div id="Q38" class="item"><h3><b>Q38</b> 哪些结论已达到可发表的证据强度？</h3><div class="meta"><span class="s1">部分解决 → 部分解决 → 部分解决</span><span>C 主责 · 接续</span><span>原定 探索</span></div><p><b>依据</b>另存的审稿证据与原稿 base.csv、data.json 逐字节一致。本次回放 44 步证明，确认最优成本与 604 项覆盖，排除其余 2,665 项。第 22 轮另有候选域内三元充分性与计数。审稿报告已有文献对照，另有贡献署名版。</p><p><b>补充</b>第 25 轮的转译与组合实验证据未改变第 22 轮数学证明的适用范围。</p><p><b>验收</b>把原稿、后补下界和 604 域内三元证明按输入摘要串起。分别标示复验、外部评议和发表状态。</p></div></div><footer><span>资料包 / tables / Agenda38.csv　｜　原说明、历史证据、主责与复核人逐题保留</span><b>40</b></footer></section><section class="sheet " id="p41"><div class="run"><b>唯向　/　研究纪事</b><span>年表　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 C　/　12 月 25—26 日</div><h1>从对话到两条研究线</h1><blockquote>
+<p>数学体系后来也是重构过的呀，或者说打过补丁的</p>
+</blockquote>
+<p>12 月 25 日的起点可从对话还原。最初想讨论现有语言的问题，随后借 A、B、C 描述路径。关于 Claude 自创语言的提问属于寻找先例的线索，未把它当成唯向方案的出处。次日，四份报告把同一组想法拆成不同版本的假设。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>档案节点</th>
+<th>以后回看它的理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>04:15</td>
+<td>第一组可行性研究</td>
+<td>检查严格唯一、通用计算与等价判定能否并立</td>
+</tr>
+<tr>
+<td>11:25</td>
+<td>第一组补充报告</td>
+<td>回头检查原推理，区分路径唯一和不许绕路</td>
+</tr>
+<tr>
+<td>11:39</td>
+<td>第二组独立报告</td>
+<td>另建最小模型，测试表达能力与替代设计</td>
+</tr>
+<tr>
+<td>12:11</td>
+<td>第二组修订</td>
+<td>把点改为基础能力，区分原生扩展与复合扩展</td>
+</tr>
+<tr>
+<td>13:56</td>
+<td>Lab v0.2</td>
+<td>把身份、构造证明和连接许可分开</td>
+</tr>
+<tr>
+<td>18:21</td>
+<td>v0.2 评议包</td>
+<td>保存 Kimi、DeepSeek 等评议材料</td>
+</tr>
+<tr>
+<td>18:46</td>
+<td>Lab v0.3</td>
+<td>解析真实构造，正面检查严格单路径的代价</td>
+</tr>
+<tr>
+<td>20:37—21:23</td>
+<td>Lab v0.4</td>
+<td>三输入 253 条规则与摘要下界</td>
+</tr>
+<tr>
+<td>21:59</td>
+<td>两份任务书</td>
+<td>v0.5 研究可增长性，R1 研究排序与性质</td>
+</tr>
+<tr>
+<td>22:43—23:10</td>
+<td>验收与复审</td>
+<td>检查旧表、并列方案和争用同一搭档的反例</td>
+</tr>
+<tr>
+<td>23:31—23:40</td>
+<td>两份追加评议</td>
+<td>关注不同点的负担和输入换名后的稳定性</td>
+</tr>
+</tbody>
+</table>
+<p>当时有一次重要分工调整。Z.EW 希望先收到可转交的研究包，再由独立会话实现与复核。此后“任务书”“研究交付”“独立验收”要分开读，不能用计划书证明某项实验已经完成。</p>
+</div><footer><span>北京时间 · 分钟为留存文件的最后写入时间，不推定为发言或首次发现时间</span><b>41</b></footer></section><section class="sheet " id="p42"><div class="run"><b>唯向　/　研究纪事</b><span>年表　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 C　/　12 月 27 日</div><h1>从两份交卷到能力立方体</h1><blockquote>
+<p>我从来就没说过需要有一样的吧？有的功能它需要连接更多的点位，这不是很正常的事吗？</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>档案节点</th>
+<th>发生了什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:10—00:27</td>
+<td>v0.6 与 R2</td>
+<td>任务书和小包交接。保留输入自检，复用旧材料</td>
+</tr>
+<tr>
+<td>01:06</td>
+<td>联合验收</td>
+<td>分开逻辑编号、发布时间和本次生效父对</td>
+</tr>
+<tr>
+<td>01:35</td>
+<td>R3 与 v0.7</td>
+<td>分别尝试换目标表和改变默认选择规则</td>
+</tr>
+<tr>
+<td>15:14—15:32</td>
+<td>两轮验收</td>
+<td>保留旧表与换表的结果分列，出现零逐项指定原型</td>
+</tr>
+<tr>
+<td>16:43</td>
+<td>外部评议</td>
+<td>额外裁决从 32 项降到 12 项，同时改变原型 19 行</td>
+</tr>
+<tr>
+<td>16:59</td>
+<td>增长预试</td>
+<td>分别核对 49 张历史表和共同预留清单</td>
+</tr>
+<tr>
+<td>18:25—19:55</td>
+<td>第 01—05 轮</td>
+<td>扩齐四输入，检验 52、54、55 背后的冻结条件</td>
+</tr>
+<tr>
+<td>20:12—20:46</td>
+<td>第 06—08 轮</td>
+<td>从元素图册到立方体，再检查等距名次排列</td>
+</tr>
+<tr>
+<td>21:03</td>
+<td>第 09 轮</td>
+<td>控制观察层数，解释二输入和三输入的一次分裂</td>
+</tr>
+<tr>
+<td>21:20</td>
+<td>第 10 轮</td>
+<td>逐点求交，记录共享名单、单边包含和重合</td>
+</tr>
+<tr>
+<td>22:14</td>
+<td>第 11 轮</td>
+<td>封存搭档表，用深度资料重建四输入替换关系</td>
+</tr>
+<tr>
+<td>23:41</td>
+<td>第 12 轮</td>
+<td>五输入特定 105 点的 75 与 30 分组完成</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>那就两条路线同时推进吧，多开几个CLI，一部分继续去找规律，另一部分去尝试把这门语言做出来。😋对了，去找试试用数学公式来描述现在的已知规律。</p>
+</blockquote>
+<p>这条指示把当晚最后一项研究与次日出现的可运行原型连在了一起。</p>
+</div><footer><span>北京时间 · 取任务包、验收与结果文件时间。轮次按项目编号</span><b>42</b></footer></section><section class="sheet " id="p43"><div class="run"><b>唯向　/　研究纪事</b><span>年表　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 C　/　12 月 28 日</div><h1>语言、论文与新对话的交接</h1><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>档案节点</th>
+<th>可以从这里查到什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:09—00:14</td>
+<td>第 13 轮</td>
+<td>唯向 0.1、数学札记、离线加法体验</td>
+</tr>
+<tr>
+<td>00:27—00:43</td>
+<td>第 14—16 轮</td>
+<td>AI 真实草稿、共享反例和最优表的对称性</td>
+</tr>
+<tr>
+<td>00:59—01:15</td>
+<td>第 17—18 轮</td>
+<td>全图代价分段公式与搭档共同性</td>
+</tr>
+<tr>
+<td>02:02</td>
+<td>第 19 轮</td>
+<td>把六条研究线整理成 38 项原题</td>
+</tr>
+<tr>
+<td>02:34</td>
+<td>第 20 轮</td>
+<td>重扫数字重合，复验两位外部模型的程序</td>
+</tr>
+<tr>
+<td>02:54</td>
+<td>第 21 轮</td>
+<td>七页论文与复算包，19 组局部反例</td>
+</tr>
+<tr>
+<td>03:02</td>
+<td>首次交接</td>
+<td>编译器、论文和说明分目录，38 题在 notes 中</td>
+</tr>
+<tr>
+<td>03:11—03:19</td>
+<td>独立复核</td>
+<td>审稿报告、证明记录与贡献说明版</td>
+</tr>
+<tr>
+<td>08:52—09:11</td>
+<td>第 22 轮</td>
+<td>三元充分性、联合输出，38 题首次逐项重判</td>
+</tr>
+<tr>
+<td>09:35</td>
+<td>第 23 轮</td>
+<td>编辑时排除死路、原点与定义域、跨模块变更</td>
+</tr>
+<tr>
+<td>10:29</td>
+<td>第 24 轮</td>
+<td>扩容反例、权限缓存、两版源码迁移</td>
+</tr>
+<tr>
+<td>10:49</td>
+<td>第 25 轮</td>
+<td>四语种转译、300 条组合与保留中间结果</td>
+</tr>
+<tr>
+<td>11:06—11:11</td>
+<td>三线移交与补遗</td>
+<td>三份任务包重新分工，补回 Q04、05、31 等验收</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>你还能把我们最开始到现在的详细记录整理出来吗？</p>
+</blockquote>
+<p>本册就在这一问之后编成。它保留了三次口径变化。由全图单路径改为每个位置一个定义，由统计搭档数改为核对搭档和输出，再由只看最后结果改为明确保存哪些中间能力。</p>
+</div><footer><span>北京时间 · 时间取本机文件，不用跨平台上传时间推断先后</span><b>43</b></footer></section><section class="sheet closing" id="p44"><div class="run"><b>唯向　/　研究纪事</b><span>来源　 /　 2026.12</span></div><div class="main"><div class="kicker"><i></i>附录 D　/　材料说明</div><h1>这份记录能追溯到哪里</h1><p>正文依据可见的本项目对话、早期四份理论报告、实验验收与后续交接材料整理。按事件顺序解释，时间线止于 2026 年 12 月 28 日第 25 轮与三线补遗。项目内“已解决”只对题设范围生效。</p>
+<h2>如何回到材料</h2>
+<table>
+<thead>
+<tr>
+<th>资料包目录</th>
+<th>可查内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01-origins</td>
+<td>两组早期报告及各自的修订稿。保留当时的质疑与判断</td>
+</tr>
+<tr>
+<td>02-lab</td>
+<td>v0.2 至 v0.7、Order R1 至 R3 的选录、联合验收和外部评议</td>
+</tr>
+<tr>
+<td>03-growth</td>
+<td>第 01—12 轮，含表、立方体、分裂与共同搭档的说明</td>
+</tr>
+<tr>
+<td>04-language</td>
+<td>第 13—20 轮、原版说明、加法示例、首次交接</td>
+</tr>
+<tr>
+<td>05-paper</td>
+<td>初稿、项目内独立审稿报告、研究贡献说明版</td>
+</tr>
+<tr>
+<td>06-later</td>
+<td>第 22—25 轮、三线补遗与关键验证说明</td>
+</tr>
+<tr>
+<td>07-tracks</td>
+<td>交接履历、原题详情、三条研究线任务书</td>
+</tr>
+<tr>
+<td>tables</td>
+<td>31 候选、38 题逐轮账、论文样表与反例、300 条组合</td>
+</tr>
+</tbody>
+</table>
+<h2>核对范围和缺口</h2>
+<p>本次核对了三份移交包中的两张清单是否一致，检查 38 个编号和题名、各轮状态，重数 300 条组合，核对 19 组反例的八种编码。没有重新求解全部数学问题。独立核验指原研究各轮的核验记录。</p>
+<p>早期助手回复、模型完整会话和最初 31 项的逐字底稿没有全部取得。文件名中含 v1 的 public、private 两包未凭名称认定为语言升级。归档材料中的原任务要求和相对路径保留其历史用法，所提全部引擎、程序与大数据包不随本册分发。</p>
+</div><footer><span>唯向研究纪事　｜　整理范围截至第 25 轮与三线补遗</span><b>44</b></footer></section></main><script>const $=s=>document.querySelector(s),find=$('#find'),nav=$('nav'),hits=$('#hits'),sheets=Array.from(document.querySelectorAll('.sheet'));
+const index=sheets.map((s,i)=>({s:s.querySelector('.main').innerText.replace(/\s+/g,' '),t:s.querySelector('h1').innerText,i:i+1}));
+find.addEventListener('input',()=>{const q=find.value.trim().toLowerCase();nav.hidden=!!q;hits.innerHTML='';if(!q)return;
+let h=document.createElement('p'),count=0;hits.append(h);
+for(let v of index){let k=v.s.toLowerCase().indexOf(q);if(k<0)continue;count++;let a=document.createElement('a'),u=document.createElement('span');a.textContent=String(v.i).padStart(2,'0')+'　'+v.t;
+let item=Array.from(sheets[v.i-1].querySelectorAll('.item')).find(t=>t.innerText.toLowerCase().includes(q));a.href='#'+(item?item.id:'p'+v.i);u.textContent=v.s.slice(Math.max(0,k-15),k+q.length+25);a.append(u);hits.append(a)}
+h.textContent=count?'找到 '+count+' 页':'本册中未找到这个词';});
+$('aside').addEventListener('click',ev=>{if(ev.target.closest('a'))document.body.classList.remove('nav')});
+$('#menu').onclick=()=>document.body.classList.toggle('nav');document.addEventListener('keydown',e=>{if(e.key==='Escape'){find.value='';find.dispatchEvent(new Event('input'));document.body.classList.remove('nav')}})
+const active=new IntersectionObserver(rows=>{for(let r of rows)if(r.isIntersecting){const a=nav.querySelector('a[href="#'+r.target.id+'"]');nav.querySelectorAll('a.active').forEach(x=>x.classList.remove('active'));if(a){a.classList.add('active');if(!find.value&&innerWidth>850){let el=a.closest('aside');if(a.offsetTop>el.scrollTop+el.clientHeight-78||a.offsetTop<el.scrollTop)el.scrollTop=Math.max(0,a.offsetTop-160)}}}},{rootMargin:'-18% 0px -72% 0px'});sheets.forEach(s=>active.observe(s));</script></body></html>

@@ -1,0 +1,62 @@
+[
+ {
+  "code": "FAMILY",
+  "utc_start": "2026-12-28T15:06:57.621728+00:00",
+  "utc_end": "2026-12-28T15:07:01.767944+00:00",
+  "pid": 32992,
+  "path": "WX26/A/triple187.py",
+  "sha": "0eaa5f52ec5dd4a2365e8c98511b6c5cf869d1f4df3a1c3eb96acac950ea6a4e",
+  "evidence": "01054e31bfae5280443b49ef58b6fd91523f91a50a0f13d67dbd00d6df1e3a32",
+  "rc": 0
+ },
+ {
+  "code": "COUNT",
+  "utc_start": "2026-12-28T15:06:57.621976+00:00",
+  "utc_end": "2026-12-28T15:07:07.776972+00:00",
+  "pid": 3912,
+  "path": "work/lit26/replay2/proof/count.py",
+  "sha": "39b99407639adf9ffbb5ecfbb8dbe49a6e0e5117b3526d1ab5ec8f1915325c05",
+  "evidence": "11597031323ec38b55d10efa0449319ea3f77707d14073ab67510c44384f0674",
+  "rc": 0
+ },
+ {
+  "code": "INTERFACE",
+  "utc_start": "2026-12-28T15:06:57.622186+00:00",
+  "utc_end": "2026-12-28T15:07:01.378224+00:00",
+  "pid": 31472,
+  "path": "work/lit26/replay2/proof/upper.py",
+  "sha": "a4da460f73ad8930a49c420de7dbf05aa80147f515799ce5cbe01af5389d713a",
+  "evidence": "c278458269d30bec7b244473bb63b2678107fcf329ce11fb3f00cc79d0a31c54",
+  "rc": 0
+ },
+ {
+  "code": "INVENTORY",
+  "utc_start": "2026-12-28T15:06:57.622328+00:00",
+  "utc_end": "2026-12-28T15:07:00.010788+00:00",
+  "pid": 15836,
+  "path": "WX26/A/history/R24/registry/capacity.py",
+  "sha": "258bc49f53966e30499a2230f5f51d1da1f086923de64fc12a49f6e8ad97551f",
+  "evidence": "a290014f720876b08f55b3385f2c738b4d588aed5c0d625c1bb74cceab2a3edc",
+  "rc": 0
+ },
+ {
+  "code": "PORTS",
+  "utc_start": "2026-12-28T15:06:57.622552+00:00",
+  "utc_end": "2026-12-28T15:07:07.449913+00:00",
+  "pid": 18652,
+  "path": "work/lit26/replay2/ports/directions.py",
+  "sha": "455a2d2efa33124f574cdb62ef641bfebdc4452b6fe8bd8773c0a70259f91ea3",
+  "evidence": "8be32725e6841eb466b557bc500157a7d9bbd98a71a58db9887c5899bff6d59f",
+  "rc": 0
+ },
+ {
+  "code": "EXAMPLES",
+  "utc_start": "2026-12-28T15:06:57.622769+00:00",
+  "utc_end": "2026-12-28T15:06:57.862189+00:00",
+  "pid": 32868,
+  "path": "work/lit26/replay2/ports/examples.py",
+  "sha": "a17d3d250cefeb34698cf6d2083b4b17ea2a27dadc3895f7fbcae91f5a67be50",
+  "evidence": "77b5097e384339f523515a3b96bca37218180b04536b651fbf3d484975d5ec71",
+  "rc": 0
+ }
+]

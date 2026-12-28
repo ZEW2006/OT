@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "corpus": 1088,
+    "rows": 8968,
+    "bytes": 161864,
+    "order": 150,
+    "reject": 50,
+    "permutation_rows": 4272
+  },
+  "strict_rejections": 3,
+  "sha256": "368cc57fd866db5ce03483ba95f2b6ed3a61a1fce13e60a60949dab7e4a6ab9f",
+  "byte_delta": 0,
+  "behavior_delta": 0,
+  "gate_depth_delta": 0
+}

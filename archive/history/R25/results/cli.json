@@ -1,0 +1,807 @@
+{
+  "summary": {
+    "positive": 32,
+    "negative": 8,
+    "behavior": 32,
+    "correct_id": 32,
+    "raw_compiled": 4,
+    "raw_strict": 4,
+    "sorted_compiled": 12,
+    "sorted_strict": 4,
+    "sorted_reasons": {
+      "通过": 12,
+      "同深但父对未选中": 17,
+      "绕路": 3
+    },
+    "raw_distinct_source": 16,
+    "canonical_distinct_source": 8,
+    "canonical_from_id": 32,
+    "rows": 376
+  },
+  "records": [
+    {
+      "lang": "py",
+      "task": "flip",
+      "claimed": 1,
+      "id_correct": true,
+      "raw_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "canonical_gates": 1,
+      "actual": "10",
+      "semantic": true,
+      "original": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "swapped_pairs": 0,
+      "ordered_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "gate_count": 1
+    },
+    {
+      "lang": "py",
+      "task": "diff",
+      "claimed": 6,
+      "id_correct": true,
+      "raw_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(y, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 5,
+      "actual": "0110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 13 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 3 行 · g2 → 13 号　同深但父对未选中。唯一允许的父对为 (3, 10)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(g1, y)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "py",
+      "task": "switcher",
+      "claimed": 216,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(z, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "00011011",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 175 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(g1, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "py",
+      "task": "vote",
+      "claimed": 232,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g2, g3)\nlet g5 = nand(z, g4)\nlet g6 = nand(g1, g5)\nemit g6\n",
+      "canonical_gates": 6,
+      "actual": "00010111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 238 号　方向相反。请写 nand(g3, g2)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 6 行 · g5 → 31 号　同深但父对未选中。唯一允许的父对为 (224, 240)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g3, g2)\nlet g5 = nand(g4, z)\nlet g6 = nand(g5, g1)\nemit g6\n",
+      "gate_count": 6
+    },
+    {
+      "lang": "py",
+      "task": "permit",
+      "claimed": 242,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(z, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "01001111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 221 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 2,
+      "ordered_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(z, z)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "py",
+      "task": "less",
+      "claimed": 29456,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(z, g1)\nlet g3 = nand(g2, g2)\nlet g4 = nand(y, y)\nlet g5 = nand(u, g4)\nlet g6 = nand(u, u)\nlet g7 = nand(y, g6)\nlet g8 = nand(g3, g7)\nlet g9 = nand(g5, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "0000100011001110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 44975 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 9 行 · g8 → 45039 号　同深但父对未选中。唯一允许的父对为 (21845, 61488)"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(g1, z)\nlet g3 = nand(g2, g2)\nlet g4 = nand(y, y)\nlet g5 = nand(g4, u)\nlet g6 = nand(u, u)\nlet g7 = nand(g6, y)\nlet g8 = nand(g3, g7)\nlet g9 = nand(g8, g5)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "py",
+      "task": "carry",
+      "claimed": 60544,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(g1, g1)\nlet g3 = nand(y, u)\nlet g4 = nand(y, y)\nlet g5 = nand(u, u)\nlet g6 = nand(g4, g5)\nlet g7 = nand(g2, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "canonical_gates": 6,
+      "actual": "0000000100110111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 7 行 · g6 → 65484 号　方向相反。请写 nand(g5, g4)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 8 行 · g7 → 24447 号　同深但父对未选中。唯一允许的父对为 (43656, 61680)"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(g1, g1)\nlet g3 = nand(y, u)\nlet g4 = nand(y, y)\nlet g5 = nand(u, u)\nlet g6 = nand(g5, g4)\nlet g7 = nand(g2, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "gate_count": 8
+    },
+    {
+      "lang": "py",
+      "task": "route",
+      "claimed": 4294901984,
+      "id_correct": true,
+      "raw_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(g1, g2)\nlet g4 = nand(z, g3)\nlet g5 = nand(g4, g4)\nlet g6 = nand(u, u)\nlet g7 = nand(g5, g6)\nlet g8 = nand(v, v)\nlet g9 = nand(g7, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "00000111000000001111111111111111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 4008636142 号　方向相反。请写 nand(g2, g1)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 5 行 · g4 → 522133279 号　同深但父对未选中。唯一允许的父对为 (3772834016, 4042322160)"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(g2, g1)\nlet g4 = nand(g3, z)\nlet g5 = nand(g4, g4)\nlet g6 = nand(u, u)\nlet g7 = nand(g6, g5)\nlet g8 = nand(v, v)\nlet g9 = nand(g8, g7)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "js",
+      "task": "flip",
+      "claimed": 1,
+      "id_correct": true,
+      "raw_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "canonical_gates": 1,
+      "actual": "10",
+      "semantic": true,
+      "original": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "swapped_pairs": 0,
+      "ordered_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "gate_count": 1
+    },
+    {
+      "lang": "js",
+      "task": "diff",
+      "claimed": 6,
+      "id_correct": true,
+      "raw_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(y, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 5,
+      "actual": "0110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 13 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 3 行 · g2 → 13 号　同深但父对未选中。唯一允许的父对为 (3, 10)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(g1, y)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "js",
+      "task": "switcher",
+      "claimed": 216,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(z, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "00011011",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 175 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(g1, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "js",
+      "task": "vote",
+      "claimed": 232,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g2, g3)\nlet g5 = nand(z, g4)\nlet g6 = nand(g1, g5)\nemit g6\n",
+      "canonical_gates": 6,
+      "actual": "00010111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 238 号　方向相反。请写 nand(g3, g2)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 6 行 · g5 → 31 号　同深但父对未选中。唯一允许的父对为 (224, 240)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g3, g2)\nlet g5 = nand(g4, z)\nlet g6 = nand(g5, g1)\nemit g6\n",
+      "gate_count": 6
+    },
+    {
+      "lang": "js",
+      "task": "permit",
+      "claimed": 242,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(z, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "01001111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 221 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 2,
+      "ordered_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(z, z)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "js",
+      "task": "less",
+      "claimed": 29456,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(z, g1)\nlet g3 = nand(g2, g2)\nlet g4 = nand(y, y)\nlet g5 = nand(u, g4)\nlet g6 = nand(u, u)\nlet g7 = nand(y, g6)\nlet g8 = nand(g3, g7)\nlet g9 = nand(g5, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "0000100011001110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 44975 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 9 行 · g8 → 45039 号　同深但父对未选中。唯一允许的父对为 (21845, 61488)"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(g1, z)\nlet g3 = nand(g2, g2)\nlet g4 = nand(y, y)\nlet g5 = nand(g4, u)\nlet g6 = nand(u, u)\nlet g7 = nand(g6, y)\nlet g8 = nand(g3, g7)\nlet g9 = nand(g8, g5)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "js",
+      "task": "carry",
+      "claimed": 60544,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(g1, g1)\nlet g3 = nand(y, u)\nlet g4 = nand(y, y)\nlet g5 = nand(u, u)\nlet g6 = nand(g4, g5)\nlet g7 = nand(g2, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "canonical_gates": 6,
+      "actual": "0000000100110111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 7 行 · g6 → 65484 号　方向相反。请写 nand(g5, g4)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 8 行 · g7 → 24447 号　同深但父对未选中。唯一允许的父对为 (43656, 61680)"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(g1, g1)\nlet g3 = nand(y, u)\nlet g4 = nand(y, y)\nlet g5 = nand(u, u)\nlet g6 = nand(g5, g4)\nlet g7 = nand(g2, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "gate_count": 8
+    },
+    {
+      "lang": "js",
+      "task": "route",
+      "claimed": 4294901984,
+      "id_correct": true,
+      "raw_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(g1, g2)\nlet g4 = nand(u, u)\nlet g5 = nand(z, g4)\nlet g6 = nand(g5, g5)\nlet g7 = nand(g3, g6)\nlet g8 = nand(v, v)\nlet g9 = nand(g7, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "00000111000000001111111111111111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 4008636142 号　方向相反。请写 nand(g2, g1)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "绕路",
+        "first": "第 8 行 · g7 → 4280287007 号　绕路。当前第 4 层，最浅第 3 层"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(g2, g1)\nlet g4 = nand(u, u)\nlet g5 = nand(g4, z)\nlet g6 = nand(g5, g5)\nlet g7 = nand(g6, g3)\nlet g8 = nand(v, v)\nlet g9 = nand(g8, g7)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "cs",
+      "task": "flip",
+      "claimed": 1,
+      "id_correct": true,
+      "raw_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "canonical_gates": 1,
+      "actual": "10",
+      "semantic": true,
+      "original": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "swapped_pairs": 0,
+      "ordered_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "gate_count": 1
+    },
+    {
+      "lang": "cs",
+      "task": "diff",
+      "claimed": 6,
+      "id_correct": true,
+      "raw_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(y, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 5,
+      "actual": "0110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 13 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 3 行 · g2 → 13 号　同深但父对未选中。唯一允许的父对为 (3, 10)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(g1, y)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "cs",
+      "task": "switcher",
+      "claimed": 216,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(z, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "00011011",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 175 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(g1, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "cs",
+      "task": "vote",
+      "claimed": 232,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g2, g3)\nlet g5 = nand(z, g4)\nlet g6 = nand(g1, g5)\nemit g6\n",
+      "canonical_gates": 6,
+      "actual": "00010111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 238 号　方向相反。请写 nand(g3, g2)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 6 行 · g5 → 31 号　同深但父对未选中。唯一允许的父对为 (224, 240)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, x)\nlet g3 = nand(y, y)\nlet g4 = nand(g3, g2)\nlet g5 = nand(g4, z)\nlet g6 = nand(g5, g1)\nemit g6\n",
+      "gate_count": 6
+    },
+    {
+      "lang": "cs",
+      "task": "permit",
+      "claimed": 242,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(z, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "01001111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 221 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 2,
+      "ordered_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(z, z)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "cs",
+      "task": "less",
+      "claimed": 29456,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(z, g1)\nlet g5 = nand(g4, g4)\nlet g6 = nand(y, g3)\nlet g7 = nand(u, g2)\nlet g8 = nand(g5, g6)\nlet g9 = nand(g7, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "0000100011001110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 44975 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 9 行 · g8 → 45039 号　同深但父对未选中。唯一允许的父对为 (21845, 61488)"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(g1, z)\nlet g5 = nand(g4, g4)\nlet g6 = nand(g3, y)\nlet g7 = nand(g2, u)\nlet g8 = nand(g5, g6)\nlet g9 = nand(g8, g7)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "cs",
+      "task": "carry",
+      "claimed": 60544,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(y, u)\nlet g3 = nand(y, y)\nlet g4 = nand(u, u)\nlet g5 = nand(g1, g1)\nlet g6 = nand(g3, g4)\nlet g7 = nand(g5, g6)\nlet g8 = nand(g2, g7)\nemit g8\n",
+      "canonical_gates": 6,
+      "actual": "0000000100110111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 7 行 · g6 → 65484 号　方向相反。请写 nand(g4, g3)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 8 行 · g7 → 24447 号　同深但父对未选中。唯一允许的父对为 (43656, 61680)"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(y, u)\nlet g3 = nand(y, y)\nlet g4 = nand(u, u)\nlet g5 = nand(g1, g1)\nlet g6 = nand(g4, g3)\nlet g7 = nand(g5, g6)\nlet g8 = nand(g2, g7)\nemit g8\n",
+      "gate_count": 8
+    },
+    {
+      "lang": "cs",
+      "task": "route",
+      "claimed": 4294901984,
+      "id_correct": true,
+      "raw_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(v, v)\nlet g5 = nand(g1, g2)\nlet g6 = nand(z, g3)\nlet g7 = nand(g6, g6)\nlet g8 = nand(g5, g7)\nlet g9 = nand(g4, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "00000111000000001111111111111111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 6 行 · g5 → 4008636142 号　方向相反。请写 nand(g2, g1)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "绕路",
+        "first": "第 9 行 · g8 → 4280287007 号　绕路。当前第 4 层，最浅第 3 层"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(v, v)\nlet g5 = nand(g2, g1)\nlet g6 = nand(g3, z)\nlet g7 = nand(g6, g6)\nlet g8 = nand(g7, g5)\nlet g9 = nand(g4, g8)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "sql",
+      "task": "flip",
+      "claimed": 1,
+      "id_correct": true,
+      "raw_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "canonical_gates": 1,
+      "actual": "10",
+      "semantic": true,
+      "original": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": true,
+        "reason": "通过"
+      },
+      "swapped_pairs": 0,
+      "ordered_source": "inputs x\nlet g1 = nand(x, x)\nemit g1\n",
+      "gate_count": 1
+    },
+    {
+      "lang": "sql",
+      "task": "diff",
+      "claimed": 6,
+      "id_correct": true,
+      "raw_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(x, g1)\nlet g3 = nand(y, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 5,
+      "actual": "0110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 3 行 · g2 → 13 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 3 行 · g2 → 13 号　同深但父对未选中。唯一允许的父对为 (3, 10)"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y\nlet g1 = nand(x, y)\nlet g2 = nand(g1, x)\nlet g3 = nand(g1, y)\nlet g4 = nand(g3, g2)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "sql",
+      "task": "switcher",
+      "claimed": 216,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(z, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "00011011",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 175 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, x)\nlet g2 = nand(x, y)\nlet g3 = nand(g1, z)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "sql",
+      "task": "vote",
+      "claimed": 232,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, z)\nlet g3 = nand(y, z)\nlet g4 = nand(g2, g3)\nlet g5 = nand(g4, g4)\nlet g6 = nand(g1, g5)\nemit g6\n",
+      "canonical_gates": 6,
+      "actual": "00010111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 224 号　方向相反。请写 nand(g3, g2)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 6 行 · g5 → 31 号　同深但父对未选中。唯一允许的父对为 (224, 240)"
+      },
+      "swapped_pairs": 2,
+      "ordered_source": "inputs x y z\nlet g1 = nand(x, y)\nlet g2 = nand(x, z)\nlet g3 = nand(y, z)\nlet g4 = nand(g3, g2)\nlet g5 = nand(g4, g4)\nlet g6 = nand(g5, g1)\nemit g6\n",
+      "gate_count": 6
+    },
+    {
+      "lang": "sql",
+      "task": "permit",
+      "claimed": 242,
+      "id_correct": true,
+      "raw_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(z, z)\nlet g3 = nand(x, g1)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "canonical_gates": 4,
+      "actual": "01001111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 4 行 · g3 → 221 号　方向相反。请写 nand(g1, x)"
+      },
+      "after_sort": {
+        "accepted": true,
+        "strict": false,
+        "reason": "通过"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z\nlet g1 = nand(y, y)\nlet g2 = nand(z, z)\nlet g3 = nand(g1, x)\nlet g4 = nand(g2, g3)\nemit g4\n",
+      "gate_count": 4
+    },
+    {
+      "lang": "sql",
+      "task": "less",
+      "claimed": 29456,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(z, g1)\nlet g5 = nand(g4, g4)\nlet g6 = nand(u, g2)\nlet g7 = nand(y, g3)\nlet g8 = nand(g5, g7)\nlet g9 = nand(g6, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "0000100011001110",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 5 行 · g4 → 44975 号　方向相反。请写 nand(g1, z)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 9 行 · g8 → 45039 号　同深但父对未选中。唯一允许的父对为 (21845, 61488)"
+      },
+      "swapped_pairs": 4,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(g1, z)\nlet g5 = nand(g4, g4)\nlet g6 = nand(g2, u)\nlet g7 = nand(g3, y)\nlet g8 = nand(g5, g7)\nlet g9 = nand(g8, g6)\nemit g9\n",
+      "gate_count": 9
+    },
+    {
+      "lang": "sql",
+      "task": "carry",
+      "claimed": 60544,
+      "id_correct": true,
+      "raw_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(y, y)\nlet g3 = nand(y, u)\nlet g4 = nand(u, u)\nlet g5 = nand(g1, g1)\nlet g6 = nand(g2, g4)\nlet g7 = nand(g5, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "canonical_gates": 6,
+      "actual": "0000000100110111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 7 行 · g6 → 65484 号　方向相反。请写 nand(g4, g2)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "同深但父对未选中",
+        "first": "第 8 行 · g7 → 24447 号　同深但父对未选中。唯一允许的父对为 (43656, 61680)"
+      },
+      "swapped_pairs": 1,
+      "ordered_source": "inputs x y z u\nlet g1 = nand(x, z)\nlet g2 = nand(y, y)\nlet g3 = nand(y, u)\nlet g4 = nand(u, u)\nlet g5 = nand(g1, g1)\nlet g6 = nand(g4, g2)\nlet g7 = nand(g5, g6)\nlet g8 = nand(g3, g7)\nemit g8\n",
+      "gate_count": 8
+    },
+    {
+      "lang": "sql",
+      "task": "route",
+      "claimed": 4294901984,
+      "id_correct": true,
+      "raw_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(v, v)\nlet g5 = nand(g1, g2)\nlet g6 = nand(z, g3)\nlet g7 = nand(g6, g6)\nlet g8 = nand(g5, g7)\nlet g9 = nand(g4, g8)\nemit g9\n",
+      "canonical_gates": 8,
+      "actual": "00000111000000001111111111111111",
+      "semantic": true,
+      "original": {
+        "accepted": false,
+        "strict": false,
+        "reason": "方向相反",
+        "first": "第 6 行 · g5 → 4008636142 号　方向相反。请写 nand(g2, g1)"
+      },
+      "after_sort": {
+        "accepted": false,
+        "strict": false,
+        "reason": "绕路",
+        "first": "第 9 行 · g8 → 4280287007 号　绕路。当前第 4 层，最浅第 3 层"
+      },
+      "swapped_pairs": 3,
+      "ordered_source": "inputs x y z u v\nlet g1 = nand(x, x)\nlet g2 = nand(y, y)\nlet g3 = nand(u, u)\nlet g4 = nand(v, v)\nlet g5 = nand(g2, g1)\nlet g6 = nand(g3, z)\nlet g7 = nand(g6, g6)\nlet g8 = nand(g7, g5)\nlet g9 = nand(g4, g8)\nemit g9\n",
+      "gate_count": 9
+    }
+  ]
+}

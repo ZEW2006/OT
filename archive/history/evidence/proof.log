@@ -1,0 +1,10 @@
+basis C 604 1872 Counter({2: 1713, 3: 159}) 29432 C 247 27 E 6 2
+replay C {'rup': 18054, 'conflict_line': 47635}
+basis E 604 1872 Counter({2: 1713, 3: 159}) 29432 C 247 27 E 6 2
+replay E {'rup': 7, 'conflict_line': 7}
+basis belowC 604 1872 Counter({2: 1713, 3: 159}) 29432 C 247 27 E 6 2
+replay belowC {'rup': 9374, 'conflict_line': 20494}
+basis belowE 604 1872 Counter({2: 1713, 3: 159}) 29432 C 247 27 E 6 2
+replay belowE {'rup': 140, 'conflict_line': 157}
+basis reject 604 1872 Counter({2: 1713, 3: 159}) 29432 C 247 27 E 6 2
+replay reject {'rup': 101734, 'conflict_line': 217984}

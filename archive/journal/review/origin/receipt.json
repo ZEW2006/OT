@@ -1,0 +1,16 @@
+{
+  "task": "origin",
+  "started": "2026-12-28T15:47:04.507998+00:00",
+  "prompt_sha256": "04f3dd3bbfa6628285d8cd9aefa7329d40cab14caddaff0bc92b7d32aa88b8a9",
+  "ended": "2026-12-28T15:47:34.330006+00:00",
+  "rc": 0,
+  "receipt": {
+    "mode": "public",
+    "ok": true,
+    "blind_author_certified": false,
+    "version": "codex-cli 0.180.0-alpha.5.1",
+    "rc": 0,
+    "seconds": 29.655
+  },
+  "reply_sha256": "e6194d51cac86047461f9337db90a2e3527ea1b02feef206db37200d14296781"
+}

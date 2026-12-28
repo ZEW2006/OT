@@ -1,0 +1,96 @@
+==== auditA.py ====
+Reachable upper 171 145 140 90
+Strict upper 138 98 88 72
+retain-table.csv [140, 140, 56, 45, 41]
+min_ret_preserve.csv [115, 115, 88, 88, 72]
+repair_only11.csv [140, 140, 56, 51, 46]
+repair_all.csv [140, 140, 56, 56, 50]
+hub 127 options 27 bound pairs [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0)]
+hub 239 options 214 bound pairs [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0)]
+hub 251 options 214 bound pairs [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0)]
+hub 253 options 214 bound pairs [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0)]
+hub 254 options 219 bound pairs [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0)]
+Reachable + Full response <= 223
+Full response upper 138 98 88
+121 symmetry obstruction [(167, 206), (174, 199), (174, 215), (183, 206)]
+PASS A
+
+==== auditB.py ====
+host rerun 192 1152 60 0
+new control py 128 PASS
+new control js 128 PASS
+new control cs 128 PASS
+new control sql 128 PASS
+standalone package, fixture truth exit 0 12
+standalone compile and replay OK
+bad joint (ordinary and unary unchanged) exit 3
+cs seed native True WX3.1 True 
+cs lock native False WX3.1 True CS1002 CS1003 CS1026 CS1525
+cs char native False WX3.1 True CS1001 CS1002 CS1525
+cs abstract native False WX3.1 True CS1002 CS1525
+sql seed native True WX3.1 True 
+sql isnull native False WX3.1 True near "isnull": syntax error
+sql notnull native False WX3.1 True near "notnull": syntax error
+frontend mismatches [['cs', 'lock'], ['cs', 'char'], ['cs', 'abstract'], ['sql', 'isnull'], ['sql', 'notnull']]
+
+==== auditC.py ====
+Formal trial not run. Frozen B release verified. R26-B.1.zip
+P_output missed, false rejects (24, 0)
+B_output missed, false rejects (24, 0)
+B_strict_explicit missed, false rejects (2, 12)
+P_full_explicit missed, false rejects (0, 0)
+B_staged_explicit missed, false rejects (0, 0)
+O present 65 all 15 correct 52 local successes 789 / 975 missed bits 368 cases with regressions 0
+R present 140 all 15 correct 56 local successes 1026 / 2100 missed bits 2144 cases with regressions 0
+W1 present 140 all 15 correct 21 local successes 617 / 2100 missed bits 2544 cases with regressions 144
+W2 present 140 all 15 correct 42 local successes 914 / 2100 missed bits 2328 cases with regressions 0
+repair_all present 140 all 15 correct 56 local successes 1026 / 2100 missed bits 2144 cases with regressions 0
+min_ret_preserve present 115 all 15 correct 88 local successes 1320 / 1725 missed bits 1048 cases with regressions 0
+PASS 18000 original slots and 9000 new slots. Same 4500 demands on six tables.
+repair_all interfaces gained 0 lost 0 first gain/loss None None
+repair_all universal gained 0 lost 0 first gain/loss None None
+repair_all individual replacements gained 0 lost 0 first gain/loss None None
+min_ret_preserve interfaces gained 10 lost 35 first gain/loss 212 2
+min_ret_preserve universal gained 32 lost 0 first gain/loss 95 None
+min_ret_preserve individual replacements gained 388 lost 94 first gain/loss (95, 1) (2, 0)
+
+==== ledger.py ====
+A A-1798462356767549000 original/copy 773 deliverables 469 checkpoints 32 events 96 evidence 505
+Kimi, AGY, pending AGY 32 32 []
+states {'yellow': 32} verified new raw answers 32
+errors 0 [] source mismatches 0 []
+B B-1798462409734010100 original/copy 773 deliverables 34 checkpoints 32 events 96 evidence 539
+Kimi, AGY, pending AGY 32 32 []
+states {'yellow': 31, 'green': 1} verified new raw answers 24
+errors 0 [] source mismatches 5 [('B002', 'wx26.py'), ('B004', 'q29/q29.py'), ('B005', 'negative.py'), ('B006', 'negative.py'), ('B008', 'q29/q29.py')]
+B pre-batch files unchanged 918
+C C-1798463099366341400 original/copy 773 deliverables 44 checkpoints 45 events 132 evidence 812
+Kimi, AGY, pending AGY 45 42 ['C001', 'C014', 'C041']
+states {'waiting': 3, 'yellow': 35, 'rechecked': 5, 'green': 2} verified new raw answers 36
+errors 0 [] source mismatches 1 [('C014', 'batch2/reader.py')]
+
+==== parallel.py ====
+A probe codex-cli 0.180.0-alpha.5.1 READY-27
+CLI01 严格保留独立求界 returned 4327
+CLI02 独立审查接口深度证明的前提 returned 3414
+CLI03 自然唯一性与最少角色信息 timeout 0
+CLI04 常量豁免的组合性与多输出 returned 3161
+CLI05 严格接口共表的优化与计数审查 returned 4239
+B probe codex-cli 0.180.0-alpha.5.1 READY-27
+BX01 多切点联合响应的可推断界限 returned 2122
+BX02 四语言有限整数的差分测试 returned 1959
+BX03 共享多输出NAND的独立构造与成本 returned 1875
+BX04 类型与功能身份的错收错拒 returned 2016
+A peak 5 successful 4 window UTC 12:34:32.534026 12:35:46.261605 seconds 73.728
+B peak 4 successful 4 window UTC 12:34:47.261000 12:35:13.352000 seconds 26.091
+AB peak 9 successful 8 window UTC 12:34:47.261000 12:35:13.352000 seconds 26.091
+release identical WX3.1-tools.zip 834e7ee3c8f166160354f584166bbaffbbd7a723b49fe3bd0e7b1ebc2f88c24e
+release identical WX3.1-inputs.zip ceffc0e16c97b3d5b426b3130a382e09e02076895dd70d9436c26dae260fd31f
+
+==== rerun.py (summary from independent scratch copy) ====
+R26-A/phase3/rebuild.py --four   exit 0   38.52s   68 core evidence files, 469 deliverable hashes
+R26-B/third/audit_all.py        exit 0   68.17s   918 previous files, 26 plans, 4 CLI records
+R26-C/batch3/verify3.py         exit 0   13.89s   347 evidence files, no formal trial claims
+R26-C/batch3/witness.py         exit 0    0.39s   299 targets, 8932 graphs
+Elapsed minutes/seconds are local test durations, not benchmarks.
+

@@ -1,0 +1,9 @@
+{
+  "total": 1600,
+  "allowed": 180,
+  "reject": 1420,
+  "missing_origin_false_allow": 278,
+  "missing_origin_false_reject": 58,
+  "with_explicit_alignment_errors": 0,
+  "integral_checks": 180
+}

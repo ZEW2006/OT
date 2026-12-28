@@ -1,0 +1,10 @@
+Get-Content samples.jsonl | python -B -X utf8 domain.py --build
+{"status":"REJECT","stage":"BUILD","path":"$/1","reason":"NEED_f","events":[]}
+{"status":"PLAN","version":"Q37d/1","identity":"62411d52dab554d0870752b093fed05a31fe8487ed69a237417072f93ae97e16","root":"integral","roles":["integrand","start","stop"],"inputs":{"integrand":["f","m/s","0",[["0","3"]]],"start":["t","0","0"],"stop":["t","0","3"]},"output":["q","m"]}
+{"status":"PLAN","version":"Q37d/1","identity":"62ca0cef2e065e22a13a6a5bd89337adf4cc4e5efe46db5f03bd0e35d53c9dd6","root":"integral","roles":["integrand","start","stop"],"inputs":{"integrand":["f","m/s","0",[["2","3"]]],"start":["t","0","2"],"stop":["t","0","3"]},"output":["q","m"]}
+{"status":"REJECT","stage":"BUILD","path":"$","reason":"GAP","events":[]}
+{"status":"PLAN","version":"Q37d/1","identity":"722333122e3900b10f59d55a1f39bc6e92f39c9f447617324303b3ccde626e3a","root":"integral","roles":["integrand","start","stop"],"inputs":{"integrand":["f","1","0",[["0","1"]]],"start":["t","0","0"],"stop":["t","0","1"]},"output":["q","s"]}
+{"status":"PLAN","version":"Q37d/1","identity":"6e0a4fac2106b17d4455144738951cdcfcbce5ef21ff2f8f8577cc203feda594","root":"eq","roles":["left","right"],"inputs":{"left":["z",3],"right":["z",3]},"output":["decision"]}
+{"status":"PLAN","version":"Q37d/1","identity":"06418a1198070c5798f7964786b5d6bcda26daa984097c24fb50ddbdd64aae13","root":"trace","roles":["left","right"],"inputs":{"left":["z",3],"right":["z",3]},"output":["decision"]}
+{"status":"UNKNOWN","stage":"BUILD","path":"$/1","reason":"INTEGRAL_UNIT","events":[]}
+exit=0

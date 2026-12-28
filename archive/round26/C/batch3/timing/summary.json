@@ -1,0 +1,67 @@
+{
+  "files": {
+    "run1.csv": "aee10168eb1302ad061768731e3bcf69323e4fdad636235099f1acf0ca3e5aeb",
+    "run2.csv": "8b79046644a5621342ab2d4b700a6890a6fd8f50641c23918bb728d5e55b83ad",
+    "contrasts.csv": "15ec1a233e585bd0a9defb5290b8866c6ad036aceeba4a3043ae8113089d43eb",
+    "statistics.csv": "3608add8ed52ad73152e596ba428c8833c65acd6914ade463af1bfe8d9cf69ee"
+  },
+  "cpu_step_ns": 15625000,
+  "formal": {
+    "count": 2472,
+    "requests": 86507520,
+    "wall_s": 58.4954765,
+    "cpu_s": 57.21875,
+    "yield_ns": {
+      "n": 216,
+      "min": 400,
+      "median": 6250.0,
+      "max": 156500,
+      "neg": 0,
+      "tie": 0,
+      "pos": 216
+    },
+    "zero_cpu": {
+      "8192": [
+        1319,
+        1728
+      ],
+      "65536": [
+        0,
+        384
+      ],
+      "131072": [
+        6,
+        360
+      ]
+    }
+  },
+  "warm": {
+    "count": 824,
+    "requests": 28835840,
+    "wall_s": 19.739805,
+    "cpu_s": 19.171875,
+    "yield_ns": {
+      "n": 72,
+      "min": 500,
+      "median": 6600.0,
+      "max": 767400,
+      "neg": 0,
+      "tie": 0,
+      "pos": 72
+    },
+    "zero_cpu": {
+      "8192": [
+        439,
+        576
+      ],
+      "65536": [
+        0,
+        128
+      ],
+      "131072": [
+        2,
+        120
+      ]
+    }
+  }
+}

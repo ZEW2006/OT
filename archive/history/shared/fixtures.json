@@ -1,0 +1,106 @@
+[
+  {
+    "id": "N1",
+    "F": 7,
+    "G": 7,
+    "H": 143,
+    "F_lifted": 119,
+    "original_visible": true,
+    "only_complement": false,
+    "individually_possible": true,
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "outer_port": "z"
+  },
+  {
+    "id": "N2",
+    "F": 6,
+    "G": 6,
+    "H": 150,
+    "F_lifted": 102,
+    "original_visible": false,
+    "only_complement": true,
+    "individually_possible": true,
+    "bits": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "outer_port": "z"
+  },
+  {
+    "id": "N3",
+    "F": 8,
+    "G": 14,
+    "H": 248,
+    "F_lifted": 136,
+    "original_visible": false,
+    "only_complement": true,
+    "individually_possible": false,
+    "bits": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "outer_port": "z"
+  },
+  {
+    "id": "N4",
+    "F": 7,
+    "G": 13,
+    "H": 248,
+    "F_lifted": 119,
+    "original_visible": true,
+    "only_complement": false,
+    "individually_possible": true,
+    "bits": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "outer_port": "z"
+  }
+]
