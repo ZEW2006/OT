@@ -8,7 +8,7 @@ OT（Only towards，原名「唯向」，Weixiang）是一门实验性编程语�
 >
 > —— Z.EW，[最初的设计讨论](archive/chronicle/Conversation-Excerpts.md)
 
-OT explores whether the properties of computational building blocks can determine how they connect and, ultimately, leave just one valid implementation for a given function. The project includes a working prototype, four research papers in Chinese, and reproducible experiments.
+OT explores whether the properties of computational building blocks can determine how they connect and, ultimately, leave just one valid implementation for a given function. The project includes a working prototype, five working papers in Chinese, and reproducible experiments.
 
 [试用语言原型](#三十秒试一下) · [研究档案](archive/README.md) · [38 项研究议程](archive/agenda.md) · [工作论文](#工作论文)
 
@@ -71,6 +71,7 @@ keep both as both -> answer barrier old(a,b) is and(a,b) expect or($,c)
 | 02　从模式匹配到可替换接口的精确门深 | 匹配一个模式要几层？保留可替换的中间值又要几层？ | [PDF](papers/OT-02-Depth.pdf) · [Markdown](source/OT-02-Depth.md) | [门深公式](replay/02/) |
 | 03　一张最浅规则表能保留多少个中间结果 | 300 条组合请求共用一张规则表时，最多能保住多少条？ | [PDF](papers/OT-03-Interfaces.pdf) · [Markdown](source/OT-03-Interfaces.md) | [规则表与证书](replay/03/) |
 | 04　端口配对的查询复杂度 | 两个组件各自换名后，问几次才能确定组合结果属于哪一类？ | [PDF](papers/OT-04-Ports.pdf) · [Markdown](source/OT-04-Ports.md) | [配准枚举](replay/04/) |
+| 05　观察、替代与信息缺口 | 对 31 项候选怎样区分可替代与可恢复？何时还差一位信息？ | [PDF](papers/OT-05-Observations.pdf) · [Markdown](source/OT-05-Observations.md) | [程序与审查记录](replay/05/) · [完整包](replay/05/OT-05.zip) |
 
 第三篇量化了保留中间步骤的代价。在限定的三输入与非模型中，300 条组合请求共用一张逐点最浅规则表时，最多满足 140 条结构保留请求。若还要求替换后重现指定响应、禁止旧输入绕行，上限降至 88。两项最优值各有可行表，没有同一张表能同时达到它们。
 
@@ -79,6 +80,7 @@ keep both as both -> answer barrier old(a,b) is and(a,b) expect or($,c)
 ~~~sh
 python -B OT/verify_ot.py
 python -B verify.py
+python -B replay/05/verify.py
 ~~~
 
 完整重建第四篇的四输入分布还需要 NumPy。若已安装，可直接运行最后一条。
@@ -92,6 +94,7 @@ python -B verify.py --full
 - 第二篇复核 358 个模式及其否定。一至四输入从零枚举，五输入读取归档深度表。
 - 第三篇验证两张规则表、各目标可行见证和 888 种条件上界。
 - 第四篇默认运行小规模证书与计数核对。完整模式重新枚举 15,872,256 个四输入有序类对。
+- 第五篇使用单独的复验入口，在临时目录重建 31 个有限规格，核查分划与接线，并检查两种补充一位信息的恢复方案。
 
 ## 版本与署名
 
